@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, follow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Commande · FMJ Apps</title>
-<meta name="description" content="Commandez un site web ou un menu QR (avec, en option, un modèle 3D et un module de réalité augmentée) : sans compte, paiement sécurisé par iyzico.">
+<meta name="description" content="Commandez un site web ou un Menu QR : sans créer de compte, paiement sécurisé par iyzico.">
 <meta name="theme-color" content="#1C3334">
 <link rel="canonical" href="https://fmjapps.com/fr/order/">
 <link rel="alternate" hreflang="tr" href="https://fmjapps.com/siparis/">
@@ -34,7 +34,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=311026i">
+<link rel="stylesheet" href="/site.css?v=161226r">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -77,21 +77,22 @@
     </a>
     <nav class="links" aria-label="Bölümler">
       <div class="nav-drop">
-        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true">Mirus <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
-        <div class="drop-menu">
-          <a href="/fr/mirus/" data-en-href="/en/mirus/" data-i18n="co.hero.cta2">Découvrir Mirus</a>
-          <a href="/fr/#sektorler" data-en-href="/en/#sektorler" data-i18n="nav.sectors">Secteurs</a>
-          <a href="/fr/#demo" data-en-href="/en/#demo" data-i18n="nav.demo">Démo en direct</a>
-          <a href="/fr/#yetenekler" data-en-href="/en/#yetenekler" data-i18n="nav.features">Fonctionnalités</a>
+        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="nav.oursol">Nos solutions</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+        <div class="drop-menu sol-menu">
+          <a href="/fr/mirus/" data-en-href="/en/mirus/">Mirus</a>
+          <a href="/fr/website/" data-en-href="/en/website/" data-i18n="web.name">Site web</a>
+          <a href="/fr/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">Menu QR</a>
+          <a href="/fr/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">Système QR de suggestions et réclamations</a>
+          <a href="/fr/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">Modélisation 3D de menus</a>
+          <a href="/fr/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Carte de fidélité</a>
         </div>
       </div>
-      <a href="/fr/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="qr.name">3D QR Menu</a>
-      <a href="/fr/website/" data-en-href="/en/website/" data-i18n="web.name">Site web</a>
-      <a href="/fr/apps/" data-en-href="/en/apps/" data-i18n="nav.apps">Applis</a>
+      <a href="/fr/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">Applications mobiles</a>
       <a href="/fr/about/" data-en-href="/en/about/" data-i18n="nav.about">À propos</a>
       <div class="nav-drop refs-drop">
         <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="co.refs.t">Nos clients</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
         <div class="drop-menu refs-menu">
+          <a class="ref" href="https://marmarayotomat.com/" target="_blank" rel="noopener"><span class="mm-logo"><img src="/assets/refs/marmaray.png" alt="" width="101" height="88"><span><b>MARMARAY</b><small>OTOMAT</small></span></span><small data-i18n="co.refs.webqr">Site web + système QR</small></a>
           <a class="ref" href="https://unipakt.com/" target="_blank" rel="noopener"><span class="ref-logo ref-unipakt" role="img" aria-label="UniPakt"></span><small data-i18n="co.refs.web">Site web</small></a>
           <a class="ref" href="https://qr.fmjapps.com/americano" target="_blank" rel="noopener"><span class="ref-logo ref-americano" role="img" aria-label="Americano Concept Coffee"></span><small data-i18n="co.refs.qr">Menu QR</small></a>
         </div>
@@ -150,36 +151,6 @@
                 <small data-i18n="ord.qr.desc">Menu numérique, panneau d’administration, cartes QR pour les tables, guide d’utilisation</small>
               </span>
             </label>
-          </div>
-
-          <!-- QR Menü eki: 3D model ve artırılmış gerçeklik (fiyat ve koşullar: mesafeli satış sözleşmesi madde 03-06).
-               Varsayılan kapalı; açılınca ürün sayısı, fotoğraf seçeneği ve fiyat görünür. -->
-          <div class="o-ek" data-for="qr" hidden>
-            <label class="o-addon">
-              <input type="checkbox" name="ek3d" id="ek3d">
-              <span class="o-addon-in">
-                <span class="o-switch" aria-hidden="true"></span>
-                <span class="o-addon-txt">
-                  <b data-i18n-html="ord.ek.t">Ajouter un modèle 3D et la réalité augmentée <i class="o-new">Nouveau</i> <em>en option</em></b>
-                  <small data-i18n="ord.ek.d">+100 TL + TVA par produit. Vos clients font tourner le produit en 3D sur leur téléphone et voient ses dimensions ; sur les téléphones compatibles, ils le voient en taille réelle sur la table.</small>
-                </span>
-              </span>
-            </label>
-
-            <div class="o-3d" data-ek="3d" hidden>
-              <label class="o-field"><span data-i18n="ord.ek.q">Pour combien de produits devons-nous préparer un modèle 3D ?</span>
-                <span class="o-qty">
-                  <input name="urun3d" id="urun3d" type="number" inputmode="numeric" min="1" max="200" step="1" placeholder="p. ex. 15" data-i18n-ph="ord.ek.ph">
-                  <i id="urun3dSum">ürün × 100 TL + KDV</i>
-                </span>
-              </label>
-              <div class="o-radios" role="radiogroup" aria-label="Photos" data-i18n-aria="ord.ek.photos">
-                <label class="o-check"><input type="radio" name="foto" value="ben" checked><span data-i18n-html="ord.ek.r1"><b>Je prendrai les photos moi-même.</b> Au moins 5 photos par produit et ses dimensions suffisent ; nous vous expliquerons comment les prendre.</span></label>
-                <label class="o-check"><input type="radio" name="foto" value="cekim"><span data-i18n-html="ord.ek.r2"><b>Je souhaite une séance photo des produits</b> (à Izmir uniquement) : nous venons dans votre établissement pour les photographier, +1 000 TL + TVA, une seule visite.</span></label>
-              </div>
-              <p class="o-domain-res bad" id="cekimRes" aria-live="polite"></p>
-              <p class="o-note" data-i18n-html="ord.ek.note">Nous préparons les modèles et vous les présentons en aperçu ; avec votre accord, nous les ajoutons à votre menu. Essayez un exemple en direct sur votre téléphone : <a href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener">qr.fmjapps.com/fmj-3d-deneme</a></p>
-            </div>
           </div>
         </fieldset>
 
@@ -261,8 +232,6 @@
           <label class="o-check"><input type="checkbox" name="sozlesme"><span data-i18n-html="ord.c.terms">J’ai lu et j’accepte le <a href="/sozlesmeler/mesafeli-satis/" target="_blank" rel="noopener">contrat de vente à distance</a> ainsi que les <a href="/sozlesmeler/teslimat-iade/" target="_blank" rel="noopener">conditions de livraison et de retour</a>.</span></label>
           <p class="o-note" id="trLegal" data-i18n="ord.c.legaltr" hidden>Le contrat et les informations précontractuelles sont rédigés en turc.</p>
           <label class="o-check" data-for="web"><input type="checkbox" name="alanAdiOnay"><span data-i18n="ord.c.domain">Je souhaite que le nom de domaine soit enregistré à mon nom dès le paiement ; je sais qu’une fois l’enregistrement effectué, mon droit de rétractation s’éteint pour cet élément.</span></label>
-          <label class="o-check" data-ek="3d" hidden><input type="checkbox" name="onay3d"><span data-i18n="ord.c.3d">Je souhaite que les modèles 3D soient préparés et ajoutés à mon menu pendant le délai de rétractation ; je sais que mon droit de rétractation s’éteint pour les modèles mis en ligne.</span></label>
-          <label class="o-check" data-cekim hidden><input type="checkbox" name="cekimOnay"><span data-i18n="ord.c.shoot">Je souhaite que la séance photo des produits ait lieu pendant le délai de rétractation ; je sais qu’une fois la séance réalisée, mon droit de rétractation s’éteint pour cet élément.</span></label>
           <p class="o-note" data-i18n-html="ord.c.privacy">Vos données personnelles sont traitées pour exécuter votre commande et établir la facture : <a href="/privacy/site/" target="_blank" rel="noopener">Politique de confidentialité et notice KVKK</a>. Nous ne recevons jamais vos données de carte ; le paiement s’effectue sur la page d’iyzico.</p>
           <button class="btn primary o-pay" type="submit" id="payBtn"><span data-i18n="ord.c.pay">Confirmer la commande avec obligation de paiement</span> <b aria-hidden="true">→</b></button>
           <img class="o-paylogos" src="/assets/pay/iyzico-band-colored.png" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy" width="429" height="32">
@@ -329,8 +298,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=311026i" defer></script>
-<script src="/siparis/siparis.js?v=311026i" defer></script>
+<script src="/site.js?v=161226r" defer></script>
+<script src="/siparis/siparis.js?v=161226r" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

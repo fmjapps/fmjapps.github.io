@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, follow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bestellung · FMJ Apps</title>
-<meta name="description" content="Website oder QR-Menü bestellen (optional mit 3D-Modell und Augmented-Reality-Erweiterung): kein Konto nötig, Zahlung abgesichert durch iyzico.">
+<meta name="description" content="Website oder QR-Menü bestellen: ohne Konto, sichere Zahlung über iyzico.">
 <meta name="theme-color" content="#1C3334">
 <link rel="canonical" href="https://fmjapps.com/de/order/">
 <link rel="alternate" hreflang="tr" href="https://fmjapps.com/siparis/">
@@ -34,7 +34,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=311026i">
+<link rel="stylesheet" href="/site.css?v=161226r">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -77,21 +77,22 @@
     </a>
     <nav class="links" aria-label="Bölümler">
       <div class="nav-drop">
-        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true">Mirus <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
-        <div class="drop-menu">
-          <a href="/de/mirus/" data-en-href="/en/mirus/" data-i18n="co.hero.cta2">Mirus kennenlernen</a>
-          <a href="/de/#sektorler" data-en-href="/en/#sektorler" data-i18n="nav.sectors">Branchen</a>
-          <a href="/de/#demo" data-en-href="/en/#demo" data-i18n="nav.demo">Live-Demo</a>
-          <a href="/de/#yetenekler" data-en-href="/en/#yetenekler" data-i18n="nav.features">Funktionen</a>
+        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="nav.oursol">Unsere Lösungen</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+        <div class="drop-menu sol-menu">
+          <a href="/de/mirus/" data-en-href="/en/mirus/">Mirus</a>
+          <a href="/de/website/" data-en-href="/en/website/" data-i18n="web.name">Website</a>
+          <a href="/de/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QR-Menü</a>
+          <a href="/de/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">QR-System für Anregungen und Beschwerden</a>
+          <a href="/de/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D-Menümodellierung</a>
+          <a href="/de/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Treuekarte</a>
         </div>
       </div>
-      <a href="/de/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="qr.name">3D QR Menu</a>
-      <a href="/de/website/" data-en-href="/en/website/" data-i18n="web.name">Website</a>
-      <a href="/de/apps/" data-en-href="/en/apps/" data-i18n="nav.apps">Apps</a>
+      <a href="/de/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">Mobile Apps</a>
       <a href="/de/about/" data-en-href="/en/about/" data-i18n="nav.about">Über uns</a>
       <div class="nav-drop refs-drop">
         <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="co.refs.t">Unsere Kunden</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
         <div class="drop-menu refs-menu">
+          <a class="ref" href="https://marmarayotomat.com/" target="_blank" rel="noopener"><span class="mm-logo"><img src="/assets/refs/marmaray.png" alt="" width="101" height="88"><span><b>MARMARAY</b><small>OTOMAT</small></span></span><small data-i18n="co.refs.webqr">Website + QR-System</small></a>
           <a class="ref" href="https://unipakt.com/" target="_blank" rel="noopener"><span class="ref-logo ref-unipakt" role="img" aria-label="UniPakt"></span><small data-i18n="co.refs.web">Website</small></a>
           <a class="ref" href="https://qr.fmjapps.com/americano" target="_blank" rel="noopener"><span class="ref-logo ref-americano" role="img" aria-label="Americano Concept Coffee"></span><small data-i18n="co.refs.qr">QR-Speisekarte</small></a>
         </div>
@@ -150,36 +151,6 @@
                 <small data-i18n="ord.qr.desc">Digitale Speisekarte, Verwaltungsbereich, QR-Tischkarten, Anleitung</small>
               </span>
             </label>
-          </div>
-
-          <!-- QR Menü eki: 3D model ve artırılmış gerçeklik (fiyat ve koşullar: mesafeli satış sözleşmesi madde 03-06).
-               Varsayılan kapalı; açılınca ürün sayısı, fotoğraf seçeneği ve fiyat görünür. -->
-          <div class="o-ek" data-for="qr" hidden>
-            <label class="o-addon">
-              <input type="checkbox" name="ek3d" id="ek3d">
-              <span class="o-addon-in">
-                <span class="o-switch" aria-hidden="true"></span>
-                <span class="o-addon-txt">
-                  <b data-i18n-html="ord.ek.t">3D-Modell und Augmented Reality hinzufügen <i class="o-new">Neu</i> <em>optional</em></b>
-                  <small data-i18n="ord.ek.d">+100 TL + MwSt. pro Produkt. Ihre Kunden drehen das Produkt auf dem Smartphone in 3D und sehen die Maße; auf unterstützten Geräten sehen sie es in Originalgröße auf dem Tisch.</small>
-                </span>
-              </span>
-            </label>
-
-            <div class="o-3d" data-ek="3d" hidden>
-              <label class="o-field"><span data-i18n="ord.ek.q">Für wie viele Produkte soll ein 3D-Modell erstellt werden?</span>
-                <span class="o-qty">
-                  <input name="urun3d" id="urun3d" type="number" inputmode="numeric" min="1" max="200" step="1" placeholder="z. B. 15" data-i18n-ph="ord.ek.ph">
-                  <i id="urun3dSum">ürün × 100 TL + KDV</i>
-                </span>
-              </label>
-              <div class="o-radios" role="radiogroup" aria-label="Fotos" data-i18n-aria="ord.ek.photos">
-                <label class="o-check"><input type="radio" name="foto" value="ben" checked><span data-i18n-html="ord.ek.r1"><b>Ich mache die Fotos selbst.</b> Mindestens 5 Fotos pro Produkt und dessen Maße genügen; wir erklären Ihnen, wie Sie fotografieren.</span></label>
-                <label class="o-check"><input type="radio" name="foto" value="cekim"><span data-i18n-html="ord.ek.r2"><b>Ich möchte ein Produktshooting</b> (nur im Raum Izmir): Wir kommen zu Ihnen und fotografieren, +1.000 TL + MwSt., ein Termin.</span></label>
-              </div>
-              <p class="o-domain-res bad" id="cekimRes" aria-live="polite"></p>
-              <p class="o-note" data-i18n-html="ord.ek.note">Wir erstellen die Modelle und zeigen sie Ihnen vorab als Vorschau; mit Ihrer Freigabe fügen wir sie Ihrem Menü hinzu. Probieren Sie ein Live-Beispiel auf Ihrem Smartphone: <a href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener">qr.fmjapps.com/fmj-3d-deneme</a></p>
-            </div>
           </div>
         </fieldset>
 
@@ -261,8 +232,6 @@
           <label class="o-check"><input type="checkbox" name="sozlesme"><span data-i18n-html="ord.c.terms">Ich habe den <a href="/sozlesmeler/mesafeli-satis/" target="_blank" rel="noopener">Fernabsatzvertrag</a> und die <a href="/sozlesmeler/teslimat-iade/" target="_blank" rel="noopener">Liefer- und Rückgabebedingungen</a> gelesen und akzeptiere sie.</span></label>
           <p class="o-note" id="trLegal" data-i18n="ord.c.legaltr" hidden>Vertrags- und Informationstexte liegen auf Türkisch vor.</p>
           <label class="o-check" data-for="web"><input type="checkbox" name="alanAdiOnay"><span data-i18n="ord.c.domain">Ich möchte, dass der Domainname unmittelbar nach der Zahlung auf meinen Namen registriert wird; mir ist bewusst, dass mein Widerrufsrecht für diese Position mit der Registrierung erlischt.</span></label>
-          <label class="o-check" data-ek="3d" hidden><input type="checkbox" name="onay3d"><span data-i18n="ord.c.3d">Ich möchte, dass die 3D-Modelle innerhalb der Widerrufsfrist erstellt und meinem Menü hinzugefügt werden; mir ist bewusst, dass mein Widerrufsrecht für veröffentlichte Modelle erlischt.</span></label>
-          <label class="o-check" data-cekim hidden><input type="checkbox" name="cekimOnay"><span data-i18n="ord.c.shoot">Ich möchte, dass das Produktshooting innerhalb der Widerrufsfrist stattfindet; mir ist bewusst, dass mein Widerrufsrecht für diese Position mit der Durchführung des Shootings erlischt.</span></label>
           <p class="o-note" data-i18n-html="ord.c.privacy">Ihre personenbezogenen Daten werden verarbeitet, um Ihre Bestellung auszuführen und eine Rechnung auszustellen: <a href="/privacy/site/" target="_blank" rel="noopener">Datenschutz- und KVKK-Hinweis</a>. Ihre Kartendaten erhalten wir nie; die Zahlung erfolgt auf der Seite von iyzico.</p>
           <button class="btn primary o-pay" type="submit" id="payBtn"><span data-i18n="ord.c.pay">Zahlungspflichtig bestellen</span> <b aria-hidden="true">→</b></button>
           <img class="o-paylogos" src="/assets/pay/iyzico-band-colored.png" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy" width="429" height="32">
@@ -329,8 +298,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=311026i" defer></script>
-<script src="/siparis/siparis.js?v=311026i" defer></script>
+<script src="/site.js?v=161226r" defer></script>
+<script src="/siparis/siparis.js?v=161226r" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

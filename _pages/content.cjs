@@ -161,8 +161,8 @@ const APPS = [
     shots: [[1, 0], [2, 1], [3, 2], [5, 3]],
     category: 'GameApplication',
     tr: {
-      slug: 'koleksiyoner', name: 'Koleksiyoner', short: 'Koleksiyoner', tag: 'Antika dükkânı oyunu',
-      title: 'Koleksiyoner · Antika dükkânı ve sahte avı oyunu (Android)',
+      slug: 'koleksiyoner', name: 'Koleksiyoncu', short: 'Koleksiyoncu', tag: 'Antika dükkânı oyunu',
+      title: 'Koleksiyoncu · Antika dükkânı ve sahte avı oyunu (Android)',
       desc: 'Dedenden kalan antika dükkânında saatleri, sikkeleri ve tabloları incele, sahteyi yakala, pazarlık et ve on sekiz ustanın koleksiyonunu tamamla.',
       lede: 'Dedenin eski antika dükkânı artık senin. Çekmecede deri kaplı bir defter var ve ilk sayfasında dedenin yarım kalan hayali yazıyor: on sekiz büyük ustanın birer gerçek eserini tek bir vitrinde toplamak. Ama piyasa sahtelerle dolu.',
       chips: ['Android', 'Ücretsiz', 'İnternetsiz oynanır', '9 dil'],
@@ -196,7 +196,7 @@ const APPS = [
         ['Diller', 'Türkçe, İngilizce, İspanyolca, Fransızca, Portekizce, Arapça, Hintçe, Bengalce, Çince']
       ],
       faq: [
-        ['Koleksiyoner ücretsiz mi?', 'Evet, indirmesi ve oynaması ücretsiz. İsteğe bağlı satın almalar var: kalıcı reklamsız paket ve tek kullanımlık anahtar paketleri.'],
+        ['Koleksiyoncu ücretsiz mi?', 'Evet, indirmesi ve oynaması ücretsiz. İsteğe bağlı satın almalar var: kalıcı reklamsız paket ve tek kullanımlık anahtar paketleri.'],
         ['Oyunda reklam var mı?', 'Yalnızca ekstra dükkân anahtarı almak için izlemeyi seçtiğin ödüllü reklam var. Bunun dışında geçiş reklamı ya da banner yok. Reklamsız paketi alanlar anahtarı reklam izlemeden alır.'],
         ['Google Play\'de hangi adla geçiyor?', 'Mağazadaki adı "Koleksiyoncu: Antika Dedektifi". İngilizce adı "The Collector: Real or Fake".'],
         ['İnternet olmadan oynanır mı?', 'Evet, oyunun kendisi internetsiz oynanır.'],

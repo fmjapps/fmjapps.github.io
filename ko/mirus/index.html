@@ -43,7 +43,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=311026i">
+<link rel="stylesheet" href="/site.css?v=161226r">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -88,21 +88,22 @@
     </a>
     <nav class="links" aria-label="섹션" data-i18n-aria="nav.sections">
       <div class="nav-drop">
-        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true">Mirus <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
-        <div class="drop-menu">
-          <a href="/ko/mirus/" data-en-href="/en/mirus/" data-i18n="co.hero.cta2">Mirus 알아보기</a>
-          <a href="/ko/#sektorler" data-en-href="/en/#sektorler" data-i18n="nav.sectors">업종</a>
-          <a href="/ko/#demo" data-en-href="/en/#demo" data-i18n="nav.demo">라이브 데모</a>
-          <a href="/ko/#yetenekler" data-en-href="/en/#yetenekler" data-i18n="nav.features">기능</a>
+        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="nav.oursol">솔루션</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+        <div class="drop-menu sol-menu">
+          <a href="/ko/mirus/" data-en-href="/en/mirus/">Mirus</a>
+          <a href="/ko/website/" data-en-href="/en/website/" data-i18n="web.name">웹사이트</a>
+          <a href="/ko/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QR 메뉴</a>
+          <a href="/ko/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">의견·불만 접수 QR 시스템</a>
+          <a href="/ko/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D 메뉴 모델링</a>
+          <a href="/ko/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">적립 카드</a>
         </div>
       </div>
-      <a href="/ko/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="qr.name">3D QR Menu</a>
-      <a href="/ko/website/" data-en-href="/en/website/" data-i18n="web.name">웹사이트</a>
-      <a href="/ko/apps/" data-en-href="/en/apps/" data-i18n="nav.apps">앱</a>
+      <a href="/ko/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">모바일 앱</a>
       <a href="/ko/about/" data-en-href="/en/about/" data-i18n="nav.about">회사 소개</a>
       <div class="nav-drop refs-drop">
         <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="co.refs.t">고객사</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
         <div class="drop-menu refs-menu">
+          <a class="ref" href="https://marmarayotomat.com/" target="_blank" rel="noopener"><span class="mm-logo"><img src="/assets/refs/marmaray.png" alt="" width="101" height="88"><span><b>MARMARAY</b><small>OTOMAT</small></span></span><small data-i18n="co.refs.webqr">웹사이트 + QR 시스템</small></a>
           <a class="ref" href="https://unipakt.com/" target="_blank" rel="noopener"><span class="ref-logo ref-unipakt" role="img" aria-label="UniPakt"></span><small data-i18n="co.refs.web">웹사이트</small></a>
           <a class="ref" href="https://qr.fmjapps.com/americano" target="_blank" rel="noopener"><span class="ref-logo ref-americano" role="img" aria-label="Americano Concept Coffee"></span><small data-i18n="co.refs.qr">QR 메뉴</small></a>
         </div>
@@ -130,31 +131,49 @@
 <main id="top">
 
   <!-- GİRİŞ -->
-  <section class="hero page">
+  <section class="hero page" data-page="hero">
     <span class="glow g1" aria-hidden="true"></span>
     <span class="glow g2" aria-hidden="true"></span>
     <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow" data-i18n="mirus.hero.kick">Mirus · 비즈니스를 위한 AI 고객 어시스턴트</p>
-        <h1 data-i18n-html="mirus.hero.h1">새벽 02:14에 문의한 고객에게 <span class="grad">02:14에 답합니다.</span></h1>
-        <p class="lede" data-i18n="mirus.hero.lede">Mirus는 비즈니스의 WhatsApp, Instagram, Messenger, 웹사이트로 들어오는 메시지에 몇 초 만에, 고객의 언어로, 비즈니스의 정보로 답합니다. 게시물에 달린 댓글에도 답하고, 댓글 작성자에게 개인 메시지를 보냅니다. 예약을 캘린더에 등록하고, 하루 전에 알림을 보내며, 필요한 일은 알맞은 직원에게 전달합니다.</p>
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="co.hero.kick">Mirus · AI 고객 어시스턴트</p>
+        <h1 data-i18n-html="co.hero.h1">답장 없는 메시지로 <span class="grad">고객을 놓치지 마세요.</span></h1>
+        <p class="lede" data-i18n="co.hero.lede2">Google의 AI Gemini로 작동하는 Mirus가 WhatsApp, Instagram, Messenger, 웹사이트로 들어오는 메시지에 24시간, 고객의 언어로, 귀사의 정보를 바탕으로 답합니다.</p>
+        <ul class="hero-feats">
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span data-i18n="mirus.f1.t">즉시 답합니다</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5s1.2-6.1 3.6-8.5Z"/></svg></span><span data-i18n="mirus.f2.t">고객의 언어로 말합니다</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 14.5l2 2 4-4"/></svg></span><span data-i18n="co.hero.f3">예약을 캘린더에 등록합니다</span></li>
+        </ul>
+        <div class="price-strip">
+          <div class="ps-top">
+            <strong data-i18n="co.price.rate">답변 1건당 1.82 TL + 부가세</strong>
+            <span class="ps-free" data-i18n="mirus.p1.t">첫 300건 답변 무료</span>
+          </div>
+          <ul class="ps-chips">
+            <li data-i18n="co.price.vat">부가세 포함 ≈2.18 TL</li>
+            <li data-i18n="co.price.c1">요금제 없음</li>
+            <li data-i18n="co.price.c2">약정 없음</li>
+            <li data-i18n="co.price.c3">월 1회 청구</li>
+            <li><a class="ps-more" href="#fiyat"><span data-i18n="co.price.more">요금 자세히 보기</span> →</a></li>
+          </ul>
+        </div>
         <div class="actions">
-          <a class="btn primary" href="/ko/#demo" data-en-href="/en/#demo"><span data-i18n="co.hero.cta1">라이브 데모 체험하기</span> <b aria-hidden="true">→</b></a>
+          <a class="btn primary" href="#demo"><span data-i18n="co.hero.cta1">라이브 데모 체험하기</span> <b aria-hidden="true">→</b></a>
           <a class="btn ghost" href="#iletisim" data-subject="mirus" data-i18n="mirus.cta.demo">데모 신청</a>
         </div>
-        <a class="mirus-note" href="#iletisim" data-subject="mirus"><span class="tn-tag" data-i18n="mirus.wait.tag">웹사이트 채팅 준비 완료</span><span class="tn-text" data-i18n="mirus.wait.note">웹사이트 채팅 말풍선용 Mirus는 바로 설치해 드릴 수 있습니다. WhatsApp, Instagram, Messenger 연결은 Meta 승인이 완료되면 열립니다.</span><span class="tn-short" data-i18n="mirus.wait.short">웹사이트 채팅은 바로, WhatsApp·Instagram·Messenger는 Meta 승인 후.</span><b class="tn-go" aria-hidden="true">→</b></a>
+        <div class="trust-pr">
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><p><strong data-i18n="mirus.trust.meta.t">Meta 승인</strong><span data-i18n="mirus.trust.meta.d">WhatsApp, Instagram, Messenger 연결이 Meta 앱 검토를 통과했습니다.</span></p></div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><p><strong data-i18n="mirus.trust.g.t">Google Cloud 계약</strong><span data-i18n="mirus.trust.g.d">답변은 Google Cloud 계약에 따라 유럽연합 리전에서 Google의 Gemini 모델로 생성됩니다.</span></p></div>
+        </div>
       </div>
-      <div class="device reveal" data-play aria-hidden="true">
-        <div class="dv-head">
-          <span class="dv-ava">M</span>
-          <div><strong data-i18n="co.demo.clinic">예시 모발이식 클리닉 · WhatsApp</strong><small data-i18n="co.demo.online">Mirus 온라인</small></div>
-        </div>
-        <div class="dv-body">
-          <div class="msg in anim">Hi, I live in Germany. Can I book an online consultation for a hair transplant next week?<time>02:14</time></div>
-          <div class="msg out anim">Hello! Of course. We have online pre-consultations on Tuesday at 10:00 or Wednesday at 15:00. Which one suits you? Please don’t share health details here; our doctor will assess them at your consultation.<time>02:14 · Mirus</time></div>
-          <div class="msg note anim" data-i18n="co.demo.note">새 잠재 고객 등록 완료 · 아침에 팀 확인 대기 중</div>
-        </div>
-        <p class="dv-cap" data-i18n="mirus.demo.cap">의료관광 허가를 받은 샘플 클리닉 프로필로 진행한 테스트에서 발췌해 줄였습니다. 튀르키예어로 문의하는 환자에게는 가격을 안내하지 않습니다.</p>
+
+      <!-- Mirus heykeli: köşeli 3B büst (mirus3d.js çizer) -->
+      <div class="mirus" id="mirus">
+        <span class="t-glow" aria-hidden="true"></span>
+        <canvas id="tCanvas" aria-hidden="true"></canvas>
+        <p class="t-say" id="tSay" aria-live="polite">Merhaba! Size nasıl yardımcı olabilirim?</p>
+        <div class="t-chip"><i></i><span data-i18n="co.mirus.online">Mirus 온라인 · 24시간</span></div>
+        <button class="t-hit" id="tHit" type="button" data-i18n-aria="co.mirus.hello" aria-label="Mirus에게 인사하기"></button>
       </div>
     </div>
   </section>
@@ -273,13 +292,207 @@
           <p data-i18n="mirus.km.keep.d">대화를 며칠 동안 보관할지 패널에서 설정합니다. 클리닉 모드의 기본값은 365일입니다. 기간이 끝나면 대화는 삭제되고 예약은 캘린더에 남습니다. KVKK 개인정보 고지 페이지에는 건강 데이터 항목과 이 보관 기간이 자동으로 표시됩니다.</p>
         </div>
       </div>
-      <p class="km-note reveal"><span data-i18n="mirus.km.demo">라이브 데모에는 두 가지 예시가 있습니다. Lina 치과는 누구에게도 가격을 안내하지 않습니다. Nova 모발 클리닉은 의료관광 예시로, 외국어로 문의하는 사람에게는 가격을 안내하지만 튀르키예어로 문의하는 사람에게는 안내하지 않습니다.</span> <a href="/ko/#demo" data-en-href="/en/#demo" data-i18n="co.hero.cta1">라이브 데모 체험하기</a></p>
+      <p class="km-note reveal"><span data-i18n="mirus.km.demo">라이브 데모에는 두 가지 예시가 있습니다. Lina 치과는 누구에게도 가격을 안내하지 않습니다. Nova 모발 클리닉은 의료관광 예시로, 외국어로 문의하는 사람에게는 가격을 안내하지만 튀르키예어로 문의하는 사람에게는 안내하지 않습니다.</span> <a href="#demo" data-i18n="co.hero.cta1">라이브 데모 체험하기</a></p>
       <p class="km-legal reveal" data-i18n="mirus.km.legal">클리닉 모드는 튀르키예의 「보건 서비스 홍보 및 정보 제공 활동에 관한 규정」과 KVKK에 맞게 운영하기 쉽도록 설계되었으며, 법률 자문을 대신하지 않습니다.</p>
     </div>
   </section>
 
   <!-- KONTROL -->
   <!-- YETENEKLER: takvim, hatırlatma, ekip, kanallar -->
+  <!-- PANEL SOHBETİ: yapay zekâya yazarak soru sorma ve ayar değiştirme -->
+  <section class="sec page" id="panel-sohbet">
+    <div class="wrap split panel-chat">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="mirus.pc.kick">신규 · 관리 화면 속 AI</p>
+        <h2 data-i18n="mirus.pc.h">관리 화면에 입력하면 Mirus가 처리합니다.</h2>
+        <p data-i18n="mirus.pc.p">고객 관리 화면에 AI 채팅이 있습니다. 궁금한 것을 묻거나 원하는 변경 사항을 입력하세요. 설정 화면을 뒤질 필요가 없습니다.</p>
+        <p class="pc-fee" data-i18n="mirus.pc.fee">패널 도우미는 답변 요금과 별도로 청구됩니다: AI 비용 + 20% (+ 부가세). 무료 체험 기간에는 무료입니다.</p>
+      </div>
+      <div class="card pc-demo reveal">
+        <p class="me" data-i18n="mirus.pc.q1">오늘 누가 메시지를 보냈어?</p>
+        <p class="bot" data-i18n="mirus.pc.a1">오늘 연락한 분들과 문의 내용을 요약해 드리겠습니다.</p>
+        <p class="me" data-i18n="mirus.pc.q2">앞으로 가격을 묻는 사람에게는 먼저 예약을 권해 줘.</p>
+        <p class="bot" data-i18n="mirus.pc.a2">변경안을 준비했습니다. 승인하시면 적용합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKTÖRLER -->
+  <section class="sec alt page" id="sektorler" data-page="sektorler">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow" data-i18n="co.sec.kick">업종</p>
+        <h2 data-i18n="co.sec.title">어떤 업종이든, 고객의 언어로.</h2>
+        <p data-i18n="co.sec.lede">Mirus는 하나의 엔진으로 작동하며 비즈니스의 정보로 대화합니다. 업종을 찾아 어떤 효과가 있는지 확인해 보세요.</p>
+      </header>
+    </div>
+    <div class="sec-carousel reveal">
+      <div class="sec-track" id="secTrack" tabindex="0" data-i18n-aria="co.sec.kick" aria-label="업종">
+        <article class="sec-card" data-sector="klinik" style="--c1:#376E6F;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/klinik.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10c-9 0-16 7-16 16 0 6 3 10 5 14 2 4 2 9 2 14h18c0-5 0-10 2-14 2-4 5-8 5-14 0-9-7-16-16-16Z"/><path d="M26 30c2 2 4 3 6 3s4-1 6-3"/><path d="M47 12l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/></svg></div>
+          <h3 data-i18n="sec.klinik.name">모발이식·미용 클리닉</h3>
+          <p data-i18n="sec.klinik.intro">해외에서 밤에 들어오는 환자 문의에 환자의 언어로 즉시 답합니다.</p>
+          <ul class="checks"><li data-i18n="sec.klinik.a1">의료관광 허가가 있는 클리닉에서만, 해외에 거주하며 외국어로 쓰는 환자에게만 가격을 안내합니다</li><li data-i18n="sec.klinik.a2">사진과 의료 관련 질문은 클리닉 팀에 전달합니다</li><li data-i18n="sec.klinik.a3">국가, 날짜, 관심 시술과 함께 잠재 환자 등록</li></ul>
+          <p class="sc-q"><span data-i18n="sec.klinik.q">모발이식 패키지는 얼마인가요?</span></p>
+          <button class="sc-try" type="button" data-try="klinik"><span data-i18n="co.sec.try">이 업종으로 체험하기</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="dis" style="--c1:#5FA3A3;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/dis.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 10c-7 0-11 6-11 13 0 8 4 12 5 20 1 7 2 13 6 13 4 0 4-8 6-13 1-3 2-4 4-4s3 1 4 4c2 5 2 13 6 13 4 0 5-6 6-13 1-8 5-12 5-20 0-7-4-13-11-13-5 0-7 3-10 3s-5-3-10-3Z"/><path d="M41 17l2 2 4-4"/></svg></div>
+          <h3 data-i18n="sec.dis.name">치과</h3>
+          <p data-i18n="sec.dis.intro">임플란트, 지르코니아, 미백 질문에 즉시 답하고, 검진 예약은 캘린더에 등록됩니다.</p>
+          <ul class="checks"><li data-i18n="sec.dis.a1">가격이나 혜택은 절대 안내하지 않고, 검진 예약을 제안합니다(클리닉 모드)</li><li data-i18n="sec.dis.a2">응급 상황에서는 112에 전화하도록 안내하고 즉시 팀에 알립니다</li><li data-i18n="sec.dis.a3">해외 환자에게 체류 기간을 안내</li></ul>
+          <p class="sc-q"><span data-i18n="sec.dis.q">이번 주에 임플란트 검진 가능한 시간 있나요?</span></p>
+          <button class="sc-try" type="button" data-try="dis"><span data-i18n="co.sec.try">이 업종으로 체험하기</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="guzellik" style="--c1:#FF4F2E;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/guzellik.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="18" cy="46" r="7"/><circle cx="34" cy="50" r="7"/><path d="M23 41 46 12M29 44 48 22"/><path d="M50 30l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/></svg></div>
+          <h3 data-i18n="sec.guzellik.name">뷰티숍·헤어숍</h3>
+          <p data-i18n="sec.guzellik.intro">가격과 빈 시간을 묻는 고객이 기다림 없이 예약을 잡습니다.</p>
+          <ul class="checks"><li data-i18n="sec.guzellik.a1">시술 메뉴와 가격표를 알고 있음</li><li data-i18n="sec.guzellik.a2">빈 시간을 찾아 캘린더에 예약 등록</li><li data-i18n="sec.guzellik.a3">웨딩 패키지 같은 특별 요청은 따로 분류</li></ul>
+          <p class="sc-q"><span data-i18n="sec.guzellik.q">토요일에 발레아쥬 예약 가능한가요?</span></p>
+          <button class="sc-try" type="button" data-try="guzellik"><span data-i18n="co.sec.try">이 업종으로 체험하기</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="restoran" style="--c1:#FF4F2E;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/restoran.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="34" cy="34" r="16"/><circle cx="34" cy="34" r="9"/><path d="M10 12v14c0 3 2 5 5 5v23M15 12v12M20 12v14c0 3-2 5-5 5"/><path d="M56 12c-4 2-6 8-6 16h6v26"/></svg></div>
+          <h3 data-i18n="sec.restoran.name">레스토랑·카페</h3>
+          <p data-i18n="sec.restoran.intro">예약, 메뉴, 단체 행사 문의가 바쁜 영업 시간에도 답 없이 남지 않습니다.</p>
+          <ul class="checks"><li data-i18n="sec.restoran.a1">인원, 날짜, 좌석 선호를 확인</li><li data-i18n="sec.restoran.a2">세트 메뉴와 1인 평균 금액을 안내</li><li data-i18n="sec.restoran.a3">단체·행사 요청은 팀에 전달</li></ul>
+          <p class="sc-q"><span data-i18n="sec.restoran.q">토요일 저녁 4명, 테라스 자리 있나요?</span></p>
+          <button class="sc-try" type="button" data-try="restoran"><span data-i18n="co.sec.try">이 업종으로 체험하기</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="otel" style="--c1:#376E6F;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/otel.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 46V20M8 36h48v10M56 46V30c0-4-3-6-7-6H30v12"/><circle cx="19" cy="29" r="5"/><path d="M8 52v-6M56 52v-6"/></svg></div>
+          <h3 data-i18n="sec.otel.name">호텔·관광</h3>
+          <p data-i18n="sec.otel.intro">다양한 시간대에서 들어오는 숙박 문의에 어떤 언어로든 즉시 답합니다.</p>
+          <ul class="checks"><li data-i18n="sec.otel.a1">객실 타입, 시즌별 요금, 이용 조건을 안내</li><li data-i18n="sec.otel.a2">날짜와 인원을 받아 요청을 준비</li><li data-i18n="sec.otel.a3">객실 현황은 팀에 확인</li></ul>
+          <p class="sc-q"><span data-i18n="sec.otel.q">7월에 스위트룸 3박 가능한가요?</span></p>
+          <button class="sc-try" type="button" data-try="otel"><span data-i18n="co.sec.try">이 업종으로 체험하기</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="emlak" style="--c1:#376E6F;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/emlak.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 32 10l24 20"/><path d="M14 26v28h36V26"/><path d="M27 54V40h10v14"/><circle cx="46" cy="16" r="3"/></svg></div>
+          <h3 data-i18n="sec.emlak.name">부동산 중개사무소</h3>
+          <p data-i18n="sec.emlak.intro">매물 문의에 답하고, 구매자의 예산과 선호를 파악해 담당 중개사에게 전달합니다.</p>
+          <ul class="checks"><li data-i18n="sec.emlak.a1">매물 정보와 중개 수수료를 안내</li><li data-i18n="sec.emlak.a2">지역, 방 개수, 예산을 확인</li><li data-i18n="sec.emlak.a3">매물 방문 예약을 캘린더에 등록</li></ul>
+          <p class="sc-q"><span data-i18n="sec.emlak.q">Bayraklı에 방 2개짜리 매매 물건 있나요?</span></p>
+          <button class="sc-try" type="button" data-try="emlak"><span data-i18n="co.sec.try">이 업종으로 체험하기</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="oto" style="--c1:#1C3334;--c2:#5FA3A3">
+          <div class="sc-photo"><img src="/assets/sectors/oto.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 40v-8l6-12h28l8 12h6v8Z"/><circle cx="18" cy="42" r="5"/><circle cx="46" cy="42" r="5"/><path d="M16 32h34"/><path d="M44 52l6-6M52 54l-6-6"/></svg></div>
+          <h3 data-i18n="sec.oto.name">자동차 정비·매매</h3>
+          <p data-i18n="sec.oto.intro">정비와 고장 문의에 1차 안내를 하고, 정비 예약을 캘린더에 등록합니다.</p>
+          <ul class="checks"><li data-i18n="sec.oto.a1">브랜드, 모델, 증상을 확인</li><li data-i18n="sec.oto.a2">정비 가격대를 안내</li><li data-i18n="sec.oto.a3">안전 관련 문제는 즉시 팀에 전달</li></ul>
+          <p class="sc-q"><span data-i18n="sec.oto.q">2019년식 Egea 정기 점검 얼마예요?</span></p>
+          <button class="sc-try" type="button" data-try="oto"><span data-i18n="co.sec.try">이 업종으로 체험하기</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="spor" style="--c1:#5FA3A3;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/spor.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 22v20M10 26v12M48 22v20M54 26v12M16 32h32"/><path d="M28 52c2-4 6-4 8 0"/></svg></div>
+          <h3 data-i18n="sec.spor.name">피트니스·스튜디오</h3>
+          <p data-i18n="sec.spor.intro">회원권과 수업 문의에 답하고, 체험 수업으로 안내합니다.</p>
+          <ul class="checks"><li data-i18n="sec.spor.a1">회원권과 패키지 가격을 안내</li><li data-i18n="sec.spor.a2">목표를 듣고 맞는 수업을 추천</li><li data-i18n="sec.spor.a3">체험 수업을 캘린더에 등록하고 알림 발송</li></ul>
+          <p class="sc-q"><span data-i18n="sec.spor.q">필라테스 리포머 수업은 얼마인가요?</span></p>
+          <button class="sc-try" type="button" data-try="spor"><span data-i18n="co.sec.try">이 업종으로 체험하기</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="egitim" style="--c1:#5FA3A3;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/egitim.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 24 32 12l28 12-28 12Z"/><path d="M16 30v12c4 4 10 6 16 6s12-2 16-6V30"/><path d="M60 24v14"/></svg></div>
+          <h3 data-i18n="sec.egitim.name">교육·학원</h3>
+          <p data-i18n="sec.egitim.intro">과정, 레벨, 수강료 문의에 답하고, 수강 희망자 접수를 준비합니다.</p>
+          <ul class="checks"><li data-i18n="sec.egitim.a1">과정과 개강 정보를 안내</li><li data-i18n="sec.egitim.a2">목적과 레벨을 확인</li><li data-i18n="sec.egitim.a3">체험 수업을 잡고 등록 요청을 전달</li></ul>
+          <p class="sc-q"><span data-i18n="sec.egitim.q">IELTS 준비반은 언제 개강하나요?</span></p>
+          <button class="sc-try" type="button" data-try="egitim"><span data-i18n="co.sec.try">이 업종으로 체험하기</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="eticaret" style="--c1:#FF4F2E;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/eticaret.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 20h40l-4 34H16Z"/><path d="M24 26v-8a8 8 0 0 1 16 0v8"/><path d="M26 38l4 4 8-8"/></svg></div>
+          <h3 data-i18n="sec.eticaret.name">온라인 쇼핑몰</h3>
+          <p data-i18n="sec.eticaret.intro">사이즈, 배송, 반품 문의에 즉시 답해 구매가 중간에 끊기지 않게 합니다.</p>
+          <ul class="checks"><li data-i18n="sec.eticaret.a1">상품, 사이즈, 배송 정보를 안내</li><li data-i18n="sec.eticaret.a2">반품·교환 조건을 설명</li><li data-i18n="sec.eticaret.a3">주문 문제는 팀에 전달</li></ul>
+          <p class="sc-q"><span data-i18n="sec.eticaret.q">린넨 원피스 M 사이즈 있나요? 배송은 며칠 걸려요?</span></p>
+          <button class="sc-try" type="button" data-try="eticaret"><span data-i18n="co.sec.try">이 업종으로 체험하기</span> →</button>
+        </article>
+        <article class="sec-card sc-more">
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 14v36M14 32h36"/></svg></div>
+          <h3 data-i18n="sec.more.name">찾는 업종이 없나요?</h3>
+          <p data-i18n="sec.more.intro">고객 메시지를 받는 비즈니스라면 어디든 맞출 수 있습니다. 하시는 일을 알려 주시면 Mirus를 맞춤으로 세팅해 드립니다.</p>
+          <a class="sc-try" href="#iletisim" data-subject="mirus"><span data-i18n="sec.more.cta">문의하기</span> →</a>
+        </article>
+      </div>
+      <div class="sec-nav wrap">
+        <button class="sec-arrow" type="button" data-dir="-1" data-i18n-aria="sc.prev" aria-label="이전">‹</button>
+        <div class="sec-dots" id="secDots" aria-hidden="true"></div>
+        <button class="sec-arrow" type="button" data-dir="1" data-i18n-aria="sc.next" aria-label="다음">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CANLI DEMO -->
+  <section class="sec page" id="demo" data-page="demo">
+    <div class="wrap demo-grid">
+      <div class="demo-copy reveal">
+        <p class="eyebrow" data-i18n="co.demo.kick">라이브 데모</p>
+        <h2 data-i18n="co.demo.title">업종을 고르고, 고객처럼 Mirus에게 메시지를 보내 보세요.</h2>
+        <p class="demo-lede" data-i18n="co.demo.lede">실제 Mirus입니다. 업종별로 준비한 샘플 비즈니스의 정보로 답합니다. 가격을 묻거나, 예약을 요청하거나, 다른 언어로 써 보세요.</p>
+        <ul class="demo-notes">
+          <li data-i18n="co.demo.n1">답변은 AI가 실시간으로 생성합니다.</li>
+          <li data-i18n="co.demo.n2">비즈니스와 가격은 예시이며, 실제 도입 시에는 고객님의 정보가 사용됩니다.</li>
+          <li data-i18n="co.demo.n3">개인정보는 입력하지 마세요.</li>
+        </ul>
+        <p class="form-privacy" data-i18n-html="co.privacy.note">개인정보 처리 안내: <a href="/privacy/site/">개인정보 처리방침</a></p>
+      </div>
+      <div class="demo reveal" id="demoBox">
+        <div class="demo-sectors" id="demoSectors" role="tablist" data-i18n-aria="co.demo.pick" aria-label="업종 선택"></div>
+        <ul id="sectorShort" hidden>
+          <li data-k="klinik" data-i18n="sec.klinik.short">모발·미용</li>
+          <li data-k="dis" data-i18n="sec.dis.short">치과</li>
+          <li data-k="guzellik" data-i18n="sec.guzellik.short">뷰티숍</li>
+          <li data-k="restoran" data-i18n="sec.restoran.short">레스토랑</li>
+          <li data-k="otel" data-i18n="sec.otel.short">호텔</li>
+          <li data-k="emlak" data-i18n="sec.emlak.short">부동산</li>
+          <li data-k="oto" data-i18n="sec.oto.short">자동차 정비</li>
+          <li data-k="spor" data-i18n="sec.spor.short">피트니스</li>
+          <li data-k="egitim" data-i18n="sec.egitim.short">어학원</li>
+          <li data-k="eticaret" data-i18n="sec.eticaret.short">쇼핑몰</li>
+        </ul>
+        <div class="demo-win">
+          <div class="dv-head">
+            <span class="dv-ava">M</span>
+            <div><strong id="demoName">Mirus</strong><small data-i18n="co.demo.online">Mirus 온라인</small></div>
+            <button class="demo-reset" type="button" id="demoReset" data-i18n-aria="co.demo.reset" aria-label="새 대화" title="새 대화"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg></button>
+          </div>
+          <div class="demo-msgs" id="demoMsgs" aria-live="polite"></div>
+          <p class="demo-note" id="demoNote" data-i18n="demo.klinik.note" hidden>클리닉 모드: 튀르키예어로 문의한 환자에게는 가격을 안내하지 않습니다(튀르키예 의료 광고 규정). 해외에서 문의한 환자에게는 의료 관광 패키지 가격을 안내합니다. 두 질문을 모두 해 보세요.</p>
+          <div class="demo-sugg" id="demoSugg"></div>
+          <form class="composer demo-composer" id="demoForm" autocomplete="off">
+            <textarea id="demoIn" rows="1" maxlength="1500" data-i18n-ph="co.demo.ph" placeholder="메시지를 입력하세요…"></textarea>
+            <button type="submit" id="demoSend" data-i18n-aria="form.send" aria-label="보내기">→</button>
+          </form>
+          <div class="demo-lock" id="demoLock" hidden>
+            <form class="lock-card" id="lockForm" autocomplete="off">
+              <span class="lock-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span>
+              <h3 data-i18n="co.lock.title">데모는 현재 초대받은 분만 이용할 수 있습니다</h3>
+              <p data-i18n="co.lock.desc">전달받은 데모 비밀번호를 입력하세요. 비밀번호가 없다면 문의해 주세요. 바로 보내 드립니다.</p>
+              <input id="lockIn" type="password" autocomplete="off" data-i18n-ph="co.lock.ph" placeholder="데모 비밀번호">
+              <button class="btn primary" type="submit" data-i18n="co.lock.btn">데모 열기</button>
+              <p class="lock-err" id="lockErr" role="alert"></p>
+              <a class="lock-ask" href="#iletisim" data-subject="mirus" data-i18n="co.lock.ask">비밀번호 요청하기</a>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIRUS'UN ÖZELLİKLERİ -->
+  <!-- YETENEKLER: takvim, hatırlatma, ekip, kanallar -->
+
   <section class="sec alt page" id="yetenekler">
     <div class="wrap">
       <header class="sec-head reveal">
@@ -360,6 +573,7 @@
         <p class="eyebrow" data-i18n="mirus.price.kick">요금</p>
         <h2 data-i18n="mirus.price.title">쓴 만큼만 내세요.</h2>
         <p data-i18n="mirus.price.lede">답변 1건당 1.82 TL + 부가세(부가세 포함 ≈2.18 TL). 첫 300건 답변은 무료이며, 요금제도 약정도 없고 청구서는 월말에 한 번입니다. Mirus가 고객에게 보낸 답변만 집계하며, 예약 알림도 각각 답변 1건으로 집계됩니다.</p>
+        <p data-i18n="mirus.pc.fee">패널 도우미는 답변 요금과 별도로 청구됩니다: AI 비용 + 20% (+ 부가세). 무료 체험 기간에는 무료입니다.</p>
       </header>
       <div class="grid-3">
         <div class="card reveal">
@@ -516,7 +730,8 @@
 <nav class="pager" id="pager" aria-label="페이지" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=311026i" defer></script>
+<script src="/site.js?v=161226r" defer></script>
+<script src="/mirus3d.js?v=161226r" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

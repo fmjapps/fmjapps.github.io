@@ -43,7 +43,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=311026i">
+<link rel="stylesheet" href="/site.css?v=161226r">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -88,21 +88,22 @@
     </a>
     <nav class="links" aria-label="Seções" data-i18n-aria="nav.sections">
       <div class="nav-drop">
-        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true">Mirus <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
-        <div class="drop-menu">
-          <a href="/pt/mirus/" data-en-href="/en/mirus/" data-i18n="co.hero.cta2">Conheça o Mirus</a>
-          <a href="/pt/#sektorler" data-en-href="/en/#sektorler" data-i18n="nav.sectors">Setores</a>
-          <a href="/pt/#demo" data-en-href="/en/#demo" data-i18n="nav.demo">Demo ao vivo</a>
-          <a href="/pt/#yetenekler" data-en-href="/en/#yetenekler" data-i18n="nav.features">Recursos</a>
+        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="nav.oursol">Nossas soluções</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+        <div class="drop-menu sol-menu">
+          <a href="/pt/mirus/" data-en-href="/en/mirus/">Mirus</a>
+          <a href="/pt/website/" data-en-href="/en/website/" data-i18n="web.name">Site</a>
+          <a href="/pt/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">Menu QR</a>
+          <a href="/pt/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">Sistema QR de sugestões e reclamações</a>
+          <a href="/pt/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">Modelagem 3D de cardápio</a>
+          <a href="/pt/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Cartão fidelidade</a>
         </div>
       </div>
-      <a href="/pt/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="qr.name">3D QR Menu</a>
-      <a href="/pt/website/" data-en-href="/en/website/" data-i18n="web.name">Site</a>
-      <a href="/pt/apps/" data-en-href="/en/apps/" data-i18n="nav.apps">Apps</a>
+      <a href="/pt/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">Apps para celular</a>
       <a href="/pt/about/" data-en-href="/en/about/" data-i18n="nav.about">Quem somos</a>
       <div class="nav-drop refs-drop">
         <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="co.refs.t">Nossos clientes</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
         <div class="drop-menu refs-menu">
+          <a class="ref" href="https://marmarayotomat.com/" target="_blank" rel="noopener"><span class="mm-logo"><img src="/assets/refs/marmaray.png" alt="" width="101" height="88"><span><b>MARMARAY</b><small>OTOMAT</small></span></span><small data-i18n="co.refs.webqr">Site + sistema QR</small></a>
           <a class="ref" href="https://unipakt.com/" target="_blank" rel="noopener"><span class="ref-logo ref-unipakt" role="img" aria-label="UniPakt"></span><small data-i18n="co.refs.web">Site</small></a>
           <a class="ref" href="https://qr.fmjapps.com/americano" target="_blank" rel="noopener"><span class="ref-logo ref-americano" role="img" aria-label="Americano Concept Coffee"></span><small data-i18n="co.refs.qr">Cardápio QR</small></a>
         </div>
@@ -130,31 +131,49 @@
 <main id="top">
 
   <!-- GİRİŞ -->
-  <section class="hero page">
+  <section class="hero page" data-page="hero">
     <span class="glow g1" aria-hidden="true"></span>
     <span class="glow g2" aria-hidden="true"></span>
     <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow" data-i18n="mirus.hero.kick">Mirus · Assistente de atendimento com IA para empresas</p>
-        <h1 data-i18n-html="mirus.hero.h1">O cliente escreveu às 02:14? <span class="grad">Resposta às 02:14.</span></h1>
-        <p class="lede" data-i18n="mirus.hero.lede">O Mirus responde em segundos às mensagens que chegam ao WhatsApp, Instagram, Messenger e site da sua empresa, no idioma do próprio cliente e com as suas informações. Também responde aos comentários nas suas publicações e manda mensagem privada para quem comentou. Marca o horário na sua agenda, lembra o cliente um dia antes e repassa cada assunto à pessoa certa da equipe.</p>
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="co.hero.kick">Mirus · Assistente de atendimento com IA</p>
+        <h1 data-i18n-html="co.hero.h1">Não perca clientes <span class="grad">por mensagens sem resposta.</span></h1>
+        <p class="lede" data-i18n="co.hero.lede2">Movido pelo Gemini, a IA do Google, o Mirus responde 24/7 às mensagens que chegam pelo WhatsApp, Instagram, Messenger e pelo seu site, no idioma dos seus clientes e com as suas informações.</p>
+        <ul class="hero-feats">
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span data-i18n="mirus.f1.t">Responde na hora</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5s1.2-6.1 3.6-8.5Z"/></svg></span><span data-i18n="mirus.f2.t">Fala o idioma do cliente</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 14.5l2 2 4-4"/></svg></span><span data-i18n="co.hero.f3">Marca o horário na agenda</span></li>
+        </ul>
+        <div class="price-strip">
+          <div class="ps-top">
+            <strong data-i18n="co.price.rate">1,82 TL + IVA por resposta</strong>
+            <span class="ps-free" data-i18n="mirus.p1.t">As primeiras 300 respostas são grátis</span>
+          </div>
+          <ul class="ps-chips">
+            <li data-i18n="co.price.vat">≈2,18 TL com IVA</li>
+            <li data-i18n="co.price.c1">Sem pacotes</li>
+            <li data-i18n="co.price.c2">Sem fidelidade</li>
+            <li data-i18n="co.price.c3">Uma fatura por mês</li>
+            <li><a class="ps-more" href="#fiyat"><span data-i18n="co.price.more">Detalhes de preços</span> →</a></li>
+          </ul>
+        </div>
         <div class="actions">
-          <a class="btn primary" href="/pt/#demo" data-en-href="/en/#demo"><span data-i18n="co.hero.cta1">Experimente a demo ao vivo</span> <b aria-hidden="true">→</b></a>
+          <a class="btn primary" href="#demo"><span data-i18n="co.hero.cta1">Experimente a demo ao vivo</span> <b aria-hidden="true">→</b></a>
           <a class="btn ghost" href="#iletisim" data-subject="mirus" data-i18n="mirus.cta.demo">Peça uma demo</a>
         </div>
-        <a class="mirus-note" href="#iletisim" data-subject="mirus"><span class="tn-tag" data-i18n="mirus.wait.tag">Chat do site pronto</span><span class="tn-text" data-i18n="mirus.wait.note">Podemos instalar o Mirus agora mesmo no chat do seu site. As conexões com WhatsApp, Instagram e Messenger são liberadas assim que a aprovação da Meta for concluída.</span><span class="tn-short" data-i18n="mirus.wait.short">Chat do site já; WhatsApp, Instagram e Messenger após a aprovação da Meta.</span><b class="tn-go" aria-hidden="true">→</b></a>
+        <div class="trust-pr">
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><p><strong data-i18n="mirus.trust.meta.t">Aprovado pela Meta</strong><span data-i18n="mirus.trust.meta.d">As conexões de WhatsApp, Instagram e Messenger passaram pela análise da Meta.</span></p></div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><p><strong data-i18n="mirus.trust.g.t">Contrato com o Google Cloud</strong><span data-i18n="mirus.trust.g.d">As respostas são geradas com o modelo Gemini do Google na região da União Europeia, sob contrato com o Google Cloud.</span></p></div>
+        </div>
       </div>
-      <div class="device reveal" data-play aria-hidden="true">
-        <div class="dv-head">
-          <span class="dv-ava">M</span>
-          <div><strong data-i18n="co.demo.clinic">Clínica Capilar Exemplo · WhatsApp</strong><small data-i18n="co.demo.online">Mirus online</small></div>
-        </div>
-        <div class="dv-body">
-          <div class="msg in anim">Hi, I live in Germany. Can I book an online consultation for a hair transplant next week?<time>02:14</time></div>
-          <div class="msg out anim">Hello! Of course. We have online pre-consultations on Tuesday at 10:00 or Wednesday at 15:00. Which one suits you? Please don’t share health details here; our doctor will assess them at your consultation.<time>02:14 · Mirus</time></div>
-          <div class="msg note anim" data-i18n="co.demo.note">Novo cliente em potencial registrado · aguardando sua equipe pela manhã</div>
-        </div>
-        <p class="dv-cap" data-i18n="mirus.demo.cap">Trecho resumido de um teste com um perfil de clínica de exemplo que tem licença de turismo de saúde. Pacientes que escrevem em turco não recebem preços.</p>
+
+      <!-- Mirus heykeli: köşeli 3B büst (mirus3d.js çizer) -->
+      <div class="mirus" id="mirus">
+        <span class="t-glow" aria-hidden="true"></span>
+        <canvas id="tCanvas" aria-hidden="true"></canvas>
+        <p class="t-say" id="tSay" aria-live="polite">Merhaba! Size nasıl yardımcı olabilirim?</p>
+        <div class="t-chip"><i></i><span data-i18n="co.mirus.online">Mirus online · 24/7</span></div>
+        <button class="t-hit" id="tHit" type="button" data-i18n-aria="co.mirus.hello" aria-label="Dizer olá ao Mirus"></button>
       </div>
     </div>
   </section>
@@ -273,13 +292,207 @@
           <p data-i18n="mirus.km.keep.d">Você define no painel por quantos dias as conversas ficam guardadas; no modo clínica, o padrão é 365 dias. Ao fim do prazo, as conversas são apagadas e as consultas continuam na agenda. Sua página de aviso de privacidade da KVKK mostra automaticamente uma seção sobre dados de saúde e esse prazo.</p>
         </div>
       </div>
-      <p class="km-note reveal"><span data-i18n="mirus.km.demo">A demo ao vivo tem dois exemplos: a Clínica Odontológica Lina nunca informa preços a ninguém. A Clínica Capilar Nova é um exemplo de turismo de saúde: informa preços a quem escreve em língua estrangeira, mas não a quem escreve em turco.</span> <a href="/pt/#demo" data-en-href="/en/#demo" data-i18n="co.hero.cta1">Experimente a demo ao vivo</a></p>
+      <p class="km-note reveal"><span data-i18n="mirus.km.demo">A demo ao vivo tem dois exemplos: a Clínica Odontológica Lina nunca informa preços a ninguém. A Clínica Capilar Nova é um exemplo de turismo de saúde: informa preços a quem escreve em língua estrangeira, mas não a quem escreve em turco.</span> <a href="#demo" data-i18n="co.hero.cta1">Experimente a demo ao vivo</a></p>
       <p class="km-legal reveal" data-i18n="mirus.km.legal">O modo clínica foi pensado para facilitar o trabalho de acordo com o Regulamento turco sobre Atividades de Promoção e Informação nos Serviços de Saúde e a KVKK; não substitui assessoria jurídica.</p>
     </div>
   </section>
 
   <!-- KONTROL -->
   <!-- YETENEKLER: takvim, hatırlatma, ekip, kanallar -->
+  <!-- PANEL SOHBETİ: yapay zekâya yazarak soru sorma ve ayar değiştirme -->
+  <section class="sec page" id="panel-sohbet">
+    <div class="wrap split panel-chat">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="mirus.pc.kick">Novo · IA no painel</p>
+        <h2 data-i18n="mirus.pc.h">Escreva no painel e o Mirus faz.</h2>
+        <p data-i18n="mirus.pc.p">O painel do cliente tem um chat com inteligência artificial. Pergunte o que quiser saber ou escreva a mudança desejada; não é preciso procurar nas telas de configuração.</p>
+        <p class="pc-fee" data-i18n="mirus.pc.fee">O assistente do painel é cobrado à parte das respostas: custo da IA + 20% (+ IVA). É gratuito durante o período de teste.</p>
+      </div>
+      <div class="card pc-demo reveal">
+        <p class="me" data-i18n="mirus.pc.q1">Quem mandou mensagem hoje?</p>
+        <p class="bot" data-i18n="mirus.pc.a1">Vou resumir para você quem escreveu hoje e o que queria.</p>
+        <p class="me" data-i18n="mirus.pc.q2">De agora em diante, sugira primeiro um agendamento a quem perguntar preços.</p>
+        <p class="bot" data-i18n="mirus.pc.a2">Preparei a alteração; aprove e eu aplico.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKTÖRLER -->
+  <section class="sec alt page" id="sektorler" data-page="sektorler">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow" data-i18n="co.sec.kick">Setores</p>
+        <h2 data-i18n="co.sec.title">Em qualquer setor, no idioma do seu cliente.</h2>
+        <p data-i18n="co.sec.lede">O Mirus funciona com um único motor e conversa com as informações da sua empresa. Encontre o seu setor e veja o que ele pode trazer para você.</p>
+      </header>
+    </div>
+    <div class="sec-carousel reveal">
+      <div class="sec-track" id="secTrack" tabindex="0" data-i18n-aria="co.sec.kick" aria-label="Setores">
+        <article class="sec-card" data-sector="klinik" style="--c1:#376E6F;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/klinik.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10c-9 0-16 7-16 16 0 6 3 10 5 14 2 4 2 9 2 14h18c0-5 0-10 2-14 2-4 5-8 5-14 0-9-7-16-16-16Z"/><path d="M26 30c2 2 4 3 6 3s4-1 6-3"/><path d="M47 12l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/></svg></div>
+          <h3 data-i18n="sec.klinik.name">Clínicas de transplante capilar e estética</h3>
+          <p data-i18n="sec.klinik.intro">Resposta imediata, no idioma do paciente, às dúvidas que chegam do exterior durante a noite.</p>
+          <ul class="checks"><li data-i18n="sec.klinik.a1">Informa preços só em clínicas com licença de turismo de saúde e só a pacientes que moram no exterior e escrevem em outro idioma</li><li data-i18n="sec.klinik.a2">Encaminha fotos e perguntas médicas à equipe da clínica</li><li data-i18n="sec.klinik.a3">Registra o paciente em potencial com país, data e interesse</li></ul>
+          <p class="sc-q"><span data-i18n="sec.klinik.q">Quanto custa um pacote de transplante capilar?</span></p>
+          <button class="sc-try" type="button" data-try="klinik"><span data-i18n="co.sec.try">Testar com este setor</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="dis" style="--c1:#5FA3A3;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/dis.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 10c-7 0-11 6-11 13 0 8 4 12 5 20 1 7 2 13 6 13 4 0 4-8 6-13 1-3 2-4 4-4s3 1 4 4c2 5 2 13 6 13 4 0 5-6 6-13 1-8 5-12 5-20 0-7-4-13-11-13-5 0-7 3-10 3s-5-3-10-3Z"/><path d="M41 17l2 2 4-4"/></svg></div>
+          <h3 data-i18n="sec.dis.name">Clínicas odontológicas</h3>
+          <p data-i18n="sec.dis.intro">Respostas na hora para dúvidas sobre implante, zircônia e clareamento; as consultas de avaliação vão para a agenda.</p>
+          <ul class="checks"><li data-i18n="sec.dis.a1">Nunca informa preços nem ofertas; sugere uma consulta de avaliação (modo clínica)</li><li data-i18n="sec.dis.a2">Em uma emergência, orienta a ligar para o 112 e avisa a equipe na hora</li><li data-i18n="sec.dis.a3">Explica ao paciente estrangeiro quanto tempo ele precisa ficar</li></ul>
+          <p class="sc-q"><span data-i18n="sec.dis.q">Tem horário esta semana para uma avaliação de implante?</span></p>
+          <button class="sc-try" type="button" data-try="dis"><span data-i18n="co.sec.try">Testar com este setor</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="guzellik" style="--c1:#FF4F2E;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/guzellik.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="18" cy="46" r="7"/><circle cx="34" cy="50" r="7"/><path d="M23 41 46 12M29 44 48 22"/><path d="M50 30l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/></svg></div>
+          <h3 data-i18n="sec.guzellik.name">Salões de beleza e cabeleireiros</h3>
+          <p data-i18n="sec.guzellik.intro">Quem pergunta preço e horários livres garante o agendamento sem esperar.</p>
+          <ul class="checks"><li data-i18n="sec.guzellik.a1">Conhece seus serviços e sua tabela de preços</li><li data-i18n="sec.guzellik.a2">Encontra um horário livre e marca na agenda</li><li data-i18n="sec.guzellik.a3">Separa pedidos especiais, como pacotes de noiva</li></ul>
+          <p class="sc-q"><span data-i18n="sec.guzellik.q">Tem horário no sábado para fazer balayage?</span></p>
+          <button class="sc-try" type="button" data-try="guzellik"><span data-i18n="co.sec.try">Testar com este setor</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="restoran" style="--c1:#FF4F2E;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/restoran.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="34" cy="34" r="16"/><circle cx="34" cy="34" r="9"/><path d="M10 12v14c0 3 2 5 5 5v23M15 12v12M20 12v14c0 3-2 5-5 5"/><path d="M56 12c-4 2-6 8-6 16h6v26"/></svg></div>
+          <h3 data-i18n="sec.restoran.name">Restaurantes e cafés</h3>
+          <p data-i18n="sec.restoran.intro">Perguntas sobre reservas, cardápio e eventos não ficam sem resposta, nem no pico do movimento.</p>
+          <ul class="checks"><li data-i18n="sec.restoran.a1">Reúne número de pessoas, data e preferência de mesa</li><li data-i18n="sec.restoran.a2">Explica os menus fechados e o gasto médio por pessoa</li><li data-i18n="sec.restoran.a3">Passa para a equipe pedidos de grupos e eventos</li></ul>
+          <p class="sc-q"><span data-i18n="sec.restoran.q">Tem mesa no jardim para 4 pessoas no sábado à noite?</span></p>
+          <button class="sc-try" type="button" data-try="restoran"><span data-i18n="co.sec.try">Testar com este setor</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="otel" style="--c1:#376E6F;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/otel.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 46V20M8 36h48v10M56 46V30c0-4-3-6-7-6H30v12"/><circle cx="19" cy="29" r="5"/><path d="M8 52v-6M56 52v-6"/></svg></div>
+          <h3 data-i18n="sec.otel.name">Hotéis e turismo</h3>
+          <p data-i18n="sec.otel.intro">Resposta imediata, em qualquer idioma, a pedidos de hospedagem vindos de outros fusos horários.</p>
+          <ul class="checks"><li data-i18n="sec.otel.a1">Explica tipos de quarto, tarifas de temporada e condições</li><li data-i18n="sec.otel.a2">Anota datas e número de hóspedes e prepara o pedido</li><li data-i18n="sec.otel.a3">Confirma a disponibilidade com a equipe</li></ul>
+          <p class="sc-q"><span data-i18n="sec.otel.q">Vocês têm uma suíte para 3 noites em julho?</span></p>
+          <button class="sc-try" type="button" data-try="otel"><span data-i18n="co.sec.try">Testar com este setor</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="emlak" style="--c1:#376E6F;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/emlak.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 32 10l24 20"/><path d="M14 26v28h36V26"/><path d="M27 54V40h10v14"/><circle cx="46" cy="16" r="3"/></svg></div>
+          <h3 data-i18n="sec.emlak.name">Imobiliárias</h3>
+          <p data-i18n="sec.emlak.intro">Responde às perguntas sobre anúncios, descobre o orçamento e as preferências do comprador e passa tudo para o corretor.</p>
+          <ul class="checks"><li data-i18n="sec.emlak.a1">Explica os dados do imóvel e a comissão</li><li data-i18n="sec.emlak.a2">Pergunta região, número de quartos e orçamento</li><li data-i18n="sec.emlak.a3">Marca as visitas na agenda</li></ul>
+          <p class="sc-q"><span data-i18n="sec.emlak.q">Tem apartamento de 2 quartos à venda em Bayraklı?</span></p>
+          <button class="sc-try" type="button" data-try="emlak"><span data-i18n="co.sec.try">Testar com este setor</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="oto" style="--c1:#1C3334;--c2:#5FA3A3">
+          <div class="sc-photo"><img src="/assets/sectors/oto.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 40v-8l6-12h28l8 12h6v8Z"/><circle cx="18" cy="42" r="5"/><circle cx="46" cy="42" r="5"/><path d="M16 32h34"/><path d="M44 52l6-6M52 54l-6-6"/></svg></div>
+          <h3 data-i18n="sec.oto.name">Oficinas e concessionárias</h3>
+          <p data-i18n="sec.oto.intro">Dá informações iniciais sobre revisão e defeitos e marca o horário na oficina direto na agenda.</p>
+          <ul class="checks"><li data-i18n="sec.oto.a1">Reúne marca, modelo e o problema relatado</li><li data-i18n="sec.oto.a2">Explica as faixas de preço das revisões</li><li data-i18n="sec.oto.a3">Em problemas de segurança, avisa a equipe na hora</li></ul>
+          <p class="sc-q"><span data-i18n="sec.oto.q">Quanto custa a revisão periódica de um Egea 2019?</span></p>
+          <button class="sc-try" type="button" data-try="oto"><span data-i18n="co.sec.try">Testar com este setor</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="spor" style="--c1:#5FA3A3;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/spor.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 22v20M10 26v12M48 22v20M54 26v12M16 32h32"/><path d="M28 52c2-4 6-4 8 0"/></svg></div>
+          <h3 data-i18n="sec.spor.name">Academias e estúdios</h3>
+          <p data-i18n="sec.spor.intro">Responde sobre planos e aulas e convida para uma aula experimental.</p>
+          <ul class="checks"><li data-i18n="sec.spor.a1">Explica os preços de planos e pacotes</li><li data-i18n="sec.spor.a2">Descobre o objetivo e sugere a aula certa</li><li data-i18n="sec.spor.a3">Marca a aula experimental na agenda e lembra o aluno</li></ul>
+          <p class="sc-q"><span data-i18n="sec.spor.q">Quanto custam as aulas de pilates no reformer?</span></p>
+          <button class="sc-try" type="button" data-try="spor"><span data-i18n="co.sec.try">Testar com este setor</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="egitim" style="--c1:#5FA3A3;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/egitim.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 24 32 12l28 12-28 12Z"/><path d="M16 30v12c4 4 10 6 16 6s12-2 16-6V30"/><path d="M60 24v14"/></svg></div>
+          <h3 data-i18n="sec.egitim.name">Educação e cursos</h3>
+          <p data-i18n="sec.egitim.intro">Responde sobre programas, níveis e valores; deixa o futuro aluno pronto para a matrícula.</p>
+          <ul class="checks"><li data-i18n="sec.egitim.a1">Explica os programas e o calendário das turmas</li><li data-i18n="sec.egitim.a2">Descobre o objetivo e o nível</li><li data-i18n="sec.egitim.a3">Agenda a aula experimental e encaminha pedidos de matrícula</li></ul>
+          <p class="sc-q"><span data-i18n="sec.egitim.q">Quando começa a turma preparatória para o IELTS?</span></p>
+          <button class="sc-try" type="button" data-try="egitim"><span data-i18n="co.sec.try">Testar com este setor</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="eticaret" style="--c1:#FF4F2E;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/eticaret.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 20h40l-4 34H16Z"/><path d="M24 26v-8a8 8 0 0 1 16 0v8"/><path d="M26 38l4 4 8-8"/></svg></div>
+          <h3 data-i18n="sec.eticaret.name">Lojas online</h3>
+          <p data-i18n="sec.eticaret.intro">Responde na hora sobre tamanhos, frete e devoluções; não deixa a venda pela metade.</p>
+          <ul class="checks"><li data-i18n="sec.eticaret.a1">Informa produto, tamanho e frete</li><li data-i18n="sec.eticaret.a2">Explica as condições de devolução e troca</li><li data-i18n="sec.eticaret.a3">Passa para a equipe os problemas com pedidos</li></ul>
+          <p class="sc-q"><span data-i18n="sec.eticaret.q">Tem o vestido de linho no tamanho M? Quantos dias leva a entrega?</span></p>
+          <button class="sc-try" type="button" data-try="eticaret"><span data-i18n="co.sec.try">Testar com este setor</span> →</button>
+        </article>
+        <article class="sec-card sc-more">
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 14v36M14 32h36"/></svg></div>
+          <h3 data-i18n="sec.more.name">Não encontrou o seu setor?</h3>
+          <p data-i18n="sec.more.intro">O Mirus se adapta a qualquer empresa que recebe mensagens de clientes. Conte sobre o seu negócio e configuramos o Mirus para você.</p>
+          <a class="sc-try" href="#iletisim" data-subject="mirus"><span data-i18n="sec.more.cta">Fale com a gente</span> →</a>
+        </article>
+      </div>
+      <div class="sec-nav wrap">
+        <button class="sec-arrow" type="button" data-dir="-1" data-i18n-aria="sc.prev" aria-label="Anterior">‹</button>
+        <div class="sec-dots" id="secDots" aria-hidden="true"></div>
+        <button class="sec-arrow" type="button" data-dir="1" data-i18n-aria="sc.next" aria-label="Próximo">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CANLI DEMO -->
+  <section class="sec page" id="demo" data-page="demo">
+    <div class="wrap demo-grid">
+      <div class="demo-copy reveal">
+        <p class="eyebrow" data-i18n="co.demo.kick">Demo ao vivo</p>
+        <h2 data-i18n="co.demo.title">Escolha o seu setor e escreva para o Mirus como se fosse seu cliente.</h2>
+        <p class="demo-lede" data-i18n="co.demo.lede">Este é o Mirus de verdade. Ele responde com as informações de uma empresa de exemplo que preparamos para cada setor. Pergunte preços, peça um horário, escreva em outro idioma.</p>
+        <ul class="demo-notes">
+          <li data-i18n="co.demo.n1">As respostas são geradas por IA em tempo real.</li>
+          <li data-i18n="co.demo.n2">As empresas e os preços são exemplos; na implantação real, usamos as suas informações.</li>
+          <li data-i18n="co.demo.n3">Não compartilhe dados pessoais.</li>
+        </ul>
+        <p class="form-privacy" data-i18n-html="co.privacy.note">Como tratamos seus dados pessoais: <a href="/privacy/site/">Aviso de privacidade</a></p>
+      </div>
+      <div class="demo reveal" id="demoBox">
+        <div class="demo-sectors" id="demoSectors" role="tablist" data-i18n-aria="co.demo.pick" aria-label="Escolha um setor"></div>
+        <ul id="sectorShort" hidden>
+          <li data-k="klinik" data-i18n="sec.klinik.short">Capilar e estética</li>
+          <li data-k="dis" data-i18n="sec.dis.short">Clínica odontológica</li>
+          <li data-k="guzellik" data-i18n="sec.guzellik.short">Salão de beleza</li>
+          <li data-k="restoran" data-i18n="sec.restoran.short">Restaurante</li>
+          <li data-k="otel" data-i18n="sec.otel.short">Hotel</li>
+          <li data-k="emlak" data-i18n="sec.emlak.short">Imobiliária</li>
+          <li data-k="oto" data-i18n="sec.oto.short">Oficina</li>
+          <li data-k="spor" data-i18n="sec.spor.short">Academia</li>
+          <li data-k="egitim" data-i18n="sec.egitim.short">Curso de idiomas</li>
+          <li data-k="eticaret" data-i18n="sec.eticaret.short">Loja online</li>
+        </ul>
+        <div class="demo-win">
+          <div class="dv-head">
+            <span class="dv-ava">M</span>
+            <div><strong id="demoName">Mirus</strong><small data-i18n="co.demo.online">Mirus online</small></div>
+            <button class="demo-reset" type="button" id="demoReset" data-i18n-aria="co.demo.reset" aria-label="Nova conversa" title="Nova conversa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg></button>
+          </div>
+          <div class="demo-msgs" id="demoMsgs" aria-live="polite"></div>
+          <p class="demo-note" id="demoNote" data-i18n="demo.klinik.note" hidden>Modo clínica: pacientes que escrevem em turco não recebem preços (regras turcas de publicidade em saúde). Pacientes que escrevem do exterior recebem preços de pacotes pelo turismo de saúde. Experimente as duas perguntas.</p>
+          <div class="demo-sugg" id="demoSugg"></div>
+          <form class="composer demo-composer" id="demoForm" autocomplete="off">
+            <textarea id="demoIn" rows="1" maxlength="1500" data-i18n-ph="co.demo.ph" placeholder="Digite sua mensagem…"></textarea>
+            <button type="submit" id="demoSend" data-i18n-aria="form.send" aria-label="Enviar">→</button>
+          </form>
+          <div class="demo-lock" id="demoLock" hidden>
+            <form class="lock-card" id="lockForm" autocomplete="off">
+              <span class="lock-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span>
+              <h3 data-i18n="co.lock.title">Demo disponível só com convite</h3>
+              <p data-i18n="co.lock.desc">Digite a senha da demo que você recebeu. Se não tiver uma, fale com a gente e enviamos na hora.</p>
+              <input id="lockIn" type="password" autocomplete="off" data-i18n-ph="co.lock.ph" placeholder="Senha da demo">
+              <button class="btn primary" type="submit" data-i18n="co.lock.btn">Abrir a demo</button>
+              <p class="lock-err" id="lockErr" role="alert"></p>
+              <a class="lock-ask" href="#iletisim" data-subject="mirus" data-i18n="co.lock.ask">Pedir a senha</a>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIRUS'UN ÖZELLİKLERİ -->
+  <!-- YETENEKLER: takvim, hatırlatma, ekip, kanallar -->
+
   <section class="sec alt page" id="yetenekler">
     <div class="wrap">
       <header class="sec-head reveal">
@@ -360,6 +573,7 @@
         <p class="eyebrow" data-i18n="mirus.price.kick">Preços</p>
         <h2 data-i18n="mirus.price.title">Pague pelo que usar.</h2>
         <p data-i18n="mirus.price.lede">1,82 TL + IVA por resposta (≈2,18 TL com IVA). As primeiras 300 respostas são grátis; sem pacotes, sem fidelidade, uma única fatura no fim do mês. Só contam as respostas que o Mirus envia aos seus clientes; cada lembrete de horário também conta como uma resposta.</p>
+        <p data-i18n="mirus.pc.fee">O assistente do painel é cobrado à parte das respostas: custo da IA + 20% (+ IVA). É gratuito durante o período de teste.</p>
       </header>
       <div class="grid-3">
         <div class="card reveal">
@@ -516,7 +730,8 @@
 <nav class="pager" id="pager" aria-label="Páginas" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=311026i" defer></script>
+<script src="/site.js?v=161226r" defer></script>
+<script src="/mirus3d.js?v=161226r" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

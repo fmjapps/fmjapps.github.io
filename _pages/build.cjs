@@ -50,7 +50,7 @@ const shot = (app, s, lang) => '/assets/shots/' + lang + '/' + app.id + '-' + s[
 const CSP = "default-src 'self'; script-src 'self' https://mirus.fmjapps.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://mirus.fmjapps.com; frame-src; object-src 'none'; base-uri 'self'; form-action 'self'";
 
 // Uygulama sayfalarının üst menüsü: sitenin diğer sayfalarındakiyle birebir aynı (metin ve adres o dilin)
-const NAV_TR = { 'co.hero.cta2': 'Mirus’u tanıyın', 'nav.sectors': 'Sektörler', 'nav.demo': 'Canlı demo', 'nav.features': 'Özellikler', 'qr.name': '3D QR Menü', 'web.name': 'Web Sitesi', 'nav.apps': 'Uygulamalar', 'nav.about': 'Hakkımızda', 'co.refs.t': 'Referanslarımız', 'co.refs.web': 'Web sitesi', 'co.refs.qr': 'QR menü', 'pk.buy': 'Satın al', 'nav.contact': 'İletişim' };
+const NAV_TR = { 'nav.oursol': 'Çözümlerimiz', 'nav.mobile': 'Mobil Uygulamalar', 'home.s.qr': 'QR Menü', 'home.s.otomat': 'Öneri ve Şikâyet QR Sistemi', 'home.s.3d': '3D Menü Modelleme', 'home.s.mudavim': 'Müdavim', 'web.name': 'Web Sitesi', 'nav.about': 'Hakkımızda', 'co.refs.t': 'Referanslarımız', 'co.refs.web': 'Web sitesi', 'co.refs.qr': 'QR menü', 'co.refs.webqr': 'Web sitesi + QR sistemi', 'pk.buy': 'Satın al', 'nav.contact': 'İletişim' };
 const NAV_DICT = {};
 function navTx(lang, k) {
   if (lang === 'tr') return NAV_TR[k];
@@ -64,21 +64,22 @@ function siteNav(lang) {
   const caret = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>';
   return `
       <div class="nav-drop">
-        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true">Mirus ${caret}</button>
-        <div class="drop-menu">
-          <a href="${L}/mirus/">${x('co.hero.cta2')}</a>
-          <a href="${homeOf(lang, 'sektorler')}">${x('nav.sectors')}</a>
-          <a href="${homeOf(lang, 'demo')}">${x('nav.demo')}</a>
-          <a href="${homeOf(lang, 'yetenekler')}">${x('nav.features')}</a>
+        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span>${x('nav.oursol')}</span> ${caret}</button>
+        <div class="drop-menu sol-menu">
+          <a href="${L}/mirus/">Mirus</a>
+          <a href="${lang === 'tr' ? '/web-sitesi/' : L + '/website/'}">${x('web.name')}</a>
+          <a href="${L}/qr-menu/">${x('home.s.qr')}</a>
+          <a href="${homeOf(lang, 'c-otomat')}">${x('home.s.otomat')}</a>
+          <a href="${L}/qr-menu/#fiyat">${x('home.s.3d')}</a>
+          <a href="${homeOf(lang, 'c-mudavim')}">${x('home.s.mudavim')}</a>
         </div>
       </div>
-      <a href="${L}/qr-menu/">${x('qr.name')}</a>
-      <a href="${lang === 'tr' ? '/web-sitesi/' : L + '/website/'}">${x('web.name')}</a>
-      <a href="${appsPath(lang)}">${x('nav.apps')}</a>
+      <a href="${appsPath(lang)}">${x('nav.mobile')}</a>
       <a href="${aboutPath(lang)}">${x('nav.about')}</a>
       <div class="nav-drop refs-drop">
         <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span>${x('co.refs.t')}</span> ${caret}</button>
         <div class="drop-menu refs-menu">
+          <a class="ref" href="https://marmarayotomat.com/" target="_blank" rel="noopener"><span class="mm-logo"><img src="/assets/refs/marmaray.png" alt="" width="101" height="88"><span><b>MARMARAY</b><small>OTOMAT</small></span></span><small>${x('co.refs.webqr')}</small></a>
           <a class="ref" href="https://unipakt.com/" target="_blank" rel="noopener"><span class="ref-logo ref-unipakt" role="img" aria-label="UniPakt"></span><small>${x('co.refs.web')}</small></a>
           <a class="ref" href="https://qr.fmjapps.com/americano" target="_blank" rel="noopener"><span class="ref-logo ref-americano" role="img" aria-label="Americano Concept Coffee"></span><small>${x('co.refs.qr')}</small></a>
         </div>
@@ -179,7 +180,7 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${BASE + urlOf(app
 <link rel="icon" href="/assets/favicon-16.png" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/app.css?v=311026i">
+<link rel="stylesheet" href="/app.css?v=161226r">
 <script src="/app.js"></script>
 </head>
 <body style="--acc:${app.acc}${app.acc2 ? ';--acc-2:' + app.acc2 : ''}">

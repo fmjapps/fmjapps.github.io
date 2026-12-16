@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, follow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ऑर्डर · FMJ Apps</title>
-<meta name="description" content="वेबसाइट या QR मेन्यू ऑर्डर करें (वैकल्पिक रूप से 3D मॉडल और ऑगमेंटेड रियलिटी ऐड-ऑन के साथ): खाता बनाने की ज़रूरत नहीं, भुगतान iyzico से सुरक्षित।">
+<meta name="description" content="वेबसाइट या QR मेन्यू ऑर्डर करें: अकाउंट की ज़रूरत नहीं, भुगतान iyzico से सुरक्षित।">
 <meta name="theme-color" content="#1C3334">
 <link rel="canonical" href="https://fmjapps.com/hi/order/">
 <link rel="alternate" hreflang="tr" href="https://fmjapps.com/siparis/">
@@ -34,7 +34,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=311026i">
+<link rel="stylesheet" href="/site.css?v=161226r">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -77,21 +77,22 @@
     </a>
     <nav class="links" aria-label="Bölümler">
       <div class="nav-drop">
-        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true">Mirus <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
-        <div class="drop-menu">
-          <a href="/hi/mirus/" data-en-href="/en/mirus/" data-i18n="co.hero.cta2">Mirus के बारे में जानें</a>
-          <a href="/hi/#sektorler" data-en-href="/en/#sektorler" data-i18n="nav.sectors">सेक्टर</a>
-          <a href="/hi/#demo" data-en-href="/en/#demo" data-i18n="nav.demo">लाइव डेमो</a>
-          <a href="/hi/#yetenekler" data-en-href="/en/#yetenekler" data-i18n="nav.features">विशेषताएँ</a>
+        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="nav.oursol">हमारे समाधान</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+        <div class="drop-menu sol-menu">
+          <a href="/hi/mirus/" data-en-href="/en/mirus/">Mirus</a>
+          <a href="/hi/website/" data-en-href="/en/website/" data-i18n="web.name">वेबसाइट</a>
+          <a href="/hi/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QR मेन्यू</a>
+          <a href="/hi/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">सुझाव और शिकायत QR सिस्टम</a>
+          <a href="/hi/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D मेन्यू मॉडलिंग</a>
+          <a href="/hi/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">लॉयल्टी कार्ड</a>
         </div>
       </div>
-      <a href="/hi/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="qr.name">3D QR Menu</a>
-      <a href="/hi/website/" data-en-href="/en/website/" data-i18n="web.name">वेबसाइट</a>
-      <a href="/hi/apps/" data-en-href="/en/apps/" data-i18n="nav.apps">ऐप</a>
+      <a href="/hi/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">मोबाइल ऐप्स</a>
       <a href="/hi/about/" data-en-href="/en/about/" data-i18n="nav.about">हमारे बारे में</a>
       <div class="nav-drop refs-drop">
         <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="co.refs.t">हमारे क्लाइंट</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
         <div class="drop-menu refs-menu">
+          <a class="ref" href="https://marmarayotomat.com/" target="_blank" rel="noopener"><span class="mm-logo"><img src="/assets/refs/marmaray.png" alt="" width="101" height="88"><span><b>MARMARAY</b><small>OTOMAT</small></span></span><small data-i18n="co.refs.webqr">वेबसाइट + QR सिस्टम</small></a>
           <a class="ref" href="https://unipakt.com/" target="_blank" rel="noopener"><span class="ref-logo ref-unipakt" role="img" aria-label="UniPakt"></span><small data-i18n="co.refs.web">वेबसाइट</small></a>
           <a class="ref" href="https://qr.fmjapps.com/americano" target="_blank" rel="noopener"><span class="ref-logo ref-americano" role="img" aria-label="Americano Concept Coffee"></span><small data-i18n="co.refs.qr">QR मेन्यू</small></a>
         </div>
@@ -150,36 +151,6 @@
                 <small data-i18n="ord.qr.desc">डिजिटल मेन्यू, एडमिन पैनल, QR टेबल कार्ड, उपयोग गाइड</small>
               </span>
             </label>
-          </div>
-
-          <!-- QR Menü eki: 3D model ve artırılmış gerçeklik (fiyat ve koşullar: mesafeli satış sözleşmesi madde 03-06).
-               Varsayılan kapalı; açılınca ürün sayısı, fotoğraf seçeneği ve fiyat görünür. -->
-          <div class="o-ek" data-for="qr" hidden>
-            <label class="o-addon">
-              <input type="checkbox" name="ek3d" id="ek3d">
-              <span class="o-addon-in">
-                <span class="o-switch" aria-hidden="true"></span>
-                <span class="o-addon-txt">
-                  <b data-i18n-html="ord.ek.t">3D मॉडल और ऑगमेंटेड रियलिटी जोड़ें <i class="o-new">नया</i> <em>वैकल्पिक</em></b>
-                  <small data-i18n="ord.ek.d">प्रति उत्पाद +100 TL + वैट (KDV)। आपके ग्राहक फ़ोन पर उत्पाद को 3D में घुमाकर देख सकते हैं और उसके आयाम जान सकते हैं; समर्थित फ़ोन पर वे उसे मेज़ पर असली आकार में भी देख सकते हैं।</small>
-                </span>
-              </span>
-            </label>
-
-            <div class="o-3d" data-ek="3d" hidden>
-              <label class="o-field"><span data-i18n="ord.ek.q">कितने उत्पादों के लिए 3D मॉडल तैयार करें?</span>
-                <span class="o-qty">
-                  <input name="urun3d" id="urun3d" type="number" inputmode="numeric" min="1" max="200" step="1" placeholder="जैसे 15" data-i18n-ph="ord.ek.ph">
-                  <i id="urun3dSum">ürün × 100 TL + KDV</i>
-                </span>
-              </label>
-              <div class="o-radios" role="radiogroup" aria-label="फ़ोटो" data-i18n-aria="ord.ek.photos">
-                <label class="o-check"><input type="radio" name="foto" value="ben" checked><span data-i18n-html="ord.ek.r1"><b>फ़ोटो मैं खुद खींचूँगा/खींचूँगी।</b> हर उत्पाद की कम से कम 5 फ़ोटो और उसके आयाम काफ़ी हैं; फ़ोटो कैसे खींचनी है, यह हम समझा देंगे।</span></label>
-                <label class="o-check"><input type="radio" name="foto" value="cekim"><span data-i18n-html="ord.ek.r2"><b>मुझे प्रोडक्ट शूट चाहिए</b> (केवल इज़मिर में): हम आपके व्यवसाय पर आकर शूट करेंगे, +1,000 TL + वैट (KDV), एक बार की विज़िट।</span></label>
-              </div>
-              <p class="o-domain-res bad" id="cekimRes" aria-live="polite"></p>
-              <p class="o-note" data-i18n-html="ord.ek.note">हम मॉडल तैयार करके आपको प्रीव्यू के रूप में दिखाते हैं; आपकी मंज़ूरी के बाद उन्हें आपके मेन्यू में जोड़ देते हैं। अपने फ़ोन पर लाइव उदाहरण आज़माएँ: <a href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener">qr.fmjapps.com/fmj-3d-deneme</a></p>
-            </div>
           </div>
         </fieldset>
 
@@ -261,8 +232,6 @@
           <label class="o-check"><input type="checkbox" name="sozlesme"><span data-i18n-html="ord.c.terms">मैंने <a href="/sozlesmeler/mesafeli-satis/" target="_blank" rel="noopener">दूरस्थ बिक्री अनुबंध</a> और <a href="/sozlesmeler/teslimat-iade/" target="_blank" rel="noopener">डिलीवरी एवं वापसी की शर्तें</a> पढ़ ली हैं और उन्हें स्वीकार करता/करती हूँ।</span></label>
           <p class="o-note" id="trLegal" data-i18n="ord.c.legaltr" hidden>अनुबंध और सूचना के पाठ तुर्की भाषा में हैं।</p>
           <label class="o-check" data-for="web"><input type="checkbox" name="alanAdiOnay"><span data-i18n="ord.c.domain">मैं चाहता/चाहती हूँ कि भुगतान के तुरंत बाद डोमेन नाम मेरे नाम पर पंजीकृत किया जाए; मैं समझता/समझती हूँ कि पंजीकरण हो जाने पर इस मद के लिए मेरा वापसी का अधिकार समाप्त हो जाता है।</span></label>
-          <label class="o-check" data-ek="3d" hidden><input type="checkbox" name="onay3d"><span data-i18n="ord.c.3d">मैं चाहता/चाहती हूँ कि वापसी की अवधि के दौरान 3D मॉडल तैयार करके मेरे मेन्यू में जोड़े जाएँ; मैं समझता/समझती हूँ कि प्रकाशित हो चुके मॉडलों के लिए मेरा वापसी का अधिकार समाप्त हो जाता है।</span></label>
-          <label class="o-check" data-cekim hidden><input type="checkbox" name="cekimOnay"><span data-i18n="ord.c.shoot">मैं चाहता/चाहती हूँ कि वापसी की अवधि के दौरान प्रोडक्ट शूट किया जाए; मैं समझता/समझती हूँ कि शूट हो जाने पर इस मद के लिए मेरा वापसी का अधिकार समाप्त हो जाता है।</span></label>
           <p class="o-note" data-i18n-html="ord.c.privacy">आपके ऑर्डर को पूरा करने और इनवॉइस जारी करने के लिए आपके व्यक्तिगत डेटा का उपयोग किया जाता है: <a href="/privacy/site/" target="_blank" rel="noopener">गोपनीयता और KVKK सूचना</a>। हमें आपके कार्ड की जानकारी कभी नहीं मिलती; भुगतान iyzico के पेज पर होता है।</p>
           <button class="btn primary o-pay" type="submit" id="payBtn"><span data-i18n="ord.c.pay">भुगतान के दायित्व के साथ ऑर्डर की पुष्टि करें</span> <b aria-hidden="true">→</b></button>
           <img class="o-paylogos" src="/assets/pay/iyzico-band-colored.png" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy" width="429" height="32">
@@ -329,8 +298,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=311026i" defer></script>
-<script src="/siparis/siparis.js?v=311026i" defer></script>
+<script src="/site.js?v=161226r" defer></script>
+<script src="/siparis/siparis.js?v=161226r" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

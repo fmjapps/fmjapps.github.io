@@ -43,7 +43,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=311026i">
+<link rel="stylesheet" href="/site.css?v=161226r">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -88,21 +88,22 @@
     </a>
     <nav class="links" aria-label="Sezioni" data-i18n-aria="nav.sections">
       <div class="nav-drop">
-        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true">Mirus <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
-        <div class="drop-menu">
-          <a href="/it/mirus/" data-en-href="/en/mirus/" data-i18n="co.hero.cta2">Scopra Mirus</a>
-          <a href="/it/#sektorler" data-en-href="/en/#sektorler" data-i18n="nav.sectors">Settori</a>
-          <a href="/it/#demo" data-en-href="/en/#demo" data-i18n="nav.demo">Demo dal vivo</a>
-          <a href="/it/#yetenekler" data-en-href="/en/#yetenekler" data-i18n="nav.features">Funzionalità</a>
+        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="nav.oursol">Le nostre soluzioni</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+        <div class="drop-menu sol-menu">
+          <a href="/it/mirus/" data-en-href="/en/mirus/">Mirus</a>
+          <a href="/it/website/" data-en-href="/en/website/" data-i18n="web.name">Sito web</a>
+          <a href="/it/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">Menu QR</a>
+          <a href="/it/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">Sistema QR per suggerimenti e reclami</a>
+          <a href="/it/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">Modellazione 3D del menu</a>
+          <a href="/it/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Carta fedeltà</a>
         </div>
       </div>
-      <a href="/it/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="qr.name">3D QR Menu</a>
-      <a href="/it/website/" data-en-href="/en/website/" data-i18n="web.name">Sito web</a>
-      <a href="/it/apps/" data-en-href="/en/apps/" data-i18n="nav.apps">App</a>
+      <a href="/it/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">App mobili</a>
       <a href="/it/about/" data-en-href="/en/about/" data-i18n="nav.about">Chi siamo</a>
       <div class="nav-drop refs-drop">
         <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="co.refs.t">I nostri clienti</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
         <div class="drop-menu refs-menu">
+          <a class="ref" href="https://marmarayotomat.com/" target="_blank" rel="noopener"><span class="mm-logo"><img src="/assets/refs/marmaray.png" alt="" width="101" height="88"><span><b>MARMARAY</b><small>OTOMAT</small></span></span><small data-i18n="co.refs.webqr">Sito web + sistema QR</small></a>
           <a class="ref" href="https://unipakt.com/" target="_blank" rel="noopener"><span class="ref-logo ref-unipakt" role="img" aria-label="UniPakt"></span><small data-i18n="co.refs.web">Sito web</small></a>
           <a class="ref" href="https://qr.fmjapps.com/americano" target="_blank" rel="noopener"><span class="ref-logo ref-americano" role="img" aria-label="Americano Concept Coffee"></span><small data-i18n="co.refs.qr">Menu QR</small></a>
         </div>
@@ -144,10 +145,10 @@
             <span class="ho-p"><b data-i18n="pk.qr.price">1.450 TL</b> <small data-i18n="qr.hero.opt1.per">+ IVA / anno</small></span>
             <span class="ho-buy"><span data-i18n="pk.buy">Acquista ora</span> →</span>
           </a>
-          <a class="hero-opt hero-opt3d" href="/it/order/?paket=qr&amp;ek=3d" data-en-href="/en/order/?paket=qr&amp;ek=3d">
+          <a class="hero-opt hero-opt3d" href="#iletisim" data-subject="qrmenu">
             <span class="ho-t"><span data-i18n="qr.hero.opt2">QR Menu + 3D</span> <b class="kick3d">3D</b></span>
-            <span class="ho-p"><b>+100 TL</b> <small data-i18n="qr.hero.opt2.per">+ IVA / prodotto</small></span>
-            <span class="ho-buy"><span data-i18n="pk.buy">Acquista ora</span> →</span>
+            <span class="ho-p"><b data-i18n="qr.quote">Richieda un preventivo</b></span>
+            <span class="ho-buy"><span data-i18n="qr.quote.go">Ci scriva</span> →</span>
           </a>
         </div>
       </div>
@@ -435,12 +436,12 @@
       <div class="pk-card pk-addon reveal">
         <div class="pk-top">
           <h3><span data-i18n="pk.ar.name">Modelli 3D e realtà aumentata</span> <i class="ar-new" data-i18n="qr.new">Novità</i></h3>
-          <p class="pk-price"><b data-i18n="pk.ar.price">+100 TL</b> <span data-i18n="pk.ar.per">+ IVA / prodotto (120 TL a prodotto in totale)</span></p>
+          <p class="pk-price"><b data-i18n="pk.ar.price">Richieda un preventivo</b> <span data-i18n="pk.ar.per">prezzo in base al numero di prodotti</span></p>
           <p class="pk-extra" data-i18n="pk.ar.only">Opzione aggiuntiva facoltativa di QR Menu; non si vende da sola. È Lei a scegliere per quanti prodotti creare il modello.</p>
         </div>
-        <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f1">Modelli 3D dei prodotti che sceglie; “Vedi in 3D”, “Dimensioni” e, sui telefoni compatibili, “Vedi sul tavolo” nel Suo menu</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f2">Ogni modello è scalato alla grandezza reale e Le viene inviato per l’approvazione prima della pubblicazione</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f3">Servizio fotografico dei prodotti facoltativo a İzmir: +1.000 TL + IVA, una sola visita</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f4">Esempio: 15 prodotti + servizio fotografico + QR Menu = 3.950 TL + IVA (totale 4.740 TL), 1 anno</span></li></ul>
+        <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f1">Modelli 3D dei prodotti che sceglie; “Vedi in 3D”, “Dimensioni” e, sui telefoni compatibili, “Vedi sul tavolo” nel Suo menu</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f2">Ogni modello è scalato alla grandezza reale e Le viene inviato per l’approvazione prima della pubblicazione</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f3">Servizio fotografico dei prodotti a İzmir (facoltativo)</span></li></ul>
         <div class="pk-actions">
-          <a class="btn primary" href="/it/order/?paket=qr&amp;ek=3d" data-en-href="/en/order/?paket=qr&amp;ek=3d"><span data-i18n="qr.ar.buy">Acquista QR Menu + 3D/AR</span> <b aria-hidden="true">→</b></a>
+          <a class="btn primary" href="#iletisim" data-subject="qrmenu"><span data-i18n="qr.ar.buy">Preventivo per il 3D</span> <b aria-hidden="true">→</b></a>
           <a class="btn ghost" href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener" data-i18n="qr.ar.try">Apri la demo dal vivo</a>
         </div>
       </div>
@@ -461,10 +462,10 @@
         <details name="faq"><summary data-i18n="qr.q4">Non ho foto dei miei piatti. È un problema?</summary><p data-i18n="qr.a4">Per niente. Con l’attivazione aggiungiamo immagini di esempio ai piatti. In seguito potrà sostituirle caricando le Sue foto dal telefono.</p></details>
         <details name="faq"><summary data-i18n="qr.q5">I clienti possono ordinare o pagare tramite il menu?</summary><p data-i18n="qr.a5">No. QR Menu mostra il Suo menu; ordini e pagamenti continuano come di consueto nel Suo locale.</p></details>
         <details name="faq"><summary data-i18n="qr.q6">Quanto tempo richiede l’attivazione?</summary><p data-i18n="qr.a6">Appena ci invia la foto del menu e il Suo logo, lo attiviamo rapidamente; nella maggior parte dei casi è online il giorno stesso.</p></details>
-        <details name="faq"><summary data-i18n="qr.q7">Quanto costa?</summary><p data-i18n="qr.a7">QR Menu costa 1.450 TL + IVA (totale 1.740 TL) all’anno. L’opzione facoltativa dei modelli 3D e della realtà aumentata costa 100 TL + IVA per prodotto. Può ordinare con il pulsante “Acquista ora” qui sopra oppure scriverci per qualsiasi domanda.</p></details>
+        <details name="faq"><summary data-i18n="qr.q7">Quanto costa?</summary><p data-i18n="qr.a7">Menu QR costa 1.450 TL + IVA all'anno (1.740 TL in totale). Per il modulo facoltativo con modelli 3D e realtà aumentata, ci indichi il numero di prodotti e le invieremo un preventivo. Può ordinare Menu QR con il pulsante “Acquista” qui sopra.</p></details>
         <details name="faq"><summary data-i18n="qr.q8">Cosa devo inviare per un modello 3D?</summary><p data-i18n="qr.a8">Almeno 5 foto nitide di ogni prodotto, scattate da angolazioni diverse, più le sue dimensioni (altezza e lato più lungo o diametro). Le spieghiamo come scattarle; nelle foto deve esserci solo il prodotto. Creiamo il modello, Le mostriamo un’anteprima e lo aggiungiamo al Suo menu dopo la Sua approvazione.</p></details>
         <details name="faq"><summary data-i18n="qr.q9">“Vedi sul tavolo” funziona su tutti i telefoni?</summary><p data-i18n="qr.a9">No. Dipende dalla fotocamera, dai sensori e dal browser del telefono; funziona sulla maggior parte degli iPhone recenti e sui telefoni Android compatibili con ARCore. Su superfici scure, lucide o uniformi può far fatica a trovare il piano. Sui telefoni non compatibili i clienti possono comunque ruotare il prodotto in 3D e vederne le dimensioni.</p></details>
-        <details name="faq"><summary data-i18n="qr.q10">Potete scattare voi le foto per noi?</summary><p data-i18n="qr.a10">Sì, se si trova in provincia di İzmir: veniamo una volta nel Suo locale e fotografiamo i prodotti per 1.000 TL + IVA. Fuori da İzmir, le foto le scatta Lei e noi Le spieghiamo come fare per iscritto e in video.</p></details>
+        <details name="faq"><summary data-i18n="qr.q10">Potete scattare voi le foto per noi?</summary><p data-i18n="qr.a10">Se si trova nella provincia di İzmir, sì: veniamo una volta nella sua attività e fotografiamo i prodotti; il costo è indicato nel preventivo. Fuori da İzmir le foto le scatta lei; le spieghiamo come fare con istruzioni scritte e video.</p></details>
       </div>
     </div>
   </section>
@@ -539,9 +540,9 @@
 <nav class="pager" id="pager" aria-label="Pagine" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=311026i" defer></script>
+<script src="/site.js?v=161226r" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
-<script src="/qr-menu/qr-hero.js?v=311026i" defer></script>
+<script src="/qr-menu/qr-hero.js?v=161226r" defer></script>
 </body>
 </html>

@@ -43,7 +43,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=311026i">
+<link rel="stylesheet" href="/site.css?v=161226r">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -88,21 +88,22 @@
     </a>
     <nav class="links" aria-label="Bagian" data-i18n-aria="nav.sections">
       <div class="nav-drop">
-        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true">Mirus <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
-        <div class="drop-menu">
-          <a href="/id/mirus/" data-en-href="/en/mirus/" data-i18n="co.hero.cta2">Kenali Mirus</a>
-          <a href="/id/#sektorler" data-en-href="/en/#sektorler" data-i18n="nav.sectors">Sektor</a>
-          <a href="/id/#demo" data-en-href="/en/#demo" data-i18n="nav.demo">Demo langsung</a>
-          <a href="/id/#yetenekler" data-en-href="/en/#yetenekler" data-i18n="nav.features">Fitur</a>
+        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="nav.oursol">Solusi kami</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+        <div class="drop-menu sol-menu">
+          <a href="/id/mirus/" data-en-href="/en/mirus/">Mirus</a>
+          <a href="/id/website/" data-en-href="/en/website/" data-i18n="web.name">Situs Web</a>
+          <a href="/id/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">Menu QR</a>
+          <a href="/id/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">Sistem QR Saran &amp; Keluhan</a>
+          <a href="/id/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">Pemodelan Menu 3D</a>
+          <a href="/id/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Kartu Loyalitas</a>
         </div>
       </div>
-      <a href="/id/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="qr.name">3D QR Menu</a>
-      <a href="/id/website/" data-en-href="/en/website/" data-i18n="web.name">Situs Web</a>
-      <a href="/id/apps/" data-en-href="/en/apps/" data-i18n="nav.apps">Aplikasi</a>
+      <a href="/id/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">Aplikasi seluler</a>
       <a href="/id/about/" data-en-href="/en/about/" data-i18n="nav.about">Tentang kami</a>
       <div class="nav-drop refs-drop">
         <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="co.refs.t">Klien kami</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
         <div class="drop-menu refs-menu">
+          <a class="ref" href="https://marmarayotomat.com/" target="_blank" rel="noopener"><span class="mm-logo"><img src="/assets/refs/marmaray.png" alt="" width="101" height="88"><span><b>MARMARAY</b><small>OTOMAT</small></span></span><small data-i18n="co.refs.webqr">Situs web + sistem QR</small></a>
           <a class="ref" href="https://unipakt.com/" target="_blank" rel="noopener"><span class="ref-logo ref-unipakt" role="img" aria-label="UniPakt"></span><small data-i18n="co.refs.web">Situs web</small></a>
           <a class="ref" href="https://qr.fmjapps.com/americano" target="_blank" rel="noopener"><span class="ref-logo ref-americano" role="img" aria-label="Americano Concept Coffee"></span><small data-i18n="co.refs.qr">Menu QR</small></a>
         </div>
@@ -130,31 +131,49 @@
 <main id="top">
 
   <!-- GİRİŞ -->
-  <section class="hero page">
+  <section class="hero page" data-page="hero">
     <span class="glow g1" aria-hidden="true"></span>
     <span class="glow g2" aria-hidden="true"></span>
     <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow" data-i18n="mirus.hero.kick">Mirus · Asisten pelanggan AI untuk bisnis</p>
-        <h1 data-i18n-html="mirus.hero.h1">Pelanggan menulis pukul 02:14 dini hari, <span class="grad">dibalas pukul 02:14.</span></h1>
-        <p class="lede" data-i18n="mirus.hero.lede">Mirus membalas pesan yang masuk ke WhatsApp, Instagram, Messenger, dan situs web bisnis Anda dalam hitungan detik, dalam bahasa pelanggan sendiri dan berdasarkan informasi Anda. Ia juga membalas komentar di postingan Anda dan mengirim pesan pribadi kepada yang berkomentar. Ia mencatat janji temu ke kalender Anda, mengingatkan sehari sebelumnya, dan meneruskan hal yang perlu ke karyawan yang tepat.</p>
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="co.hero.kick">Mirus · Asisten pelanggan berbasis AI</p>
+        <h1 data-i18n-html="co.hero.h1">Jangan kehilangan pelanggan <span class="grad">karena pesan tak terbalas.</span></h1>
+        <p class="lede" data-i18n="co.hero.lede2">Didukung Gemini, AI dari Google, Mirus membalas pesan WhatsApp, Instagram, Messenger, dan situs web Anda 24/7, dalam bahasa pelanggan dan dengan informasi Anda.</p>
+        <ul class="hero-feats">
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span data-i18n="mirus.f1.t">Membalas seketika</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5s1.2-6.1 3.6-8.5Z"/></svg></span><span data-i18n="mirus.f2.t">Berbicara dalam bahasa pelanggan</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 14.5l2 2 4-4"/></svg></span><span data-i18n="co.hero.f3">Mencatat janji temu ke kalender</span></li>
+        </ul>
+        <div class="price-strip">
+          <div class="ps-top">
+            <strong data-i18n="co.price.rate">1,82 TL + PPN per balasan</strong>
+            <span class="ps-free" data-i18n="mirus.p1.t">300 balasan pertama gratis</span>
+          </div>
+          <ul class="ps-chips">
+            <li data-i18n="co.price.vat">≈2,18 TL termasuk PPN</li>
+            <li data-i18n="co.price.c1">Tanpa paket</li>
+            <li data-i18n="co.price.c2">Tanpa komitmen</li>
+            <li data-i18n="co.price.c3">Satu tagihan per bulan</li>
+            <li><a class="ps-more" href="#fiyat"><span data-i18n="co.price.more">Detail harga</span> →</a></li>
+          </ul>
+        </div>
         <div class="actions">
-          <a class="btn primary" href="/id/#demo" data-en-href="/en/#demo"><span data-i18n="co.hero.cta1">Coba demo langsung</span> <b aria-hidden="true">→</b></a>
+          <a class="btn primary" href="#demo"><span data-i18n="co.hero.cta1">Coba demo langsung</span> <b aria-hidden="true">→</b></a>
           <a class="btn ghost" href="#iletisim" data-subject="mirus" data-i18n="mirus.cta.demo">Minta demo</a>
         </div>
-        <a class="mirus-note" href="#iletisim" data-subject="mirus"><span class="tn-tag" data-i18n="mirus.wait.tag">Chat situs siap</span><span class="tn-text" data-i18n="mirus.wait.note">Kami bisa langsung memasang Mirus untuk gelembung chat di situs web Anda. Koneksi WhatsApp, Instagram, dan Messenger dibuka setelah persetujuan Meta selesai.</span><span class="tn-short" data-i18n="mirus.wait.short">Chat situs sekarang; WhatsApp, Instagram, dan Messenger setelah persetujuan Meta.</span><b class="tn-go" aria-hidden="true">→</b></a>
+        <div class="trust-pr">
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><p><strong data-i18n="mirus.trust.meta.t">Disetujui Meta</strong><span data-i18n="mirus.trust.meta.d">Koneksi WhatsApp, Instagram, dan Messenger telah lolos tinjauan aplikasi Meta.</span></p></div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><p><strong data-i18n="mirus.trust.g.t">Kontrak Google Cloud</strong><span data-i18n="mirus.trust.g.d">Balasan dibuat dengan model Gemini milik Google di wilayah Uni Eropa, di bawah kontrak Google Cloud.</span></p></div>
+        </div>
       </div>
-      <div class="device reveal" data-play aria-hidden="true">
-        <div class="dv-head">
-          <span class="dv-ava">M</span>
-          <div><strong data-i18n="co.demo.clinic">Contoh Klinik Rambut · WhatsApp</strong><small data-i18n="co.demo.online">Mirus online</small></div>
-        </div>
-        <div class="dv-body">
-          <div class="msg in anim">Hi, I live in Germany. Can I book an online consultation for a hair transplant next week?<time>02:14</time></div>
-          <div class="msg out anim">Hello! Of course. We have online pre-consultations on Tuesday at 10:00 or Wednesday at 15:00. Which one suits you? Please don’t share health details here; our doctor will assess them at your consultation.<time>02:14 · Mirus</time></div>
-          <div class="msg note anim" data-i18n="co.demo.note">Calon pelanggan baru tersimpan · menunggu tim Anda besok pagi</div>
-        </div>
-        <p class="dv-cap" data-i18n="mirus.demo.cap">Dari uji coba dengan profil klinik contoh yang memiliki izin wisata kesehatan, diringkas. Pasien yang menulis dalam bahasa Turki tidak diberi tahu harga.</p>
+
+      <!-- Mirus heykeli: köşeli 3B büst (mirus3d.js çizer) -->
+      <div class="mirus" id="mirus">
+        <span class="t-glow" aria-hidden="true"></span>
+        <canvas id="tCanvas" aria-hidden="true"></canvas>
+        <p class="t-say" id="tSay" aria-live="polite">Merhaba! Size nasıl yardımcı olabilirim?</p>
+        <div class="t-chip"><i></i><span data-i18n="co.mirus.online">Mirus online · 24/7</span></div>
+        <button class="t-hit" id="tHit" type="button" data-i18n-aria="co.mirus.hello" aria-label="Sapa Mirus"></button>
       </div>
     </div>
   </section>
@@ -273,13 +292,207 @@
           <p data-i18n="mirus.km.keep.d">Anda mengatur di panel berapa hari percakapan disimpan; dalam mode klinik, standarnya 365 hari. Setelah masa itu berakhir, percakapan dihapus dan janji temu tetap ada di kalender. Halaman pemberitahuan privasi KVKK Anda otomatis menampilkan bagian data kesehatan dan jangka waktu ini.</p>
         </div>
       </div>
-      <p class="km-note reveal"><span data-i18n="mirus.km.demo">Demo langsung memiliki dua contoh: Klinik Gigi Lina tidak pernah memberi tahu harga kepada siapa pun. Klinik Rambut Nova adalah contoh wisata kesehatan; klinik ini memberi tahu harga kepada orang yang menulis dalam bahasa asing, tetapi tidak kepada yang menulis dalam bahasa Turki.</span> <a href="/id/#demo" data-en-href="/en/#demo" data-i18n="co.hero.cta1">Coba demo langsung</a></p>
+      <p class="km-note reveal"><span data-i18n="mirus.km.demo">Demo langsung memiliki dua contoh: Klinik Gigi Lina tidak pernah memberi tahu harga kepada siapa pun. Klinik Rambut Nova adalah contoh wisata kesehatan; klinik ini memberi tahu harga kepada orang yang menulis dalam bahasa asing, tetapi tidak kepada yang menulis dalam bahasa Turki.</span> <a href="#demo" data-i18n="co.hero.cta1">Coba demo langsung</a></p>
       <p class="km-legal reveal" data-i18n="mirus.km.legal">Mode klinik dirancang untuk memudahkan Anda bekerja sesuai dengan Peraturan Turki tentang Kegiatan Promosi dan Informasi dalam Layanan Kesehatan dan KVKK; mode ini bukan pengganti nasihat hukum.</p>
     </div>
   </section>
 
   <!-- KONTROL -->
   <!-- YETENEKLER: takvim, hatırlatma, ekip, kanallar -->
+  <!-- PANEL SOHBETİ: yapay zekâya yazarak soru sorma ve ayar değiştirme -->
+  <section class="sec page" id="panel-sohbet">
+    <div class="wrap split panel-chat">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="mirus.pc.kick">Baru · AI di panel</p>
+        <h2 data-i18n="mirus.pc.h">Tulis di panel, Mirus yang kerjakan.</h2>
+        <p data-i18n="mirus.pc.p">Di panel pelanggan tersedia obrolan berbasis AI. Tanyakan yang ingin Anda ketahui atau tulis perubahan yang Anda inginkan; tak perlu mencari-cari di layar pengaturan.</p>
+        <p class="pc-fee" data-i18n="mirus.pc.fee">Asisten panel ditagih terpisah dari balasan: biaya AI + 20% (+ PPN). Gratis selama masa uji coba.</p>
+      </div>
+      <div class="card pc-demo reveal">
+        <p class="me" data-i18n="mirus.pc.q1">Siapa saja yang mengirim pesan hari ini?</p>
+        <p class="bot" data-i18n="mirus.pc.a1">Saya rangkum untuk Anda siapa yang mengirim pesan hari ini dan apa yang mereka inginkan.</p>
+        <p class="me" data-i18n="mirus.pc.q2">Mulai sekarang, tawarkan janji temu dulu kepada yang bertanya harga.</p>
+        <p class="bot" data-i18n="mirus.pc.a2">Perubahannya sudah saya siapkan; setujui dan akan saya terapkan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKTÖRLER -->
+  <section class="sec alt page" id="sektorler" data-page="sektorler">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow" data-i18n="co.sec.kick">Sektor</p>
+        <h2 data-i18n="co.sec.title">Di setiap sektor, dalam bahasa pelanggan Anda.</h2>
+        <p data-i18n="co.sec.lede">Mirus berjalan dengan satu mesin, tetapi berbicara dengan informasi bisnis Anda sendiri. Temukan sektor Anda dan lihat manfaatnya.</p>
+      </header>
+    </div>
+    <div class="sec-carousel reveal">
+      <div class="sec-track" id="secTrack" tabindex="0" data-i18n-aria="co.sec.kick" aria-label="Sektor">
+        <article class="sec-card" data-sector="klinik" style="--c1:#376E6F;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/klinik.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10c-9 0-16 7-16 16 0 6 3 10 5 14 2 4 2 9 2 14h18c0-5 0-10 2-14 2-4 5-8 5-14 0-9-7-16-16-16Z"/><path d="M26 30c2 2 4 3 6 3s4-1 6-3"/><path d="M47 12l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/></svg></div>
+          <h3 data-i18n="sec.klinik.name">Klinik transplantasi rambut dan estetika</h3>
+          <p data-i18n="sec.klinik.intro">Pertanyaan pasien luar negeri yang masuk malam hari langsung dibalas, dalam bahasa pasien.</p>
+          <ul class="checks"><li data-i18n="sec.klinik.a1">Memberi harga hanya di klinik berizin wisata kesehatan, dan hanya kepada pasien yang tinggal di luar negeri serta menulis dalam bahasa asing</li><li data-i18n="sec.klinik.a2">Meneruskan foto dan pertanyaan medis ke tim klinik</li><li data-i18n="sec.klinik.a3">Mencatat calon pasien beserta negara, tanggal, dan minatnya</li></ul>
+          <p class="sc-q"><span data-i18n="sec.klinik.q">Berapa harga paket transplantasi rambut?</span></p>
+          <button class="sc-try" type="button" data-try="klinik"><span data-i18n="co.sec.try">Coba dengan sektor ini</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="dis" style="--c1:#5FA3A3;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/dis.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 10c-7 0-11 6-11 13 0 8 4 12 5 20 1 7 2 13 6 13 4 0 4-8 6-13 1-3 2-4 4-4s3 1 4 4c2 5 2 13 6 13 4 0 5-6 6-13 1-8 5-12 5-20 0-7-4-13-11-13-5 0-7 3-10 3s-5-3-10-3Z"/><path d="M41 17l2 2 4-4"/></svg></div>
+          <h3 data-i18n="sec.dis.name">Klinik gigi</h3>
+          <p data-i18n="sec.dis.intro">Jawaban instan untuk pertanyaan seputar implan, zirkonia, dan pemutihan gigi; janji pemeriksaan langsung masuk ke kalender.</p>
+          <ul class="checks"><li data-i18n="sec.dis.a1">Tidak pernah menyebutkan harga atau penawaran; menyarankan janji pemeriksaan (mode klinik)</li><li data-i18n="sec.dis.a2">Dalam keadaan darurat, menyarankan untuk menelepon 112 dan langsung memberi tahu tim</li><li data-i18n="sec.dis.a3">Menjelaskan lama tinggal kepada pasien luar negeri</li></ul>
+          <p class="sc-q"><span data-i18n="sec.dis.q">Apakah minggu ini ada jadwal kosong untuk pemeriksaan implan?</span></p>
+          <button class="sc-try" type="button" data-try="dis"><span data-i18n="co.sec.try">Coba dengan sektor ini</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="guzellik" style="--c1:#FF4F2E;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/guzellik.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="18" cy="46" r="7"/><circle cx="34" cy="50" r="7"/><path d="M23 41 46 12M29 44 48 22"/><path d="M50 30l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/></svg></div>
+          <h3 data-i18n="sec.guzellik.name">Salon kecantikan dan penata rambut</h3>
+          <p data-i18n="sec.guzellik.intro">Pelanggan yang bertanya soal harga dan jadwal kosong langsung mendapat janji temu, tanpa menunggu.</p>
+          <ul class="checks"><li data-i18n="sec.guzellik.a1">Mengetahui daftar layanan dan harga Anda</li><li data-i18n="sec.guzellik.a2">Mencari jam kosong dan mencatat janji temu ke kalender</li><li data-i18n="sec.guzellik.a3">Memisahkan permintaan khusus seperti paket pengantin</li></ul>
+          <p class="sc-q"><span data-i18n="sec.guzellik.q">Hari Sabtu masih ada slot untuk balayage?</span></p>
+          <button class="sc-try" type="button" data-try="guzellik"><span data-i18n="co.sec.try">Coba dengan sektor ini</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="restoran" style="--c1:#FF4F2E;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/restoran.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="34" cy="34" r="16"/><circle cx="34" cy="34" r="9"/><path d="M10 12v14c0 3 2 5 5 5v23M15 12v12M20 12v14c0 3-2 5-5 5"/><path d="M56 12c-4 2-6 8-6 16h6v26"/></svg></div>
+          <h3 data-i18n="sec.restoran.name">Restoran dan kafe</h3>
+          <p data-i18n="sec.restoran.intro">Pertanyaan soal reservasi, menu, dan acara tetap terjawab, bahkan saat jam paling sibuk.</p>
+          <ul class="checks"><li data-i18n="sec.restoran.a1">Mengumpulkan jumlah orang, tanggal, dan pilihan meja</li><li data-i18n="sec.restoran.a2">Menjelaskan set menu dan rata-rata tagihan</li><li data-i18n="sec.restoran.a3">Meneruskan permintaan rombongan dan acara ke tim</li></ul>
+          <p class="sc-q"><span data-i18n="sec.restoran.q">Sabtu malam ada meja di taman untuk 4 orang?</span></p>
+          <button class="sc-try" type="button" data-try="restoran"><span data-i18n="co.sec.try">Coba dengan sektor ini</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="otel" style="--c1:#376E6F;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/otel.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 46V20M8 36h48v10M56 46V30c0-4-3-6-7-6H30v12"/><circle cx="19" cy="29" r="5"/><path d="M8 52v-6M56 52v-6"/></svg></div>
+          <h3 data-i18n="sec.otel.name">Hotel dan pariwisata</h3>
+          <p data-i18n="sec.otel.intro">Pertanyaan soal menginap dari berbagai zona waktu langsung dibalas, dalam bahasa apa pun.</p>
+          <ul class="checks"><li data-i18n="sec.otel.a1">Menjelaskan tipe kamar, harga musiman, dan ketentuannya</li><li data-i18n="sec.otel.a2">Mencatat tanggal dan jumlah tamu, lalu menyiapkan permintaan</li><li data-i18n="sec.otel.a3">Menanyakan ketersediaan ke tim</li></ul>
+          <p class="sc-q"><span data-i18n="sec.otel.q">Ada suite untuk 3 malam di bulan Juli?</span></p>
+          <button class="sc-try" type="button" data-try="otel"><span data-i18n="co.sec.try">Coba dengan sektor ini</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="emlak" style="--c1:#376E6F;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/emlak.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 32 10l24 20"/><path d="M14 26v28h36V26"/><path d="M27 54V40h10v14"/><circle cx="46" cy="16" r="3"/></svg></div>
+          <h3 data-i18n="sec.emlak.name">Kantor properti</h3>
+          <p data-i18n="sec.emlak.intro">Menjawab pertanyaan seputar listing, mengetahui anggaran dan preferensi pembeli, lalu meneruskannya ke agen.</p>
+          <ul class="checks"><li data-i18n="sec.emlak.a1">Menjelaskan detail listing dan biaya jasa</li><li data-i18n="sec.emlak.a2">Menanyakan lokasi, jumlah kamar, dan anggaran</li><li data-i18n="sec.emlak.a3">Mencatat jadwal kunjungan properti ke kalender</li></ul>
+          <p class="sc-q"><span data-i18n="sec.emlak.q">Ada unit 2+1 yang dijual di Bayraklı?</span></p>
+          <button class="sc-try" type="button" data-try="emlak"><span data-i18n="co.sec.try">Coba dengan sektor ini</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="oto" style="--c1:#1C3334;--c2:#5FA3A3">
+          <div class="sc-photo"><img src="/assets/sectors/oto.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 40v-8l6-12h28l8 12h6v8Z"/><circle cx="18" cy="42" r="5"/><circle cx="46" cy="42" r="5"/><path d="M16 32h34"/><path d="M44 52l6-6M52 54l-6-6"/></svg></div>
+          <h3 data-i18n="sec.oto.name">Bengkel dan showroom mobil</h3>
+          <p data-i18n="sec.oto.intro">Memberi info awal soal servis dan kerusakan, lalu mencatat jadwal servis ke kalender.</p>
+          <ul class="checks"><li data-i18n="sec.oto.a1">Mengumpulkan merek, model, dan keluhan</li><li data-i18n="sec.oto.a2">Menjelaskan kisaran harga servis</li><li data-i18n="sec.oto.a3">Masalah keselamatan langsung diteruskan ke tim</li></ul>
+          <p class="sc-q"><span data-i18n="sec.oto.q">Berapa biaya servis berkala Egea 2019?</span></p>
+          <button class="sc-try" type="button" data-try="oto"><span data-i18n="co.sec.try">Coba dengan sektor ini</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="spor" style="--c1:#5FA3A3;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/spor.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 22v20M10 26v12M48 22v20M54 26v12M16 32h32"/><path d="M28 52c2-4 6-4 8 0"/></svg></div>
+          <h3 data-i18n="sec.spor.name">Pusat kebugaran dan studio</h3>
+          <p data-i18n="sec.spor.intro">Menjawab pertanyaan soal keanggotaan dan kelas, serta mengundang ke kelas percobaan.</p>
+          <ul class="checks"><li data-i18n="sec.spor.a1">Menjelaskan harga keanggotaan dan paket</li><li data-i18n="sec.spor.a2">Mengetahui target dan menyarankan kelas yang cocok</li><li data-i18n="sec.spor.a3">Mencatat kelas percobaan ke kalender dan mengingatkannya</li></ul>
+          <p class="sc-q"><span data-i18n="sec.spor.q">Berapa harga kelas pilates reformer?</span></p>
+          <button class="sc-try" type="button" data-try="spor"><span data-i18n="co.sec.try">Coba dengan sektor ini</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="egitim" style="--c1:#5FA3A3;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/egitim.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 24 32 12l28 12-28 12Z"/><path d="M16 30v12c4 4 10 6 16 6s12-2 16-6V30"/><path d="M60 24v14"/></svg></div>
+          <h3 data-i18n="sec.egitim.name">Pendidikan dan kursus</h3>
+          <p data-i18n="sec.egitim.intro">Menjawab pertanyaan soal program, level, dan biaya; menyiapkan calon peserta untuk mendaftar.</p>
+          <ul class="checks"><li data-i18n="sec.egitim.a1">Menjelaskan program dan jadwal periode belajar</li><li data-i18n="sec.egitim.a2">Mengetahui tujuan dan level</li><li data-i18n="sec.egitim.a3">Mengatur kelas percobaan dan meneruskan permintaan pendaftaran</li></ul>
+          <p class="sc-q"><span data-i18n="sec.egitim.q">Kapan kelas persiapan IELTS dimulai?</span></p>
+          <button class="sc-try" type="button" data-try="egitim"><span data-i18n="co.sec.try">Coba dengan sektor ini</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="eticaret" style="--c1:#FF4F2E;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/eticaret.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 20h40l-4 34H16Z"/><path d="M24 26v-8a8 8 0 0 1 16 0v8"/><path d="M26 38l4 4 8-8"/></svg></div>
+          <h3 data-i18n="sec.eticaret.name">Toko online</h3>
+          <p data-i18n="sec.eticaret.intro">Pertanyaan soal ukuran, pengiriman, dan retur langsung dijawab, jadi penjualan tidak berhenti di tengah jalan.</p>
+          <ul class="checks"><li data-i18n="sec.eticaret.a1">Memberi info produk, ukuran, dan pengiriman</li><li data-i18n="sec.eticaret.a2">Menjelaskan ketentuan retur dan penukaran</li><li data-i18n="sec.eticaret.a3">Meneruskan masalah pesanan ke tim</li></ul>
+          <p class="sc-q"><span data-i18n="sec.eticaret.q">Dress linen ukuran M ada? Pengirimannya berapa hari?</span></p>
+          <button class="sc-try" type="button" data-try="eticaret"><span data-i18n="co.sec.try">Coba dengan sektor ini</span> →</button>
+        </article>
+        <article class="sec-card sc-more">
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 14v36M14 32h36"/></svg></div>
+          <h3 data-i18n="sec.more.name">Sektor Anda tidak ada di sini?</h3>
+          <p data-i18n="sec.more.intro">Mirus bisa disesuaikan untuk bisnis apa pun yang menerima pesan pelanggan. Ceritakan bisnis Anda, kami siapkan Mirus untuk Anda.</p>
+          <a class="sc-try" href="#iletisim" data-subject="mirus"><span data-i18n="sec.more.cta">Hubungi kami</span> →</a>
+        </article>
+      </div>
+      <div class="sec-nav wrap">
+        <button class="sec-arrow" type="button" data-dir="-1" data-i18n-aria="sc.prev" aria-label="Sebelumnya">‹</button>
+        <div class="sec-dots" id="secDots" aria-hidden="true"></div>
+        <button class="sec-arrow" type="button" data-dir="1" data-i18n-aria="sc.next" aria-label="Berikutnya">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CANLI DEMO -->
+  <section class="sec page" id="demo" data-page="demo">
+    <div class="wrap demo-grid">
+      <div class="demo-copy reveal">
+        <p class="eyebrow" data-i18n="co.demo.kick">Demo langsung</p>
+        <h2 data-i18n="co.demo.title">Pilih sektor Anda, lalu tulis ke Mirus layaknya pelanggan Anda.</h2>
+        <p class="demo-lede" data-i18n="co.demo.lede">Ini Mirus yang sebenarnya. Ia membalas dengan informasi bisnis contoh yang kami siapkan untuk tiap sektor. Tanyakan harga, minta janji temu, atau tulis dalam bahasa lain.</p>
+        <ul class="demo-notes">
+          <li data-i18n="co.demo.n1">Balasan dihasilkan AI secara langsung.</li>
+          <li data-i18n="co.demo.n2">Bisnis dan harga hanyalah contoh; pada penerapan nyata, informasi Anda yang digunakan.</li>
+          <li data-i18n="co.demo.n3">Jangan bagikan informasi pribadi Anda.</li>
+        </ul>
+        <p class="form-privacy" data-i18n-html="co.privacy.note">Cara kami mengelola data pribadi Anda: <a href="/privacy/site/">Pemberitahuan privasi</a></p>
+      </div>
+      <div class="demo reveal" id="demoBox">
+        <div class="demo-sectors" id="demoSectors" role="tablist" data-i18n-aria="co.demo.pick" aria-label="Pilih sektor"></div>
+        <ul id="sectorShort" hidden>
+          <li data-k="klinik" data-i18n="sec.klinik.short">Rambut &amp; estetika</li>
+          <li data-k="dis" data-i18n="sec.dis.short">Klinik gigi</li>
+          <li data-k="guzellik" data-i18n="sec.guzellik.short">Salon kecantikan</li>
+          <li data-k="restoran" data-i18n="sec.restoran.short">Restoran</li>
+          <li data-k="otel" data-i18n="sec.otel.short">Hotel</li>
+          <li data-k="emlak" data-i18n="sec.emlak.short">Properti</li>
+          <li data-k="oto" data-i18n="sec.oto.short">Bengkel mobil</li>
+          <li data-k="spor" data-i18n="sec.spor.short">Pusat kebugaran</li>
+          <li data-k="egitim" data-i18n="sec.egitim.short">Kursus bahasa</li>
+          <li data-k="eticaret" data-i18n="sec.eticaret.short">Toko online</li>
+        </ul>
+        <div class="demo-win">
+          <div class="dv-head">
+            <span class="dv-ava">M</span>
+            <div><strong id="demoName">Mirus</strong><small data-i18n="co.demo.online">Mirus online</small></div>
+            <button class="demo-reset" type="button" id="demoReset" data-i18n-aria="co.demo.reset" aria-label="Percakapan baru" title="Percakapan baru"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg></button>
+          </div>
+          <div class="demo-msgs" id="demoMsgs" aria-live="polite"></div>
+          <p class="demo-note" id="demoNote" data-i18n="demo.klinik.note" hidden>Mode klinik: pasien yang menulis dalam bahasa Turki tidak diberi harga (aturan iklan kesehatan Turki). Pasien yang menulis dari luar negeri diberi harga paket dalam rangka wisata medis. Coba kedua pertanyaan.</p>
+          <div class="demo-sugg" id="demoSugg"></div>
+          <form class="composer demo-composer" id="demoForm" autocomplete="off">
+            <textarea id="demoIn" rows="1" maxlength="1500" data-i18n-ph="co.demo.ph" placeholder="Tulis pesan Anda…"></textarea>
+            <button type="submit" id="demoSend" data-i18n-aria="form.send" aria-label="Kirim">→</button>
+          </form>
+          <div class="demo-lock" id="demoLock" hidden>
+            <form class="lock-card" id="lockForm" autocomplete="off">
+              <span class="lock-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span>
+              <h3 data-i18n="co.lock.title">Demo saat ini khusus undangan</h3>
+              <p data-i18n="co.lock.desc">Masukkan kata sandi demo yang diberikan kepada Anda. Jika belum punya, hubungi kami dan akan segera kami kirimkan.</p>
+              <input id="lockIn" type="password" autocomplete="off" data-i18n-ph="co.lock.ph" placeholder="Kata sandi demo">
+              <button class="btn primary" type="submit" data-i18n="co.lock.btn">Buka demo</button>
+              <p class="lock-err" id="lockErr" role="alert"></p>
+              <a class="lock-ask" href="#iletisim" data-subject="mirus" data-i18n="co.lock.ask">Minta kata sandi</a>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIRUS'UN ÖZELLİKLERİ -->
+  <!-- YETENEKLER: takvim, hatırlatma, ekip, kanallar -->
+
   <section class="sec alt page" id="yetenekler">
     <div class="wrap">
       <header class="sec-head reveal">
@@ -360,6 +573,7 @@
         <p class="eyebrow" data-i18n="mirus.price.kick">Harga</p>
         <h2 data-i18n="mirus.price.title">Bayar sesuai pemakaian.</h2>
         <p data-i18n="mirus.price.lede">1,82 TL + PPN per balasan (≈2,18 TL termasuk PPN). 300 balasan pertama gratis; tanpa paket, tanpa komitmen, satu tagihan di akhir bulan. Yang dihitung hanya balasan yang dikirim Mirus kepada pelanggan Anda; setiap pengingat janji temu juga dihitung sebagai satu balasan.</p>
+        <p data-i18n="mirus.pc.fee">Asisten panel ditagih terpisah dari balasan: biaya AI + 20% (+ PPN). Gratis selama masa uji coba.</p>
       </header>
       <div class="grid-3">
         <div class="card reveal">
@@ -516,7 +730,8 @@
 <nav class="pager" id="pager" aria-label="Halaman" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=311026i" defer></script>
+<script src="/site.js?v=161226r" defer></script>
+<script src="/mirus3d.js?v=161226r" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

@@ -11,7 +11,7 @@ REG = 'C:/Windows/Fonts/segoeui.ttf'
 # kimlik, vurgu rengi, (ad, alt başlık) tr ve en, öndeki ve arkadaki ekran görüntüsünün numarası
 APPS = [
     ('kayip', '#9CC98F', ('Kayıp Eşya Bürosu', 'Günlük çıkarım oyunu'), ('Lost & Found Office', 'Daily deduction game'), (2, 3)),
-    ('koleksiyoncu', '#E2B75E', ('Koleksiyoner', 'Antika dükkânı oyunu'), ('The Collector: Real or Fake', 'Antique shop detective game'), (1, 2)),
+    ('koleksiyoncu', '#E2B75E', ('Koleksiyoncu', 'Antika dükkânı oyunu'), ('The Collector: Real or Fake', 'Antique shop detective game'), (1, 2)),
     ('prizma', '#3EF0C8', ('Prizma', 'Işık ve ayna bulmacası'), ('Prizma', 'Light and mirror puzzle'), (1, 3)),
     ('ezber', '#2FC4A8', ('Ezber', 'Replik, sunum, şiir'), ('Memorize', 'Lines, speech, poems'), (1, 2)),
     ('paydos', '#6E8BFF', ('Paydos', 'Çocuk ekran kilidi'), ('Paydos', 'Screen time lock for kids'), (1, 2)),

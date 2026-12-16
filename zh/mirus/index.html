@@ -43,7 +43,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=311026i">
+<link rel="stylesheet" href="/site.css?v=161226r">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -88,21 +88,22 @@
     </a>
     <nav class="links" aria-label="栏目" data-i18n-aria="nav.sections">
       <div class="nav-drop">
-        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true">Mirus <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
-        <div class="drop-menu">
-          <a href="/zh/mirus/" data-en-href="/en/mirus/" data-i18n="co.hero.cta2">了解 Mirus</a>
-          <a href="/zh/#sektorler" data-en-href="/en/#sektorler" data-i18n="nav.sectors">行业</a>
-          <a href="/zh/#demo" data-en-href="/en/#demo" data-i18n="nav.demo">在线演示</a>
-          <a href="/zh/#yetenekler" data-en-href="/en/#yetenekler" data-i18n="nav.features">功能</a>
+        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="nav.oursol">解决方案</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+        <div class="drop-menu sol-menu">
+          <a href="/zh/mirus/" data-en-href="/en/mirus/">Mirus</a>
+          <a href="/zh/website/" data-en-href="/en/website/" data-i18n="web.name">网站</a>
+          <a href="/zh/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">扫码菜单</a>
+          <a href="/zh/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">意见与投诉二维码系统</a>
+          <a href="/zh/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D 菜单建模</a>
+          <a href="/zh/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">会员集章卡</a>
         </div>
       </div>
-      <a href="/zh/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="qr.name">3D QR Menu</a>
-      <a href="/zh/website/" data-en-href="/en/website/" data-i18n="web.name">网站</a>
-      <a href="/zh/apps/" data-en-href="/en/apps/" data-i18n="nav.apps">应用</a>
+      <a href="/zh/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">手机应用</a>
       <a href="/zh/about/" data-en-href="/en/about/" data-i18n="nav.about">关于我们</a>
       <div class="nav-drop refs-drop">
         <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="co.refs.t">我们的客户</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
         <div class="drop-menu refs-menu">
+          <a class="ref" href="https://marmarayotomat.com/" target="_blank" rel="noopener"><span class="mm-logo"><img src="/assets/refs/marmaray.png" alt="" width="101" height="88"><span><b>MARMARAY</b><small>OTOMAT</small></span></span><small data-i18n="co.refs.webqr">网站 + 二维码系统</small></a>
           <a class="ref" href="https://unipakt.com/" target="_blank" rel="noopener"><span class="ref-logo ref-unipakt" role="img" aria-label="UniPakt"></span><small data-i18n="co.refs.web">网站</small></a>
           <a class="ref" href="https://qr.fmjapps.com/americano" target="_blank" rel="noopener"><span class="ref-logo ref-americano" role="img" aria-label="Americano Concept Coffee"></span><small data-i18n="co.refs.qr">二维码菜单</small></a>
         </div>
@@ -130,31 +131,49 @@
 <main id="top">
 
   <!-- GİRİŞ -->
-  <section class="hero page">
+  <section class="hero page" data-page="hero">
     <span class="glow g1" aria-hidden="true"></span>
     <span class="glow g2" aria-hidden="true"></span>
     <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow" data-i18n="mirus.hero.kick">Mirus · 面向企业的 AI 客户助手</p>
-        <h1 data-i18n-html="mirus.hero.h1">客户凌晨 02:14 发来消息，<span class="grad">02:14 就能收到回复。</span></h1>
-        <p class="lede" data-i18n="mirus.hero.lede">Mirus 在几秒内回复您企业 WhatsApp、Instagram、Messenger 和网站上的消息，使用客户自己的语言，依据您提供的信息。它还会回复您帖子下的评论，并私信评论者。它会把预约写进您的日历，提前一天提醒客户，并把需要处理的事转给合适的员工。</p>
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="co.hero.kick">Mirus · AI 客户助手</p>
+        <h1 data-i18n-html="co.hero.h1">别因为未回复的消息<span class="grad">而失去客户。</span></h1>
+        <p class="lede" data-i18n="co.hero.lede2">Mirus 由 Google 的 Gemini 人工智能驱动，全天候以客户的语言、依据您的信息回复 WhatsApp、Instagram、Messenger 和网站消息。</p>
+        <ul class="hero-feats">
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span data-i18n="mirus.f1.t">即时回复</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5s1.2-6.1 3.6-8.5Z"/></svg></span><span data-i18n="mirus.f2.t">说客户的语言</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 14.5l2 2 4-4"/></svg></span><span data-i18n="co.hero.f3">预约直接写入日历</span></li>
+        </ul>
+        <div class="price-strip">
+          <div class="ps-top">
+            <strong data-i18n="co.price.rate">每条回复 1.82 TL + 增值税</strong>
+            <span class="ps-free" data-i18n="mirus.p1.t">前 300 条回复免费</span>
+          </div>
+          <ul class="ps-chips">
+            <li data-i18n="co.price.vat">含税 ≈2.18 TL</li>
+            <li data-i18n="co.price.c1">无套餐</li>
+            <li data-i18n="co.price.c2">无合约</li>
+            <li data-i18n="co.price.c3">每月一张账单</li>
+            <li><a class="ps-more" href="#fiyat"><span data-i18n="co.price.more">价格详情</span> →</a></li>
+          </ul>
+        </div>
         <div class="actions">
-          <a class="btn primary" href="/zh/#demo" data-en-href="/en/#demo"><span data-i18n="co.hero.cta1">体验在线演示</span> <b aria-hidden="true">→</b></a>
+          <a class="btn primary" href="#demo"><span data-i18n="co.hero.cta1">体验在线演示</span> <b aria-hidden="true">→</b></a>
           <a class="btn ghost" href="#iletisim" data-subject="mirus" data-i18n="mirus.cta.demo">申请演示</a>
         </div>
-        <a class="mirus-note" href="#iletisim" data-subject="mirus"><span class="tn-tag" data-i18n="mirus.wait.tag">网站聊天已就绪</span><span class="tn-text" data-i18n="mirus.wait.note">我们现在就可以为您网站上的聊天气泡部署 Mirus。WhatsApp、Instagram 和 Messenger 的连接将在 Meta 审核完成后开放。</span><span class="tn-short" data-i18n="mirus.wait.short">网站聊天现可部署；WhatsApp、Instagram 和 Messenger 待 Meta 审核后开放。</span><b class="tn-go" aria-hidden="true">→</b></a>
+        <div class="trust-pr">
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><p><strong data-i18n="mirus.trust.meta.t">Meta 审核通过</strong><span data-i18n="mirus.trust.meta.d">WhatsApp、Instagram 和 Messenger 的连接已通过 Meta 应用审核。</span></p></div>
+          <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><p><strong data-i18n="mirus.trust.g.t">Google Cloud 合同</strong><span data-i18n="mirus.trust.g.d">回复由 Google 的 Gemini 模型在欧盟区域生成，受 Google Cloud 合同约束。</span></p></div>
+        </div>
       </div>
-      <div class="device reveal" data-play aria-hidden="true">
-        <div class="dv-head">
-          <span class="dv-ava">M</span>
-          <div><strong data-i18n="co.demo.clinic">示例植发诊所 · WhatsApp</strong><small data-i18n="co.demo.online">Mirus 在线</small></div>
-        </div>
-        <div class="dv-body">
-          <div class="msg in anim">Hi, I live in Germany. Can I book an online consultation for a hair transplant next week?<time>02:14</time></div>
-          <div class="msg out anim">Hello! Of course. We have online pre-consultations on Tuesday at 10:00 or Wednesday at 15:00. Which one suits you? Please don’t share health details here; our doctor will assess them at your consultation.<time>02:14 · Mirus</time></div>
-          <div class="msg note anim" data-i18n="co.demo.note">已记录新的潜在客户 · 等待您的团队早上跟进</div>
-        </div>
-        <p class="dv-cap" data-i18n="mirus.demo.cap">摘自一次使用持有健康旅游许可的示例诊所资料进行的测试，内容有删减。使用土耳其语咨询的患者不会获得报价。</p>
+
+      <!-- Mirus heykeli: köşeli 3B büst (mirus3d.js çizer) -->
+      <div class="mirus" id="mirus">
+        <span class="t-glow" aria-hidden="true"></span>
+        <canvas id="tCanvas" aria-hidden="true"></canvas>
+        <p class="t-say" id="tSay" aria-live="polite">Merhaba! Size nasıl yardımcı olabilirim?</p>
+        <div class="t-chip"><i></i><span data-i18n="co.mirus.online">Mirus 在线 · 全天候</span></div>
+        <button class="t-hit" id="tHit" type="button" data-i18n-aria="co.mirus.hello" aria-label="向 Mirus 打招呼"></button>
       </div>
     </div>
   </section>
@@ -273,13 +292,207 @@
           <p data-i18n="mirus.km.keep.d">您可以在后台面板中设置对话保留的天数；诊所模式下默认为 365 天。期限届满后，对话将被删除，预约仍保留在日历中。您的 KVKK 隐私告知页面会自动显示健康数据部分以及该保留期限。</p>
         </div>
       </div>
-      <p class="km-note reveal"><span data-i18n="mirus.km.demo">在线演示中有两个示例：Lina 牙科诊所不向任何人报价。Nova 植发诊所是健康旅游示例；它向使用外语咨询的人报价，但不向使用土耳其语咨询的人报价。</span> <a href="/zh/#demo" data-en-href="/en/#demo" data-i18n="co.hero.cta1">体验在线演示</a></p>
+      <p class="km-note reveal"><span data-i18n="mirus.km.demo">在线演示中有两个示例：Lina 牙科诊所不向任何人报价。Nova 植发诊所是健康旅游示例；它向使用外语咨询的人报价，但不向使用土耳其语咨询的人报价。</span> <a href="#demo" data-i18n="co.hero.cta1">体验在线演示</a></p>
       <p class="km-legal reveal" data-i18n="mirus.km.legal">诊所模式旨在帮助您更轻松地遵守土耳其《卫生服务宣传与信息活动条例》和 KVKK 开展业务；它不能替代法律建议。</p>
     </div>
   </section>
 
   <!-- KONTROL -->
   <!-- YETENEKLER: takvim, hatırlatma, ekip, kanallar -->
+  <!-- PANEL SOHBETİ: yapay zekâya yazarak soru sorma ve ayar değiştirme -->
+  <section class="sec page" id="panel-sohbet">
+    <div class="wrap split panel-chat">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="mirus.pc.kick">全新 · 后台内置 AI</p>
+        <h2 data-i18n="mirus.pc.h">在后台打字，Mirus 帮您办。</h2>
+        <p data-i18n="mirus.pc.p">客户后台内置 AI 对话。想了解什么直接问，想改什么直接写，不必在设置页面里翻找。</p>
+        <p class="pc-fee" data-i18n="mirus.pc.fee">面板助手与回复费用分开计费：AI 成本 + 20%（另加增值税）。免费试用期间不收费。</p>
+      </div>
+      <div class="card pc-demo reveal">
+        <p class="me" data-i18n="mirus.pc.q1">今天都有谁发来了消息？</p>
+        <p class="bot" data-i18n="mirus.pc.a1">我来为您汇总今天发消息的客户和他们的需求。</p>
+        <p class="me" data-i18n="mirus.pc.q2">以后有人问价格，先建议预约。</p>
+        <p class="bot" data-i18n="mirus.pc.a2">修改已准备好，您确认后即生效。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKTÖRLER -->
+  <section class="sec alt page" id="sektorler" data-page="sektorler">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="eyebrow" data-i18n="co.sec.kick">行业</p>
+        <h2 data-i18n="co.sec.title">各行各业，都用客户的语言沟通。</h2>
+        <p data-i18n="co.sec.lede">Mirus 用同一个引擎运行，用您企业的信息与客户对话。找到您的行业，看看它能为您带来什么。</p>
+      </header>
+    </div>
+    <div class="sec-carousel reveal">
+      <div class="sec-track" id="secTrack" tabindex="0" data-i18n-aria="co.sec.kick" aria-label="行业">
+        <article class="sec-card" data-sector="klinik" style="--c1:#376E6F;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/klinik.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10c-9 0-16 7-16 16 0 6 3 10 5 14 2 4 2 9 2 14h18c0-5 0-10 2-14 2-4 5-8 5-14 0-9-7-16-16-16Z"/><path d="M26 30c2 2 4 3 6 3s4-1 6-3"/><path d="M47 12l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/></svg></div>
+          <h3 data-i18n="sec.klinik.name">植发与医美诊所</h3>
+          <p data-i18n="sec.klinik.intro">海外患者深夜发来的咨询，立即用患者的语言回复。</p>
+          <ul class="checks"><li data-i18n="sec.klinik.a1">仅在持有医疗旅游许可证的诊所，并且仅向居住在国外、用外语书写的患者报价</li><li data-i18n="sec.klinik.a2">将照片和医疗问题转给诊所团队</li><li data-i18n="sec.klinik.a3">记录潜在患者的国家、日期和意向</li></ul>
+          <p class="sc-q"><span data-i18n="sec.klinik.q">植发套餐多少钱？</span></p>
+          <button class="sc-try" type="button" data-try="klinik"><span data-i18n="co.sec.try">用这个行业试试</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="dis" style="--c1:#5FA3A3;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/dis.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 10c-7 0-11 6-11 13 0 8 4 12 5 20 1 7 2 13 6 13 4 0 4-8 6-13 1-3 2-4 4-4s3 1 4 4c2 5 2 13 6 13 4 0 5-6 6-13 1-8 5-12 5-20 0-7-4-13-11-13-5 0-7 3-10 3s-5-3-10-3Z"/><path d="M41 17l2 2 4-4"/></svg></div>
+          <h3 data-i18n="sec.dis.name">牙科诊所</h3>
+          <p data-i18n="sec.dis.intro">即时解答种植牙、氧化锆牙冠和美白相关问题；检查预约直接写入日历。</p>
+          <ul class="checks"><li data-i18n="sec.dis.a1">绝不报价，也不提供优惠；建议预约检查（诊所模式）</li><li data-i18n="sec.dis.a2">遇到紧急情况，建议拨打 112，并立即通知团队</li><li data-i18n="sec.dis.a3">向海外患者说明需要停留多久</li></ul>
+          <p class="sc-q"><span data-i18n="sec.dis.q">这周还有种植牙检查的空位吗？</span></p>
+          <button class="sc-try" type="button" data-try="dis"><span data-i18n="co.sec.try">用这个行业试试</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="guzellik" style="--c1:#FF4F2E;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/guzellik.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="18" cy="46" r="7"/><circle cx="34" cy="50" r="7"/><path d="M23 41 46 12M29 44 48 22"/><path d="M50 30l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/></svg></div>
+          <h3 data-i18n="sec.guzellik.name">美容院与美发沙龙</h3>
+          <p data-i18n="sec.guzellik.intro">询问价格和空档的客户，无需等待即可约上时间。</p>
+          <ul class="checks"><li data-i18n="sec.guzellik.a1">熟悉您的服务项目和价目表</li><li data-i18n="sec.guzellik.a2">找到空档，把预约写入日历</li><li data-i18n="sec.guzellik.a3">把新娘套餐等特殊需求单独标出</li></ul>
+          <p class="sc-q"><span data-i18n="sec.guzellik.q">周六还能约挑染吗？</span></p>
+          <button class="sc-try" type="button" data-try="guzellik"><span data-i18n="co.sec.try">用这个行业试试</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="restoran" style="--c1:#FF4F2E;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/restoran.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="34" cy="34" r="16"/><circle cx="34" cy="34" r="9"/><path d="M10 12v14c0 3 2 5 5 5v23M15 12v12M20 12v14c0 3-2 5-5 5"/><path d="M56 12c-4 2-6 8-6 16h6v26"/></svg></div>
+          <h3 data-i18n="sec.restoran.name">餐厅与咖啡馆</h3>
+          <p data-i18n="sec.restoran.intro">订位、菜单和活动咨询，即使在用餐高峰也不会无人回复。</p>
+          <ul class="checks"><li data-i18n="sec.restoran.a1">收集人数、日期和座位偏好</li><li data-i18n="sec.restoran.a2">介绍套餐和人均消费</li><li data-i18n="sec.restoran.a3">团体和活动需求转交团队</li></ul>
+          <p class="sc-q"><span data-i18n="sec.restoran.q">周六晚上花园区还有 4 人位吗？</span></p>
+          <button class="sc-try" type="button" data-try="restoran"><span data-i18n="co.sec.try">用这个行业试试</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="otel" style="--c1:#376E6F;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/otel.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 46V20M8 36h48v10M56 46V30c0-4-3-6-7-6H30v12"/><circle cx="19" cy="29" r="5"/><path d="M8 52v-6M56 52v-6"/></svg></div>
+          <h3 data-i18n="sec.otel.name">酒店与旅游</h3>
+          <p data-i18n="sec.otel.intro">来自不同时区的住宿咨询，用任何语言即时回复。</p>
+          <ul class="checks"><li data-i18n="sec.otel.a1">介绍房型、季节价格和入住条款</li><li data-i18n="sec.otel.a2">收集日期和人数，备好预订申请</li><li data-i18n="sec.otel.a3">空房情况会向团队确认</li></ul>
+          <p class="sc-q"><span data-i18n="sec.otel.q">7 月有没有套房可以住 3 晚？</span></p>
+          <button class="sc-try" type="button" data-try="otel"><span data-i18n="co.sec.try">用这个行业试试</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="emlak" style="--c1:#376E6F;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/emlak.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 32 10l24 20"/><path d="M14 26v28h36V26"/><path d="M27 54V40h10v14"/><circle cx="46" cy="16" r="3"/></svg></div>
+          <h3 data-i18n="sec.emlak.name">房产中介</h3>
+          <p data-i18n="sec.emlak.intro">解答房源问题，了解买家的预算和偏好后转给经纪人。</p>
+          <ul class="checks"><li data-i18n="sec.emlak.a1">介绍房源信息和服务费</li><li data-i18n="sec.emlak.a2">了解区域、户型和预算</li><li data-i18n="sec.emlak.a3">把看房预约写入日历</li></ul>
+          <p class="sc-q"><span data-i18n="sec.emlak.q">Bayraklı 有两室一厅的房子出售吗？</span></p>
+          <button class="sc-try" type="button" data-try="emlak"><span data-i18n="co.sec.try">用这个行业试试</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="oto" style="--c1:#1C3334;--c2:#5FA3A3">
+          <div class="sc-photo"><img src="/assets/sectors/oto.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 40v-8l6-12h28l8 12h6v8Z"/><circle cx="18" cy="42" r="5"/><circle cx="46" cy="42" r="5"/><path d="M16 32h34"/><path d="M44 52l6-6M52 54l-6-6"/></svg></div>
+          <h3 data-i18n="sec.oto.name">汽车维修与车行</h3>
+          <p data-i18n="sec.oto.intro">对保养和故障问题先给出初步信息，并把维修预约写入日历。</p>
+          <ul class="checks"><li data-i18n="sec.oto.a1">收集品牌、车型和故障描述</li><li data-i18n="sec.oto.a2">介绍保养价格区间</li><li data-i18n="sec.oto.a3">涉及安全的问题立即转交团队</li></ul>
+          <p class="sc-q"><span data-i18n="sec.oto.q">2019 款 Egea 做定期保养要多少钱？</span></p>
+          <button class="sc-try" type="button" data-try="oto"><span data-i18n="co.sec.try">用这个行业试试</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="spor" style="--c1:#5FA3A3;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/spor.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 22v20M10 26v12M48 22v20M54 26v12M16 32h32"/><path d="M28 52c2-4 6-4 8 0"/></svg></div>
+          <h3 data-i18n="sec.spor.name">健身房与工作室</h3>
+          <p data-i18n="sec.spor.intro">解答会员和课程问题，邀请客户来上体验课。</p>
+          <ul class="checks"><li data-i18n="sec.spor.a1">介绍会员和套餐价格</li><li data-i18n="sec.spor.a2">了解目标后推荐合适的课程</li><li data-i18n="sec.spor.a3">把体验课写入日历并发送提醒</li></ul>
+          <p class="sc-q"><span data-i18n="sec.spor.q">普拉提核心床课程怎么收费？</span></p>
+          <button class="sc-try" type="button" data-try="spor"><span data-i18n="co.sec.try">用这个行业试试</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="egitim" style="--c1:#5FA3A3;--c2:#FF4F2E">
+          <div class="sc-photo"><img src="/assets/sectors/egitim.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 24 32 12l28 12-28 12Z"/><path d="M16 30v12c4 4 10 6 16 6s12-2 16-6V30"/><path d="M60 24v14"/></svg></div>
+          <h3 data-i18n="sec.egitim.name">教育与培训</h3>
+          <p data-i18n="sec.egitim.intro">解答课程、级别和学费问题；为报名做好准备。</p>
+          <ul class="checks"><li data-i18n="sec.egitim.a1">介绍课程和开班信息</li><li data-i18n="sec.egitim.a2">了解学习目的和水平</li><li data-i18n="sec.egitim.a3">安排试听课，转达报名申请</li></ul>
+          <p class="sc-q"><span data-i18n="sec.egitim.q">雅思备考班什么时候开课？</span></p>
+          <button class="sc-try" type="button" data-try="egitim"><span data-i18n="co.sec.try">用这个行业试试</span> →</button>
+        </article>
+        <article class="sec-card" data-sector="eticaret" style="--c1:#FF4F2E;--c2:#C9D3D8">
+          <div class="sc-photo"><img src="/assets/sectors/eticaret.webp" alt="" width="600" height="375" loading="lazy" decoding="async"></div>
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 20h40l-4 34H16Z"/><path d="M24 26v-8a8 8 0 0 1 16 0v8"/><path d="M26 38l4 4 8-8"/></svg></div>
+          <h3 data-i18n="sec.eticaret.name">网店</h3>
+          <p data-i18n="sec.eticaret.intro">尺码、物流和退货问题即时解答；不让订单半途流失。</p>
+          <ul class="checks"><li data-i18n="sec.eticaret.a1">提供商品、尺码和物流信息</li><li data-i18n="sec.eticaret.a2">说明退换货条件</li><li data-i18n="sec.eticaret.a3">订单问题转交团队</li></ul>
+          <p class="sc-q"><span data-i18n="sec.eticaret.q">亚麻连衣裙有 M 码吗？几天能到？</span></p>
+          <button class="sc-try" type="button" data-try="eticaret"><span data-i18n="co.sec.try">用这个行业试试</span> →</button>
+        </article>
+        <article class="sec-card sc-more">
+          <div class="sc-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 14v36M14 32h36"/></svg></div>
+          <h3 data-i18n="sec.more.name">没有找到您的行业？</h3>
+          <p data-i18n="sec.more.intro">Mirus 适用于任何会收到客户消息的企业。介绍一下您的业务，我们为您量身配置 Mirus。</p>
+          <a class="sc-try" href="#iletisim" data-subject="mirus"><span data-i18n="sec.more.cta">联系我们</span> →</a>
+        </article>
+      </div>
+      <div class="sec-nav wrap">
+        <button class="sec-arrow" type="button" data-dir="-1" data-i18n-aria="sc.prev" aria-label="上一张">‹</button>
+        <div class="sec-dots" id="secDots" aria-hidden="true"></div>
+        <button class="sec-arrow" type="button" data-dir="1" data-i18n-aria="sc.next" aria-label="下一张">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CANLI DEMO -->
+  <section class="sec page" id="demo" data-page="demo">
+    <div class="wrap demo-grid">
+      <div class="demo-copy reveal">
+        <p class="eyebrow" data-i18n="co.demo.kick">在线演示</p>
+        <h2 data-i18n="co.demo.title">选择您的行业，像客户一样给 Mirus 发消息。</h2>
+        <p class="demo-lede" data-i18n="co.demo.lede">这就是真正的 Mirus。它会依据我们为每个行业准备的示例企业信息作答。问问价格、申请预约，或者换一种语言试试。</p>
+        <ul class="demo-notes">
+          <li data-i18n="co.demo.n1">回复由 AI 实时生成。</li>
+          <li data-i18n="co.demo.n2">企业和价格均为示例；正式部署时使用您自己的信息。</li>
+          <li data-i18n="co.demo.n3">请勿分享您的个人信息。</li>
+        </ul>
+        <p class="form-privacy" data-i18n-html="co.privacy.note">我们如何处理您的个人数据：<a href="/privacy/site/">隐私声明</a></p>
+      </div>
+      <div class="demo reveal" id="demoBox">
+        <div class="demo-sectors" id="demoSectors" role="tablist" data-i18n-aria="co.demo.pick" aria-label="选择行业"></div>
+        <ul id="sectorShort" hidden>
+          <li data-k="klinik" data-i18n="sec.klinik.short">植发与医美</li>
+          <li data-k="dis" data-i18n="sec.dis.short">牙科诊所</li>
+          <li data-k="guzellik" data-i18n="sec.guzellik.short">美容院</li>
+          <li data-k="restoran" data-i18n="sec.restoran.short">餐厅</li>
+          <li data-k="otel" data-i18n="sec.otel.short">酒店</li>
+          <li data-k="emlak" data-i18n="sec.emlak.short">房产</li>
+          <li data-k="oto" data-i18n="sec.oto.short">汽车维修</li>
+          <li data-k="spor" data-i18n="sec.spor.short">健身房</li>
+          <li data-k="egitim" data-i18n="sec.egitim.short">语言培训</li>
+          <li data-k="eticaret" data-i18n="sec.eticaret.short">网店</li>
+        </ul>
+        <div class="demo-win">
+          <div class="dv-head">
+            <span class="dv-ava">M</span>
+            <div><strong id="demoName">Mirus</strong><small data-i18n="co.demo.online">Mirus 在线</small></div>
+            <button class="demo-reset" type="button" id="demoReset" data-i18n-aria="co.demo.reset" aria-label="新对话" title="新对话"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg></button>
+          </div>
+          <div class="demo-msgs" id="demoMsgs" aria-live="polite"></div>
+          <p class="demo-note" id="demoNote" data-i18n="demo.klinik.note" hidden>诊所模式：用土耳其语咨询的患者不会获得报价（土耳其医疗广告规定）。从国外咨询的患者可获得医疗旅游套餐价格。两个问题都试试吧。</p>
+          <div class="demo-sugg" id="demoSugg"></div>
+          <form class="composer demo-composer" id="demoForm" autocomplete="off">
+            <textarea id="demoIn" rows="1" maxlength="1500" data-i18n-ph="co.demo.ph" placeholder="输入您的消息…"></textarea>
+            <button type="submit" id="demoSend" data-i18n-aria="form.send" aria-label="发送">→</button>
+          </form>
+          <div class="demo-lock" id="demoLock" hidden>
+            <form class="lock-card" id="lockForm" autocomplete="off">
+              <span class="lock-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span>
+              <h3 data-i18n="co.lock.title">演示目前仅限受邀使用</h3>
+              <p data-i18n="co.lock.desc">请输入我们提供给您的演示密码。如果还没有密码，请联系我们，我们会尽快发给您。</p>
+              <input id="lockIn" type="password" autocomplete="off" data-i18n-ph="co.lock.ph" placeholder="演示密码">
+              <button class="btn primary" type="submit" data-i18n="co.lock.btn">打开演示</button>
+              <p class="lock-err" id="lockErr" role="alert"></p>
+              <a class="lock-ask" href="#iletisim" data-subject="mirus" data-i18n="co.lock.ask">索取密码</a>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIRUS'UN ÖZELLİKLERİ -->
+  <!-- YETENEKLER: takvim, hatırlatma, ekip, kanallar -->
+
   <section class="sec alt page" id="yetenekler">
     <div class="wrap">
       <header class="sec-head reveal">
@@ -360,6 +573,7 @@
         <p class="eyebrow" data-i18n="mirus.price.kick">价格</p>
         <h2 data-i18n="mirus.price.title">用多少，付多少。</h2>
         <p data-i18n="mirus.price.lede">每条回复 1.82 TL + 增值税（含税 ≈2.18 TL）。前 300 条回复免费；没有套餐，没有合约，月底一张账单。只计算 Mirus 发给客户的回复；每条预约提醒也计为一条回复。</p>
+        <p data-i18n="mirus.pc.fee">面板助手与回复费用分开计费：AI 成本 + 20%（另加增值税）。免费试用期间不收费。</p>
       </header>
       <div class="grid-3">
         <div class="card reveal">
@@ -516,7 +730,8 @@
 <nav class="pager" id="pager" aria-label="页面" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=311026i" defer></script>
+<script src="/site.js?v=161226r" defer></script>
+<script src="/mirus3d.js?v=161226r" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

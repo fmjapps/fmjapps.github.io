@@ -43,7 +43,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=311026i">
+<link rel="stylesheet" href="/site.css?v=161226r">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -88,21 +88,22 @@
     </a>
     <nav class="links" aria-label="अनुभाग" data-i18n-aria="nav.sections">
       <div class="nav-drop">
-        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true">Mirus <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
-        <div class="drop-menu">
-          <a href="/hi/mirus/" data-en-href="/en/mirus/" data-i18n="co.hero.cta2">Mirus के बारे में जानें</a>
-          <a href="/hi/#sektorler" data-en-href="/en/#sektorler" data-i18n="nav.sectors">सेक्टर</a>
-          <a href="/hi/#demo" data-en-href="/en/#demo" data-i18n="nav.demo">लाइव डेमो</a>
-          <a href="/hi/#yetenekler" data-en-href="/en/#yetenekler" data-i18n="nav.features">विशेषताएँ</a>
+        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="nav.oursol">हमारे समाधान</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+        <div class="drop-menu sol-menu">
+          <a href="/hi/mirus/" data-en-href="/en/mirus/">Mirus</a>
+          <a href="/hi/website/" data-en-href="/en/website/" data-i18n="web.name">वेबसाइट</a>
+          <a href="/hi/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QR मेन्यू</a>
+          <a href="/hi/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">सुझाव और शिकायत QR सिस्टम</a>
+          <a href="/hi/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D मेन्यू मॉडलिंग</a>
+          <a href="/hi/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">लॉयल्टी कार्ड</a>
         </div>
       </div>
-      <a href="/hi/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="qr.name">3D QR Menu</a>
-      <a href="/hi/website/" data-en-href="/en/website/" data-i18n="web.name">वेबसाइट</a>
-      <a href="/hi/apps/" data-en-href="/en/apps/" data-i18n="nav.apps">ऐप</a>
+      <a href="/hi/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">मोबाइल ऐप्स</a>
       <a href="/hi/about/" data-en-href="/en/about/" data-i18n="nav.about">हमारे बारे में</a>
       <div class="nav-drop refs-drop">
         <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="co.refs.t">हमारे क्लाइंट</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
         <div class="drop-menu refs-menu">
+          <a class="ref" href="https://marmarayotomat.com/" target="_blank" rel="noopener"><span class="mm-logo"><img src="/assets/refs/marmaray.png" alt="" width="101" height="88"><span><b>MARMARAY</b><small>OTOMAT</small></span></span><small data-i18n="co.refs.webqr">वेबसाइट + QR सिस्टम</small></a>
           <a class="ref" href="https://unipakt.com/" target="_blank" rel="noopener"><span class="ref-logo ref-unipakt" role="img" aria-label="UniPakt"></span><small data-i18n="co.refs.web">वेबसाइट</small></a>
           <a class="ref" href="https://qr.fmjapps.com/americano" target="_blank" rel="noopener"><span class="ref-logo ref-americano" role="img" aria-label="Americano Concept Coffee"></span><small data-i18n="co.refs.qr">QR मेन्यू</small></a>
         </div>
@@ -144,10 +145,10 @@
             <span class="ho-p"><b data-i18n="pk.qr.price">1,450 TL</b> <small data-i18n="qr.hero.opt1.per">+ VAT / वर्ष</small></span>
             <span class="ho-buy"><span data-i18n="pk.buy">अभी ख़रीदें</span> →</span>
           </a>
-          <a class="hero-opt hero-opt3d" href="/hi/order/?paket=qr&amp;ek=3d" data-en-href="/en/order/?paket=qr&amp;ek=3d">
+          <a class="hero-opt hero-opt3d" href="#iletisim" data-subject="qrmenu">
             <span class="ho-t"><span data-i18n="qr.hero.opt2">QR Menu + 3D</span> <b class="kick3d">3D</b></span>
-            <span class="ho-p"><b>+100 TL</b> <small data-i18n="qr.hero.opt2.per">+ VAT / उत्पाद</small></span>
-            <span class="ho-buy"><span data-i18n="pk.buy">अभी ख़रीदें</span> →</span>
+            <span class="ho-p"><b data-i18n="qr.quote">कोटेशन लें</b></span>
+            <span class="ho-buy"><span data-i18n="qr.quote.go">हमें लिखें</span> →</span>
           </a>
         </div>
       </div>
@@ -435,12 +436,12 @@
       <div class="pk-card pk-addon reveal">
         <div class="pk-top">
           <h3><span data-i18n="pk.ar.name">3D मॉडल और ऑगमेंटेड रियलिटी</span> <i class="ar-new" data-i18n="qr.new">नया</i></h3>
-          <p class="pk-price"><b data-i18n="pk.ar.price">+100 TL</b> <span data-i18n="pk.ar.per">+ VAT / प्रोडक्ट (कुल 120 TL प्रति प्रोडक्ट)</span></p>
+          <p class="pk-price"><b data-i18n="pk.ar.price">कोटेशन लें</b> <span data-i18n="pk.ar.per">कीमत उत्पादों की संख्या के अनुसार</span></p>
           <p class="pk-extra" data-i18n="pk.ar.only">QR Menu का वैकल्पिक ऐड-ऑन; अलग से नहीं बिकता। किन प्रोडक्ट का मॉडल बने, यह आप चुनते हैं।</p>
         </div>
-        <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f1">आपके चुने प्रोडक्ट के 3D मॉडल; आपके मेन्यू में “3D में देखें”, “माप” और समर्थित फ़ोन पर “टेबल पर देखें”</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f2">हर मॉडल असली साइज़ में ढाला जाता है और लाइव होने से पहले मंज़ूरी के लिए आपको भेजा जाता है</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f3">İzmir में वैकल्पिक प्रोडक्ट फ़ोटोशूट: +1,000 TL + VAT, एक विज़िट</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f4">उदाहरण: 15 प्रोडक्ट + फ़ोटोशूट + QR Menu = 3,950 TL + VAT (कुल 4,740 TL), 1 साल</span></li></ul>
+        <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f1">आपके चुने प्रोडक्ट के 3D मॉडल; आपके मेन्यू में “3D में देखें”, “माप” और समर्थित फ़ोन पर “टेबल पर देखें”</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f2">हर मॉडल असली साइज़ में ढाला जाता है और लाइव होने से पहले मंज़ूरी के लिए आपको भेजा जाता है</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f3">İzmir के भीतर वैकल्पिक उत्पाद फ़ोटोशूट</span></li></ul>
         <div class="pk-actions">
-          <a class="btn primary" href="/hi/order/?paket=qr&amp;ek=3d" data-en-href="/en/order/?paket=qr&amp;ek=3d"><span data-i18n="qr.ar.buy">QR Menu + 3D/AR ख़रीदें</span> <b aria-hidden="true">→</b></a>
+          <a class="btn primary" href="#iletisim" data-subject="qrmenu"><span data-i18n="qr.ar.buy">3D के लिए कोटेशन लें</span> <b aria-hidden="true">→</b></a>
           <a class="btn ghost" href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener" data-i18n="qr.ar.try">लाइव डेमो खोलें</a>
         </div>
       </div>
@@ -461,10 +462,10 @@
         <details name="faq"><summary data-i18n="qr.q4">मेरे पास आइटम की फ़ोटो नहीं हैं। क्या यह दिक़्क़त है?</summary><p data-i18n="qr.a4">बिल्कुल नहीं। सेटअप के समय हम आपके आइटम में सैंपल तस्वीरें लगा देते हैं। बाद में आप अपने फ़ोन से अपनी फ़ोटो अपलोड करके उन्हें बदल सकते हैं।</p></details>
         <details name="faq"><summary data-i18n="qr.q5">क्या मेहमान मेन्यू से ऑर्डर या पेमेंट कर सकते हैं?</summary><p data-i18n="qr.a5">नहीं। QR Menu आपका मेन्यू दिखाता है; ऑर्डर और पेमेंट वैसे ही होते रहेंगे जैसे आपके यहाँ आम तौर पर होते हैं।</p></details>
         <details name="faq"><summary data-i18n="qr.q6">सेटअप में कितना समय लगता है?</summary><p data-i18n="qr.a6">मेन्यू की फ़ोटो और लोगो भेजते ही हम जल्दी सेटअप कर देते हैं; ज़्यादातर मामलों में यह उसी दिन लाइव हो जाता है।</p></details>
-        <details name="faq"><summary data-i18n="qr.q7">इसकी क़ीमत कितनी है?</summary><p data-i18n="qr.a7">QR Menu की क़ीमत 1,450 TL + VAT (कुल 1,740 TL) प्रति साल है। वैकल्पिक 3D मॉडल और ऑगमेंटेड रियलिटी ऐड-ऑन की क़ीमत 100 TL + VAT प्रति प्रोडक्ट है। आप ऊपर दिए “अभी ख़रीदें” बटन से ऑर्डर कर सकते हैं, या कोई भी सवाल हो तो हमें लिख सकते हैं।</p></details>
+        <details name="faq"><summary data-i18n="qr.q7">इसकी क़ीमत कितनी है?</summary><p data-i18n="qr.a7">QR मेन्यू की कीमत 1,450 TL + VAT प्रति वर्ष है (कुल 1,740 TL)। वैकल्पिक 3D मॉडल और ऑगमेंटेड रियलिटी ऐड-ऑन के लिए अपने उत्पादों की संख्या बताएँ, हम कोटेशन भेज देंगे। QR मेन्यू आप ऊपर दिए “खरीदें” बटन से ऑर्डर कर सकते हैं।</p></details>
         <details name="faq"><summary data-i18n="qr.q8">3D मॉडल के लिए मुझे क्या भेजना होगा?</summary><p data-i18n="qr.a8">हर प्रोडक्ट की अलग-अलग कोणों से खींची कम से कम 5 साफ़ फ़ोटो, और उसका साइज़ (ऊँचाई और सबसे लंबी भुजा या व्यास)। फ़ोटो कैसे खींचें, यह हम समझा देते हैं; फ़ोटो में सिर्फ़ प्रोडक्ट होना चाहिए। हम मॉडल बनाते हैं, आपको प्रीव्यू दिखाते हैं और आपकी मंज़ूरी के बाद उसे आपके मेन्यू में जोड़ देते हैं।</p></details>
         <details name="faq"><summary data-i18n="qr.q9">क्या “टेबल पर देखें” हर फ़ोन पर चलता है?</summary><p data-i18n="qr.a9">नहीं। यह फ़ोन के कैमरा, सेंसर और ब्राउज़र पर निर्भर है; यह ज़्यादातर नए iPhone और ARCore समर्थित Android फ़ोन पर चलता है। गहरी, चमकदार या सादी सतहों पर इसे सतह पहचानने में दिक़्क़त हो सकती है। समर्थन-रहित फ़ोन पर भी मेहमान प्रोडक्ट को 3D में घुमा सकते हैं और उसकी माप देख सकते हैं।</p></details>
-        <details name="faq"><summary data-i18n="qr.q10">क्या आप हमारे लिए फ़ोटो खींच सकते हैं?</summary><p data-i18n="qr.a10">जी हाँ, अगर आप İzmir प्रांत में हैं: हम एक बार आपके यहाँ आकर प्रोडक्ट की फ़ोटो खींचते हैं, 1,000 TL + VAT में। İzmir के बाहर फ़ोटो आप खींचते हैं, और कैसे खींचें यह हम लिखकर और वीडियो में समझाते हैं।</p></details>
+        <details name="faq"><summary data-i18n="qr.q10">क्या आप हमारे लिए फ़ोटो खींच सकते हैं?</summary><p data-i18n="qr.a10">अगर आप İzmir प्रांत में हैं तो हाँ: हम एक बार आपके यहाँ आकर आपके उत्पादों की तस्वीरें लेते हैं; इसका शुल्क कोटेशन में लिखा होता है। İzmir के बाहर तस्वीरें आप लेते हैं; तरीका हम लिखकर और वीडियो से समझाते हैं।</p></details>
       </div>
     </div>
   </section>
@@ -539,9 +540,9 @@
 <nav class="pager" id="pager" aria-label="पेज" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=311026i" defer></script>
+<script src="/site.js?v=161226r" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
-<script src="/qr-menu/qr-hero.js?v=311026i" defer></script>
+<script src="/qr-menu/qr-hero.js?v=161226r" defer></script>
 </body>
 </html>

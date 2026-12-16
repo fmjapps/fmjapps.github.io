@@ -152,7 +152,7 @@
   var fmtTl = function (n) { return num(n) + ' TL'; };
   // 3D eki durumu: yalnız QR Menü seçiliyken
   function ek3d() {
-    if (pkgKey() !== 'qr' || !field('ek3d').checked) return null;
+    if (pkgKey() !== 'qr' || !field('ek3d') || !field('ek3d').checked) return null;
     var n = urunIn.value.trim() === '' ? NaN : Number(urunIn.value);
     return { n: n, ok: Number.isInteger(n) && n >= EK3D.min && n <= EK3D.max, cekim: radio('foto', 'ben') === 'cekim' };
   }
@@ -256,7 +256,7 @@
   form.addEventListener('change', function (e) {
     if (['paket', 'faturaTip', 'ek3d', 'foto', 'il'].indexOf(e.target.name) >= 0) render();
   });
-  urunIn.addEventListener('input', render);
+  if (urunIn) urunIn.addEventListener('input', render);
   field('il').addEventListener('input', function () { if (ek3d()) render(); });
 
   /* ---------- Taslak: ödeme başarısız olursa bilgiler geri gelir ---------- */
@@ -284,14 +284,13 @@
   function saveDraft() {
     var o = collect(), keep = {};
     KEEP.forEach(function (n) { keep[n] = o[n]; });
-    keep.ek3d = field('ek3d').checked; keep.urun3d = urunIn.value; keep.foto = radio('foto', 'ben');
+    
     try { sessionStorage.setItem(DRAFT, JSON.stringify(keep)); } catch (e) {}
   }
   function loadDraft() {
     var o = null;
     try { o = JSON.parse(sessionStorage.getItem(DRAFT) || 'null'); } catch (e) {}
     if (!o) return;
-    if (o.ek3d) field('ek3d').checked = true;
     KEEP.forEach(function (n) {
       var el = field(n);
       if (!el || o[n] == null) return;
@@ -393,8 +392,6 @@
   var q = new URLSearchParams(location.search);
   var pk = q.get('paket');
   if (pk && PACKS[pk]) { var r = form.querySelector('input[name=paket][value="' + pk + '"]'); if (r) r.checked = true; }
-  // Tanıtım sayfasındaki "QR Menü + 3D/AR" düğmesi: /siparis/?paket=qr&ek=3d
-  if (pk === 'qr' && q.get('ek') === '3d') field('ek3d').checked = true;
   if (q.get('hata')) showAlert(s('ordj.err.hata'));
   render();
   if (pkgKey() === 'web' && normDomain(domainIn.value)) checkDomain();

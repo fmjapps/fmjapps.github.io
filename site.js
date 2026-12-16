@@ -56,6 +56,52 @@
     return;
   }
 
+  // Canlı demo ve sektörler Mirus sayfasında: ana sayfaya gelen eski bağlantılar oraya gider
+  if (document.body.classList.contains('home') && ['demo', 'sektorler', 'yetenekler', 'ozellikler'].indexOf(location.hash.slice(1)) > -1) {
+    var lp = root.lang === 'tr' ? '' : '/' + root.lang;
+    location.replace(lp + '/mirus/' + (location.hash === '#ozellikler' ? '#yetenekler' : location.hash));
+    return;
+  }
+
+  /* ---------- Ana sayfa: çözüm vitrini ---------- */
+  (function () {
+    var box = document.getElementById('switcher');
+    if (!box) return;
+    var tabs = Array.prototype.slice.call(box.querySelectorAll('[role="tab"]'));
+    var cur = 0;
+    function select(i) {
+      cur = (i + tabs.length) % tabs.length;
+      tabs.forEach(function (b, n) {
+        var on = n === cur, p = document.getElementById(b.getAttribute('aria-controls'));
+        b.setAttribute('aria-selected', on);
+        p.hidden = !on;
+        p.classList.toggle('on', on);
+      });
+      // Telefonda sekme şeridi kayar: seçili sekme görünür kalsın (sayfayı oynatmadan)
+      var bar = tabs[cur].parentNode, a = tabs[cur].getBoundingClientRect(), r = bar.getBoundingClientRect();
+      bar.scrollLeft += (a.left + a.width / 2) - (r.left + r.width / 2);
+    }
+    // Ziyaretçi dokunana kadar çözümler sırayla gösterilir
+    var strip = tabs[0].parentNode, timer = null;
+    function stop() { clearInterval(timer); strip.classList.remove('auto'); }
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      strip.classList.add('auto');
+      timer = setInterval(function () { if (!document.hidden && window.scrollY < innerHeight / 2) select(cur + 1); }, 6000);
+    }
+    box.addEventListener('pointerdown', stop);
+    box.addEventListener('keydown', stop, true);
+    tabs.forEach(function (b, i) {
+      b.addEventListener('click', function () { stop(); select(i); });
+      b.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        e.preventDefault(); e.stopPropagation();
+        var dir = (e.key === 'ArrowRight' ? 1 : -1) * (root.dir === 'rtl' ? -1 : 1);
+        select(cur + dir); tabs[cur].focus();
+      });
+    });
+
+  })();
+
   /* ---------- Dil ---------- */
   var LANGS = [
     ['tr', 'Türkçe'], ['en', 'English'], ['es', 'Español'], ['pt', 'Português'], ['fr', 'Français'], ['de', 'Deutsch'],
@@ -183,6 +229,17 @@
     // Telefon menüsü üst menüdeki bağlantılardan kurulur
     // Referans logoları tek tek değil, başlıklı tek bir grup olarak eklenir
     document.querySelectorAll('.links a').forEach(function (a) {
+      var sol = a.closest('.sol-menu');
+      if (sol) {
+        if (mobileMenu.querySelector('.m-sol')) return;
+        var box = document.createElement('div'), head = document.createElement('p');
+        box.className = 'm-sol';
+        head.textContent = sol.parentNode.querySelector('.drop-btn').textContent.trim();
+        box.appendChild(head);
+        sol.querySelectorAll('a').forEach(function (x) { box.appendChild(x.cloneNode(true)); });
+        mobileMenu.appendChild(box);
+        return;
+      }
       var refs = a.closest('.refs-menu');
       if (!refs) { mobileMenu.appendChild(a.cloneNode(true)); return; }
       if (mobileMenu.querySelector('.m-refs')) return;

@@ -701,3 +701,13 @@ html { scroll-padding-top: 96px; }
 .brand .logo { display: block; height: 34px; width: auto; flex: none; }
 .brand .brand-tag { display: block; align-self: stretch; margin: 0; padding: 6px 0 0; border: 0; border-top: 1px solid var(--line-2); font: 500 12.5px/1.2 "Inter", sans-serif; letter-spacing: .01em; color: var(--dim); white-space: nowrap; overflow: visible; text-overflow: clip; text-transform: capitalize; }
 @media (max-width: 520px) { .brand { gap: 3px; min-width: 0; } .brand .logo { height: 24px; } .brand .brand-tag { font-size: 10px; padding-top: 4px; } }
+.ref-word { font: 700 14px 'Sora', sans-serif; white-space: nowrap; }
+.ref-word b { color: #FF4F2E; }
+.m-refs-row .ref-word { font-size: 12.5px; }
+.mm-logo { display: inline-flex; align-items: center; gap: 8px; direction: ltr; white-space: nowrap; }
+.mm-logo img { height: 28px; width: auto; }
+.mm-logo > span { display: flex; flex-direction: column; line-height: 1.05; text-align: left; }
+.mm-logo b { font: 800 13px 'Sora', sans-serif; letter-spacing: .08em; color: #0B2A4A; }
+.mm-logo small { font: 700 8.5px 'Inter', sans-serif; letter-spacing: .22em; color: #0086BD; }
+:root[data-theme="dark"] .mm-logo b { color: #F6F1E9; }
+:root[data-theme="dark"] .mm-logo small { color: #4CCBFF; }

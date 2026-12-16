@@ -44,7 +44,7 @@
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=311026i">
+<link rel="stylesheet" href="/site.css?v=161226r">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -89,21 +89,22 @@
     </a>
     <nav class="links" aria-label="Bölümler" data-i18n-aria="nav.sections">
       <div class="nav-drop">
-        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true">Mirus <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
-        <div class="drop-menu">
-          <a href="/mirus/" data-en-href="/en/mirus/" data-i18n="co.hero.cta2">Mirus’u tanıyın</a>
-          <a href="/#sektorler" data-en-href="/en/#sektorler" data-i18n="nav.sectors">Sektörler</a>
-          <a href="/#demo" data-en-href="/en/#demo" data-i18n="nav.demo">Canlı demo</a>
-          <a href="/#yetenekler" data-en-href="/en/#yetenekler" data-i18n="nav.features">Özellikler</a>
+        <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="nav.oursol">Çözümlerimiz</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
+        <div class="drop-menu sol-menu">
+          <a href="/mirus/" data-en-href="/en/mirus/">Mirus</a>
+          <a href="/web-sitesi/" data-en-href="/en/website/" data-i18n="web.name">Web Sitesi</a>
+          <a href="/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QR Menü</a>
+          <a href="/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">Öneri ve Şikâyet QR Sistemi</a>
+          <a href="/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D Menü Modelleme</a>
+          <a href="/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Müdavim</a>
         </div>
       </div>
-      <a href="/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="qr.name">3D QR Menü</a>
-      <a href="/web-sitesi/" data-en-href="/en/website/" data-i18n="web.name">Web Sitesi</a>
-      <a href="/uygulamalar/" data-en-href="/en/apps/" data-i18n="nav.apps">Uygulamalar</a>
+      <a href="/uygulamalar/" data-en-href="/en/apps/" data-i18n="nav.mobile">Mobil Uygulamalar</a>
       <a href="/hakkimizda/" data-en-href="/en/about/" data-i18n="nav.about">Hakkımızda</a>
       <div class="nav-drop refs-drop">
         <button class="drop-btn" type="button" aria-expanded="false" aria-haspopup="true"><span data-i18n="co.refs.t">Referanslarımız</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button>
         <div class="drop-menu refs-menu">
+          <a class="ref" href="https://marmarayotomat.com/" target="_blank" rel="noopener"><span class="mm-logo"><img src="/assets/refs/marmaray.png" alt="" width="101" height="88"><span><b>MARMARAY</b><small>OTOMAT</small></span></span><small data-i18n="co.refs.webqr">Web sitesi + QR sistemi</small></a>
           <a class="ref" href="https://unipakt.com/" target="_blank" rel="noopener"><span class="ref-logo ref-unipakt" role="img" aria-label="UniPakt"></span><small data-i18n="co.refs.web">Web sitesi</small></a>
           <a class="ref" href="https://qr.fmjapps.com/americano" target="_blank" rel="noopener"><span class="ref-logo ref-americano" role="img" aria-label="Americano Concept Coffee"></span><small data-i18n="co.refs.qr">QR menü</small></a>
         </div>
@@ -145,10 +146,10 @@
             <span class="ho-p"><b data-i18n="pk.qr.price">1.450 TL</b> <small data-i18n="qr.hero.opt1.per">+ KDV / yıl</small></span>
             <span class="ho-buy"><span data-i18n="pk.buy">Satın al</span> →</span>
           </a>
-          <a class="hero-opt hero-opt3d" href="/siparis/?paket=qr&amp;ek=3d" data-en-href="/en/order/?paket=qr&amp;ek=3d">
+          <a class="hero-opt hero-opt3d" href="#iletisim" data-subject="qrmenu">
             <span class="ho-t"><span data-i18n="qr.hero.opt2">QR Menü + 3D</span> <b class="kick3d">3D</b></span>
-            <span class="ho-p"><b>+100 TL</b> <small data-i18n="qr.hero.opt2.per">+ KDV / ürün</small></span>
-            <span class="ho-buy"><span data-i18n="pk.buy">Satın al</span> →</span>
+            <span class="ho-p"><b data-i18n="qr.quote">Teklif alın</b></span>
+            <span class="ho-buy"><span data-i18n="qr.quote.go">Bize yazın</span> →</span>
           </a>
         </div>
       </div>
@@ -436,12 +437,12 @@
       <div class="pk-card pk-addon reveal">
         <div class="pk-top">
           <h3><span data-i18n="pk.ar.name">3D model ve artırılmış gerçeklik</span> <i class="ar-new" data-i18n="qr.new">Yeni</i></h3>
-          <p class="pk-price"><b data-i18n="pk.ar.price">+100 TL</b> <span data-i18n="pk.ar.per">+ KDV / ürün (ürün başına toplam 120 TL)</span></p>
+          <p class="pk-price"><b data-i18n="pk.ar.price">Teklif alın</b> <span data-i18n="pk.ar.per">ürün sayısına göre fiyatlandırılır</span></p>
           <p class="pk-extra" data-i18n="pk.ar.only">QR Menü’ye isteğe bağlı ek; tek başına satılmaz. Kaç ürün için model hazırlanacağını siz seçersiniz.</p>
         </div>
-        <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f1">Seçtiğiniz ürünler için 3D model; menüde “3D gör”, “Ölçüler” ve destekleyen telefonlarda “Masada gör”</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f2">Model gerçek ölçüye göre boyutlanır, yayından önce onayınıza sunulur</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f3">İzmir içi ürün çekimi isteğe bağlı: +1.000 TL + KDV, tek ziyaret</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f4">Örnek: 15 ürün + çekim + QR Menü = 3.950 TL + KDV (toplam 4.740 TL), 1 yıl</span></li></ul>
+        <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f1">Seçtiğiniz ürünler için 3D model; menüde “3D gör”, “Ölçüler” ve destekleyen telefonlarda “Masada gör”</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f2">Model gerçek ölçüye göre boyutlanır, yayından önce onayınıza sunulur</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f3">İzmir içi ürün çekimi isteğe bağlı</span></li></ul>
         <div class="pk-actions">
-          <a class="btn primary" href="/siparis/?paket=qr&amp;ek=3d" data-en-href="/en/order/?paket=qr&amp;ek=3d"><span data-i18n="qr.ar.buy">QR Menü + 3D/AR satın al</span> <b aria-hidden="true">→</b></a>
+          <a class="btn primary" href="#iletisim" data-subject="qrmenu"><span data-i18n="qr.ar.buy">3D için teklif alın</span> <b aria-hidden="true">→</b></a>
           <a class="btn ghost" href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener" data-i18n="qr.ar.try">Canlı örneği açın</a>
         </div>
       </div>
@@ -462,10 +463,10 @@
         <details name="faq"><summary data-i18n="qr.q4">Ürün fotoğraflarım yok, sorun olur mu?</summary><p data-i18n="qr.a4">Olmaz. Kurulumda ürünlere örnek görseller ekliyoruz. Sonra kendi fotoğraflarınızı telefondan yükleyip değiştirebilirsiniz.</p></details>
         <details name="faq"><summary data-i18n="qr.q5">Müşteriler menüden sipariş verebilir ya da ödeme yapabilir mi?</summary><p data-i18n="qr.a5">Hayır. QR Menü menünüzü gösterir; sipariş ve ödeme işletmenizin her zamanki düzeniyle devam eder.</p></details>
         <details name="faq"><summary data-i18n="qr.q6">Kurulum ne kadar sürer?</summary><p data-i18n="qr.a6">Menünüzün fotoğrafını ve logonuzu gönderdiğinizde kurulumu hızla yapıyoruz; çoğu zaman aynı gün yayında olur.</p></details>
-        <details name="faq"><summary data-i18n="qr.q7">Ücreti ne kadar?</summary><p data-i18n="qr.a7">QR Menü yıllık 1.450 TL + KDV’dir (toplam 1.740 TL). İsteğe bağlı 3D model ve artırılmış gerçeklik eki ürün başına 100 TL + KDV’dir. Siparişi yukarıdaki “Satın al” düğmesinden verebilir, sorularınız için bize yazabilirsiniz.</p></details>
+        <details name="faq"><summary data-i18n="qr.q7">Ücreti ne kadar?</summary><p data-i18n="qr.a7">QR Menü yıllık 1.450 TL + KDV’dir (toplam 1.740 TL). İsteğe bağlı 3D model ve artırılmış gerçeklik eki için ürün sayınızı yazın, teklif verelim. QR Menü siparişini yukarıdaki “Satın al” düğmesinden verebilirsiniz.</p></details>
         <details name="faq"><summary data-i18n="qr.q8">3D model için ne göndermem gerekiyor?</summary><p data-i18n="qr.a8">Her ürün için farklı açılardan çekilmiş en az 5 net fotoğraf ve ürünün ölçüsü (yükseklik ve en uzun kenar ya da çap) yeterli. Nasıl çekileceğini size tarif ederiz; fotoğraflarda yalnızca ürün olmalı. Modeli hazırlayıp önizleme olarak gösteririz, onayınızla menüye ekleriz.</p></details>
         <details name="faq"><summary data-i18n="qr.q9">“Masada gör” her telefonda çalışır mı?</summary><p data-i18n="qr.a9">Hayır, telefonun kamera, sensör ve tarayıcı desteğine bağlıdır; çoğu yeni iPhone ve ARCore destekli Android telefonda çalışır. Karanlık, parlak ya da desensiz zeminde yüzeyi bulmakta zorlanabilir. Desteklemeyen telefonlarda müşteri ürünü yine 3D olarak çevirip ölçülerini görür.</p></details>
-        <details name="faq"><summary data-i18n="qr.q10">Fotoğrafları siz çekebilir misiniz?</summary><p data-i18n="qr.a10">İzmir il sınırları içindeyseniz evet: işletmenize bir kez gelip ürünlerin fotoğraflarını çekiyoruz, ücreti 1.000 TL + KDV. İzmir dışındaysanız fotoğrafları siz çekiyorsunuz; nasıl çekileceğini yazılı ve görüntülü olarak anlatıyoruz.</p></details>
+        <details name="faq"><summary data-i18n="qr.q10">Fotoğrafları siz çekebilir misiniz?</summary><p data-i18n="qr.a10">İzmir il sınırları içindeyseniz evet: işletmenize bir kez gelip ürünlerin fotoğraflarını çekiyoruz; ücreti teklifte belirtilir. İzmir dışındaysanız fotoğrafları siz çekiyorsunuz; nasıl çekileceğini yazılı ve görüntülü olarak anlatıyoruz.</p></details>
       </div>
     </div>
   </section>
@@ -540,9 +541,9 @@
 <nav class="pager" id="pager" aria-label="Sayfalar" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=311026i" defer></script>
+<script src="/site.js?v=161226r" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
-<script src="/qr-menu/qr-hero.js?v=311026i" defer></script>
+<script src="/qr-menu/qr-hero.js?v=161226r" defer></script>
 </body>
 </html>
