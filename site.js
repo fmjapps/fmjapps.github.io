@@ -431,10 +431,17 @@
       goTo(cur + dir, dir);
     }, { passive: false });
 
-    var ty = null, tx = 0, tMode = null;
+    var ty = null, tx = 0, tMode = null, sy = 0, tt = 0;
+    // Uzun sayfanın içinde kaydırma o sayfanın sınırlarında kalır: savurunca sonraki sayfalar atlanmaz
+    function inside(y) {
+      var p = pages[cur], lo = top(p);
+      var hi = cur === pages.length - 1 ? document.documentElement.scrollHeight - innerHeight : lo + p.offsetHeight - innerHeight;
+      return Math.max(lo, Math.min(Math.max(lo, hi), y));
+    }
     window.addEventListener('touchstart', function (e) {
       if (e.touches.length > 1 || flat() || menuOpen() || (e.target && e.target.shadowRoot)) { ty = null; return; }
-      ty = e.touches[0].clientY; tx = e.touches[0].clientX; tMode = null;
+      ty = e.touches[0].clientY; tx = e.touches[0].clientX; tMode = busy() ? 'lock' : null;
+      sy = window.scrollY; tt = e.timeStamp;
     }, { passive: true });
     window.addEventListener('touchmove', function (e) {
       if (ty === null) return;
@@ -444,15 +451,21 @@
         var dir = dy > 0 ? 1 : -1;
         // En üstte aşağı çekmek tarayıcıya kalır: sayfa yenilenir
         if (dir < 0 && cur === 0 && window.scrollY <= 0) tMode = 'native';
-        else if (Math.abs(dx) > Math.abs(dy) || scrollableInside(e.target, dir) || nativeFirst(dir)) tMode = 'native';
-        else tMode = 'page';
+        else if (Math.abs(dx) > Math.abs(dy) || scrollableInside(e.target, dir)) tMode = 'native';
+        else tMode = nativeFirst(dir) ? 'inner' : 'page';
       }
-      if (tMode === 'page') e.preventDefault();
+      if (tMode !== 'native' && e.cancelable) e.preventDefault();
+      if (tMode === 'inner') { root.style.scrollBehavior = 'auto'; window.scrollTo(0, inside(sy + dy)); }
     }, { passive: false });
     window.addEventListener('touchend', function (e) {
       if (ty === null) return;
       var dy = ty - e.changedTouches[0].clientY;
-      if (tMode === 'page' && Math.abs(dy) > 28 && !busy()) goTo(cur + (dy > 0 ? 1 : -1), dy > 0 ? 1 : -1);
+      var ms = Math.max(1, e.timeStamp - tt), far = Math.abs(dy);
+      // Sayfa değişmesi için belirgin bir kaydırma gerekir; ufak dokunuş sayfayı oynatmaz
+      if (tMode === 'page' && (far > 70 || (far > 40 && ms < 250)) && !busy()) goTo(cur + (dy > 0 ? 1 : -1), dy > 0 ? 1 : -1);
+      else if (tMode === 'inner') {
+        if (ms < 250 && far > 40) tween(inside(window.scrollY + dy)); else root.style.scrollBehavior = '';
+      }
       ty = null;
     });
 

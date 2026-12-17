@@ -2129,3 +2129,75 @@ main > .sec.ar-sec { background: radial-gradient(120% 90% at 85% 10%, #2A4F50 0%
 .home-hero .sw-tabs button[aria-selected="true"], :root[data-theme="light"] .home-hero .sw-tabs button[aria-selected="true"] { background: none; border-bottom-color: #FF4F2E; font-weight: 800; }
 .home-hero .sw-tabs.auto button[aria-selected="true"] { border-bottom-color: rgba(255, 79, 46, .25); }
 .home-hero .sw-tabs.auto button[aria-selected="true"]::after { left: 0; right: 0; bottom: -3px; height: 3px; }
+/* Telefonda her bölüm bir ekrana sığar: bir kaydırma, bir bölüm */
+.msgs { overscroll-behavior: contain; }
+@media (max-width: 620px) and (orientation: portrait) {
+  .paged.home .page { padding-block: 76px 12px; }
+  .paged.home .hero.home-hero { min-height: 100dvh; padding-block: 72px 8px; }
+  .paged.home #iletisim .contact-head p:not(.eyebrow) { display: none; }
+  .home-hero .sw-tabs button { min-height: 40px; padding-block: 8px; font-size: 14px; }
+  .home .home-hero .hx { margin-top: 8px; gap: 6px; }
+  .home-hero .hx-text h1 { margin-top: 4px; font-size: clamp(28px, 8.4vw, 34px); }
+  .home-hero .hx-lede { margin-top: 8px; font-size: 13.5px; line-height: 1.45; }
+  .home-hero .hx-cta { flex-wrap: nowrap; gap: 8px; margin-top: 12px; }
+  .home-hero .hx-cta .btn { flex: 1 1 0; min-height: 44px; height: 44px; padding: 0 8px; font-size: 13.5px; justify-content: center; }
+  .home-hero .hx-trust { display: none; }
+  .home-hero .sw-panel, .home-hero #sp-web { --ph: clamp(190px, calc(100svh - 468px), 380px); }
+  .home-hero .sw-vis .kadin { margin-left: calc(var(--ph) * -.5); }
+  .home-hero .v-cap { flex-wrap: nowrap; gap: 14px; margin-top: 8px; font-size: 12.5px; }
+  .home-hero .v-cap .v-ok { display: none; }
+
+  .paged.home .sec-head h2 { font-size: 26px; line-height: 1.15; }
+  .paged.home .home-sols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 16px; }
+  .home-sols .sol-card { padding: 12px; }
+  .home-sols .s-tag { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .home-sols .sol-card .s-logo { width: 34px; height: 34px; border-radius: 10px; }
+  .home-sols .s-logo svg { width: 19px; height: 19px; }
+  .home-sols .sol-card .s-tag h3 { font-size: 14.5px; line-height: 1.25; }
+  .home-sols .s-tag small { display: block; font-size: 11.5px; line-height: 1.35; }
+  .home-sols .s-actions { padding-top: 8px; gap: 8px; }
+  .home-sols .s-actions .btn { min-height: 34px; padding: 0 12px; font-size: 12.5px; }
+  .home-sols .s-actions a.link { display: none; }
+
+  .paged.home .ref-cards { display: flex; gap: 12px; margin: 16px -16px 0; padding: 4px 16px 12px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
+  .ref-cards .ref-card { flex: 0 0 82%; scroll-snap-align: start; padding: 20px; }
+
+  .paged.home .app-tiles { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 16px; }
+  .paged.home .app-tile { display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: 12px; align-content: center; justify-items: start; padding: 10px 12px; text-align: start; }
+  .paged.home .app-tile img { grid-row: span 2; width: 48px; height: 48px; margin: 0; border-radius: 12px; }
+  .paged.home .app-tile strong { margin: 0; font-size: 14.5px; }
+  .paged.home .app-tile span { margin: 0; font-size: 12.5px; line-height: 1.35; }
+  .paged.home #uygulamalarimiz .actions { margin-top: 12px; }
+}
+/* Kısa telefon ekranları */
+@media (max-width: 620px) and (max-height: 740px) and (orientation: portrait) {
+  .home-hero .sw-tabs button { min-height: 34px; padding-block: 4px; }
+  .home-hero .hx-text h1 { font-size: 26px; }
+  .home-hero .hx-lede { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font-size: 12.5px; }
+  .home-hero .hx-cta { margin-top: 8px; }
+  .home-hero .hx-cta .btn { min-height: 38px; height: 38px; }
+  .home-hero .sw-panel, .home-hero #sp-web { --ph: clamp(180px, calc(100svh - 440px), 300px); }
+  .home-hero .sw-vis .v-row .phone:not(:only-child) { width: 25%; }
+  .home-hero .sw-vis .v-row .phone:only-child { width: 31%; }
+  .home-hero .v-cap { margin-top: 4px; }
+  .paged.home .home-sols { gap: 8px; margin-top: 10px; }
+  .home-sols .sol-card { padding: 9px 10px; }
+  .home-sols .s-tag { gap: 5px; }
+  .home-sols .sol-card .s-logo { width: 28px; height: 28px; }
+  .home-sols .s-actions { padding-top: 6px; }
+  .home-sols .s-actions .btn { min-height: 30px; }
+  .paged.home .app-tiles { gap: 6px; margin-top: 10px; }
+  .paged.home .app-tile { padding-block: 7px; grid-template-columns: 40px minmax(0, 1fr); }
+  .paged.home .app-tile img { width: 40px; height: 40px; }
+}
+/* Telefon menüsü ekrana sığar; çok kısa ekranda kendi içinde kayar */
+.mobile-menu { max-height: calc(100dvh - 76px); overflow-y: auto; overscroll-behavior: contain; }
+.mobile-menu > * { flex: none; }
+.mobile-menu .m-sol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 6px; }
+.mobile-menu .m-sol > p { grid-column: 1 / -1; }
+.mobile-menu .m-sol a { display: flex; align-items: center; min-height: 42px; padding: 6px 14px; font-size: 14.5px; line-height: 1.3; }
+.mobile-menu > a { padding-block: 10px; }
+.mobile-menu .m-refs { padding-block: 8px 2px; }
+.mobile-menu .m-refs-row { margin-top: 4px; }
+.mobile-menu > a.cta-link { margin-block: 6px 2px; padding-block: 11px; }
+body:has(.mobile-menu:not([hidden])) > div:last-child { visibility: hidden; }
