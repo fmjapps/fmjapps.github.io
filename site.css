@@ -2072,3 +2072,60 @@ main > .sec.ar-sec { background: radial-gradient(120% 90% at 85% 10%, #2A4F50 0%
   .home-hero .hx-text > :nth-child(4) { animation-delay: .24s; }
 }
 @media (prefers-reduced-motion: reduce) { .home-hero::before, .home-hero .phone, .home-hero .browser { animation: none !important; } }
+/* Ana sayfa girişi: aydınlık tema */
+:root[data-theme="light"] .hero.home-hero { color: #142728; background: radial-gradient(circle at 76% 52%, rgba(255, 79, 46, .18), transparent 36%), linear-gradient(120deg, #EAF3EF 0%, #F6F1E9 55%, #FBE7DF 100%); }
+:root[data-theme="light"] .home-hero::before { background-image: radial-gradient(circle at 24% 30%, rgba(95, 163, 163, .22), transparent 28%), radial-gradient(circle at 68% 74%, rgba(255, 79, 46, .12), transparent 26%); }
+:root[data-theme="light"] .home-hero .sw-tabs { background: rgba(255, 255, 255, .75); border-color: rgba(20, 39, 40, .1); box-shadow: 0 14px 30px -22px rgba(20, 39, 40, .5); }
+:root[data-theme="light"] .home-hero .sw-tabs button { color: #4A6062; }
+:root[data-theme="light"] .home-hero .sw-tabs button:hover { color: #142728; }
+:root[data-theme="light"] .home-hero .sw-tabs button[aria-selected="true"] { color: #142728; background: rgba(20, 39, 40, .07); }
+:root[data-theme="light"] .home-hero .hx-text h1 { color: #142728; }
+:root[data-theme="light"] .home-hero .hx-text h1 .grad { color: #E8431F; -webkit-text-fill-color: #E8431F; }
+:root[data-theme="light"] .home-hero .hx-lede, :root[data-theme="light"] .home-hero .hx-trust, :root[data-theme="light"] .home-hero .v-cap { color: #3A5254; }
+:root[data-theme="light"] .home-hero .hx-cta .hx-ghost { color: #142728; border-color: rgba(20, 39, 40, .28); background: rgba(255, 255, 255, .6); }
+:root[data-theme="light"] .home-hero .v-cap b { color: #142728; border-color: rgba(20, 39, 40, .14); background: #fff; }
+:root[data-theme="light"] .home-hero .v-cap a { color: #142728; }
+:root[data-theme="light"] .home-hero .phone, :root[data-theme="light"] .home-hero #sp-web .browser { box-shadow: 0 34px 60px -28px rgba(20, 39, 40, .45); }
+/* Ana sayfa sloganı */
+.home-hero .hx-text h1 { font-size: clamp(40px, 5.2vw, 74px); line-height: 1.06; letter-spacing: -.035em; }
+.home-hero .hx-text h1 .grad { display: block; }
+@media (max-width: 520px) { .home-hero .hx-text h1 { font-size: 40px; } }
+/* Ana sayfa: ekranların arkasındaki figür */
+.home-hero #sp-web { display: block; min-height: 0; }
+.home-hero .sw-vis { position: relative; height: var(--ph); direction: ltr; }
+.home-hero .sw-vis::before { content: ""; position: absolute; left: 75%; top: -4%; width: 108%; height: 96%; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(255, 244, 236, .30), rgba(255, 244, 236, .10) 55%, transparent); pointer-events: none; }
+:root[data-theme="light"] .home-hero .sw-vis::before { background: radial-gradient(closest-side, rgba(255, 255, 255, .9), rgba(255, 255, 255, .4) 55%, transparent); }
+.home-hero .sw-vis .kadin { position: absolute; bottom: 0; left: 76%; margin-left: calc(var(--ph) * -.48); height: calc(var(--ph) * 1.02); width: auto; max-width: none; pointer-events: none; transform-origin: 50% 100%; filter: brightness(1.05); -webkit-mask-image: linear-gradient(#000 86%, transparent); mask-image: linear-gradient(#000 86%, transparent); }
+.home-hero .sw-vis .v-row { position: absolute; left: 0; right: 0; bottom: 0; height: auto; justify-content: flex-start; align-items: flex-end; gap: 10px; }
+.home-hero .sw-vis .v-row .phone { width: calc(var(--ph) * .488 * .74); max-width: 42%; margin-left: 8%; }
+.home-hero .sw-vis .v-row .phone:not(:only-child) { width: calc(var(--ph) * .488 * .58); max-width: 29%; margin-left: 0; border-width: 5px; border-radius: 24px; }
+.home-hero #sp-web .sw-vis .browser { position: absolute; left: 0; bottom: 0; width: 56%; margin: 0; }
+@media (max-width: 900px) {
+  .home-hero .sw-vis .kadin { left: 72%; }
+}
+@media (max-width: 620px) {
+  .home-hero .sw-panel { --ph: 430px; }
+  .home-hero .sw-vis .kadin { left: 70%; margin-left: -215px; height: calc(var(--ph) * 1.03); }
+  .home-hero .sw-vis .v-row { gap: 5px; }
+  .home-hero .sw-vis .v-row .phone { width: 42%; margin-left: 0; }
+  .home-hero .sw-vis .v-row .phone:not(:only-child) { width: 29%; border-width: 3px; border-radius: 15px; }
+  .home-hero #sp-web .sw-vis .browser { width: 66%; bottom: 3%; }
+}
+/* Sekme geçişi: paneller üst üste durur, biri solarken diğeri belirir */
+.home-hero .sw-stage { display: grid; grid-template-columns: minmax(0, 1fr); }
+.home-hero .sw-panel, .home-hero #sp-web { grid-area: 1 / 1; min-width: 0; animation: none; opacity: 1; visibility: visible; transition: opacity .45s ease, visibility .45s; }
+.home-hero .sw-panel[hidden], .home-hero #sp-web[hidden] { display: block; opacity: 0; visibility: hidden; transition: opacity .35s ease .12s, visibility .35s .12s; }
+@media (prefers-reduced-motion: no-preference) {
+  .home-hero .sw-vis .v-row, .home-hero .sw-vis .browser { transition: translate .6s cubic-bezier(.2, .8, .2, 1); }
+  .home-hero .sw-panel[hidden] .v-row, .home-hero .sw-panel[hidden] .browser { translate: 0 18px; }
+}
+.ref-card .checks { margin: 4px 0 0; gap: 8px; }
+.ref-card .checks li { font-size: 14.5px; }
+.ref-card > .link { margin-top: auto; }
+/* Ana sayfa sekmeleri: çerçevesiz, alt çizgili */
+.home-hero .sw-tabs, :root[data-theme="light"] .home-hero .sw-tabs { gap: clamp(18px, 2.4vw, 34px); padding: 0; border: 0; border-bottom: 1px solid rgba(255, 255, 255, .16); border-radius: 0; background: none; box-shadow: none; }
+:root[data-theme="light"] .home-hero .sw-tabs { border-bottom-color: rgba(20, 39, 40, .14); }
+.home-hero .sw-tabs button, :root[data-theme="light"] .home-hero .sw-tabs button { min-height: 46px; padding: 12px 2px; border-radius: 0; border-bottom: 3px solid transparent; font-size: 15px; }
+.home-hero .sw-tabs button[aria-selected="true"], :root[data-theme="light"] .home-hero .sw-tabs button[aria-selected="true"] { background: none; border-bottom-color: #FF4F2E; font-weight: 800; }
+.home-hero .sw-tabs.auto button[aria-selected="true"] { border-bottom-color: rgba(255, 79, 46, .25); }
+.home-hero .sw-tabs.auto button[aria-selected="true"]::after { left: 0; right: 0; bottom: -3px; height: 3px; }
