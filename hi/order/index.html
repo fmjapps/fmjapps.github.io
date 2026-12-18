@@ -34,7 +34,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -83,8 +83,8 @@
           <a href="/hi/website/" data-en-href="/en/website/" data-i18n="web.name">वेबसाइट</a>
           <a href="/hi/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QR मेन्यू</a>
           <a href="/hi/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">सुझाव और शिकायत QR सिस्टम</a>
-          <a href="/hi/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D मेन्यू मॉडलिंग</a>
-          <a href="/hi/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">लॉयल्टी कार्ड</a>
+          <a href="/hi/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">3D मेन्यू मॉडलिंग</a>
+          <a href="/hi/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">लॉयल्टी कार्ड</a>
         </div>
       </div>
       <a href="/hi/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">मोबाइल ऐप्स</a>
@@ -151,7 +151,25 @@
                 <small data-i18n="ord.qr.desc">डिजिटल मेन्यू, एडमिन पैनल, QR टेबल कार्ड, उपयोग गाइड</small>
               </span>
             </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="mudavim">
+              <span class="o-pack-in">
+                <b data-i18n="home.s.mudavim">लॉयल्टी कार्ड</b>
+                <span class="o-price" data-i18n-html="ord.md.price">1,200 TL <small>+ VAT / साल (कुल 1,440 TL)</small></span>
+                <small data-i18n="ord.md.desc">डिजिटल लॉयल्टी कार्ड, कैशियर स्क्रीन, पैनल, मुफ़्त स्टैंड</small>
+              </span>
+            </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="paket">
+              <span class="o-pack-in">
+                <b data-i18n="bd.name">QR मेन्यू + लॉयल्टी कार्ड पैकेज</b>
+                <span class="o-price" data-i18n-html="ord.bd.price">2,300 TL <small>+ VAT / साल (कुल 2,760 TL)</small></span>
+                <small data-i18n="ord.bd.desc">दोनों साथ, स्टैंड मुफ़्त</small>
+                <span class="o-pack-tag" data-i18n="ord.bd.tag">350 TL + VAT की बचत</span>
+              </span>
+            </label>
           </div>
+          <p class="o-note" data-i18n-html="ord.monthly">मासिक भुगतान के लिए (QR मेन्यू 160 TL, लॉयल्टी कार्ड 160 TL, दोनों 280 TL + VAT) <a href="https://wa.me/905333181555" target="_blank" rel="noopener">WhatsApp पर लिखें</a>; इस पेज पर केवल सालाना भुगतान होता है।</p>
         </fieldset>
 
         <!-- 2. Proje -->
@@ -176,11 +194,41 @@
             <p class="o-note" data-i18n="ord.f.domain.note">डोमेन की कीमत Cloudflare की वर्तमान कीमत के आधार पर तय होती है, जहाँ हम इसे पंजीकृत करते हैं; उसे TL में बदलकर आपके ऑर्डर के कुल में जोड़ा जाता है। कीमत ज़्यादा हो तो कोई दूसरा नाम या एक्सटेंशन (जैसे .com या .net) आज़माएँ; वह सस्ता हो सकता है। चुनी हुई अवधि के अंत में डोमेन का नवीनीकरण न होने पर आपकी साइट बंद हो जाती है; अवधि समाप्त होने से पहले हम आपको याद दिलाते हैं।</p>
           </div>
 
-          <div class="o-qr" data-for="qr" hidden>
+          <div class="o-qr" data-for="qr paket mudavim" hidden>
             <label class="o-field"><span data-i18n-html="ord.f.menuaddr">मेन्यू का पता <em>(वैकल्पिक)</em></span>
               <span class="o-prefix"><i>qr.fmjapps.com/</i><input name="menuAdres" maxlength="40" placeholder="yourbusiness" autocapitalize="off" spellcheck="false" data-i18n-ph="ord.f.menuaddr.ph"></span>
             </label>
             <p class="o-note" data-i18n="ord.f.menuaddr.note">आपका मेन्यू इसी पते पर प्रकाशित होगा; खाली छोड़ने पर हम आपके व्यवसाय के नाम के आधार पर पता चुन लेंगे।</p>
+          </div>
+
+          <!-- QR Menü eki: 3D model ve artırılmış gerçeklik (fiyat ve koşullar: mesafeli satış sözleşmesi madde 03-06).
+               Varsayılan kapalı; açılınca ürün sayısı, fotoğraf seçeneği ve fiyat görünür. -->
+          <div class="o-ek" data-for="qr paket" hidden>
+            <label class="o-addon">
+              <input type="checkbox" name="ek3d" id="ek3d">
+              <span class="o-addon-in">
+                <span class="o-switch" aria-hidden="true"></span>
+                <span class="o-addon-txt">
+                  <b data-i18n-html="ord.ek.t">3D मॉडल और ऑगमेंटेड रियलिटी जोड़ें <i class="o-new">नया</i> <em>वैकल्पिक</em></b>
+                  <small data-i18n="ord.ek.d">प्रति उत्पाद सालाना +140 TL + VAT। ग्राहक उत्पाद घुमाता है, माप देखता है और समर्थित फ़ोन पर मेज़ पर असली आकार में देखता है।</small>
+                </span>
+              </span>
+            </label>
+
+            <div class="o-3d" data-ek="3d" hidden>
+              <label class="o-field"><span data-i18n="ord.ek.q">कितने उत्पादों के लिए 3D मॉडल तैयार करें?</span>
+                <span class="o-qty">
+                  <input name="urun3d" id="urun3d" type="number" inputmode="numeric" min="1" max="200" step="1" placeholder="जैसे 15" data-i18n-ph="ord.ek.ph">
+                  <i id="urun3dSum">ürün × 140 TL + KDV</i>
+                </span>
+              </label>
+              <div class="o-radios" role="radiogroup" aria-label="फ़ोटो" data-i18n-aria="ord.ek.photos">
+                <label class="o-check"><input type="radio" name="foto" value="ben" checked><span data-i18n-html="ord.ek.r1"><b>फ़ोटो मैं खुद खींचूँगा/खींचूँगी।</b> हर उत्पाद की कम से कम 5 फ़ोटो और उसके आयाम काफ़ी हैं; फ़ोटो कैसे खींचनी है, यह हम समझा देंगे।</span></label>
+                <label class="o-check"><input type="radio" name="foto" value="cekim"><span data-i18n-html="ord.ek.r2"><b>मुझे प्रोडक्ट शूट चाहिए</b> (केवल इज़मिर में): हम आपके व्यवसाय पर आकर शूट करेंगे, +1,000 TL + वैट (KDV), एक बार की विज़िट।</span></label>
+              </div>
+              <p class="o-domain-res bad" id="cekimRes" aria-live="polite"></p>
+              <p class="o-note" data-i18n-html="ord.ek.note">हम मॉडल तैयार करके आपको प्रीव्यू के रूप में दिखाते हैं; आपकी मंज़ूरी के बाद उन्हें आपके मेन्यू में जोड़ देते हैं। अपने फ़ोन पर लाइव उदाहरण आज़माएँ: <a href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener">qr.fmjapps.com/fmj-3d-deneme</a></p>
+            </div>
           </div>
 
           <label class="o-field"><span data-i18n-html="ord.f.brief">हमें संक्षेप में बताएँ <em>(वैकल्पिक)</em></span><textarea name="aciklama" rows="3" maxlength="2000" placeholder="आपका व्यवसाय क्या करता है, साइट में क्या होना चाहिए, आपको कौन-से रंग पसंद हैं या उदाहरण के लिए कोई साइट…" data-i18n-ph="ord.f.brief.ph"></textarea></label>
@@ -232,6 +280,8 @@
           <label class="o-check"><input type="checkbox" name="sozlesme"><span data-i18n-html="ord.c.terms">मैंने <a href="/sozlesmeler/mesafeli-satis/" target="_blank" rel="noopener">दूरस्थ बिक्री अनुबंध</a> और <a href="/sozlesmeler/teslimat-iade/" target="_blank" rel="noopener">डिलीवरी एवं वापसी की शर्तें</a> पढ़ ली हैं और उन्हें स्वीकार करता/करती हूँ।</span></label>
           <p class="o-note" id="trLegal" data-i18n="ord.c.legaltr" hidden>अनुबंध और सूचना के पाठ तुर्की भाषा में हैं।</p>
           <label class="o-check" data-for="web"><input type="checkbox" name="alanAdiOnay"><span data-i18n="ord.c.domain">मैं चाहता/चाहती हूँ कि भुगतान के तुरंत बाद डोमेन नाम मेरे नाम पर पंजीकृत किया जाए; मैं समझता/समझती हूँ कि पंजीकरण हो जाने पर इस मद के लिए मेरा वापसी का अधिकार समाप्त हो जाता है।</span></label>
+          <label class="o-check" data-ek="3d" hidden><input type="checkbox" name="onay3d"><span data-i18n="ord.c.3d">मैं चाहता/चाहती हूँ कि वापसी की अवधि के दौरान 3D मॉडल तैयार करके मेरे मेन्यू में जोड़े जाएँ; मैं समझता/समझती हूँ कि प्रकाशित हो चुके मॉडलों के लिए मेरा वापसी का अधिकार समाप्त हो जाता है।</span></label>
+          <label class="o-check" data-cekim hidden><input type="checkbox" name="cekimOnay"><span data-i18n="ord.c.shoot">मैं चाहता/चाहती हूँ कि वापसी की अवधि के दौरान प्रोडक्ट शूट किया जाए; मैं समझता/समझती हूँ कि शूट हो जाने पर इस मद के लिए मेरा वापसी का अधिकार समाप्त हो जाता है।</span></label>
           <p class="o-note" data-i18n-html="ord.c.privacy">आपके ऑर्डर को पूरा करने और इनवॉइस जारी करने के लिए आपके व्यक्तिगत डेटा का उपयोग किया जाता है: <a href="/privacy/site/" target="_blank" rel="noopener">गोपनीयता और KVKK सूचना</a>। हमें आपके कार्ड की जानकारी कभी नहीं मिलती; भुगतान iyzico के पेज पर होता है।</p>
           <button class="btn primary o-pay" type="submit" id="payBtn"><span data-i18n="ord.c.pay">भुगतान के दायित्व के साथ ऑर्डर की पुष्टि करें</span> <b aria-hidden="true">→</b></button>
           <img class="o-paylogos" src="/assets/pay/iyzico-band-colored.png" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy" width="429" height="32">
@@ -298,8 +348,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
-<script src="/siparis/siparis.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
+<script src="/siparis/siparis.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

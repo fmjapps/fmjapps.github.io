@@ -44,7 +44,7 @@
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -95,8 +95,8 @@
           <a href="/web-sitesi/" data-en-href="/en/website/" data-i18n="web.name">Web Sitesi</a>
           <a href="/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QR Menü</a>
           <a href="/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">Öneri ve Şikâyet QR Sistemi</a>
-          <a href="/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D Menü Modelleme</a>
-          <a href="/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Müdavim</a>
+          <a href="/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">3D Menü Modelleme</a>
+          <a href="/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">Müdavim</a>
         </div>
       </div>
       <a href="/uygulamalar/" data-en-href="/en/apps/" data-i18n="nav.mobile">Mobil Uygulamalar</a>
@@ -146,10 +146,10 @@
             <span class="ho-p"><b data-i18n="pk.qr.price">1.450 TL</b> <small data-i18n="qr.hero.opt1.per">+ KDV / yıl</small></span>
             <span class="ho-buy"><span data-i18n="pk.buy">Satın al</span> →</span>
           </a>
-          <a class="hero-opt hero-opt3d" href="#iletisim" data-subject="qrmenu">
+          <a class="hero-opt hero-opt3d" href="/3d-menu/" data-en-href="/en/3d-menu/">
             <span class="ho-t"><span data-i18n="qr.hero.opt2">QR Menü + 3D</span> <b class="kick3d">3D</b></span>
-            <span class="ho-p"><b data-i18n="qr.quote">Teklif alın</b></span>
-            <span class="ho-buy"><span data-i18n="qr.quote.go">Bize yazın</span> →</span>
+            <span class="ho-p"><b data-i18n="qr.hero.opt2.price">+140 TL</b> <small data-i18n="qr.hero.opt2.per">+ KDV / ürün / yıl</small></span>
+            <span class="ho-buy"><span data-i18n="home.more">İncele</span> →</span>
           </a>
         </div>
       </div>
@@ -421,30 +421,48 @@
         <h2 data-i18n="pk.qr.title">Yıllık kullanım, net fiyat.</h2>
         <p data-i18n="pk.qr.lede">Menünüz bir yıl boyunca yayında; fiyatı, ürünü ve fotoğrafı panelden istediğiniz an güncellersiniz.</p>
       </header>
+      <div class="pk-grid">
       <div class="pk-card reveal">
         <div class="pk-top">
           <h3 data-i18n="pk.qr.name">QR Menü</h3>
           <p class="pk-price"><b data-i18n="pk.qr.price">1.450 TL</b> <span data-i18n="pk.qr.per">+ KDV / yıl (toplam 1.740 TL)</span></p>
+          <p class="pk-extra" data-i18n="qr.pk.month">ya da aylık 160 TL + KDV (toplam 192 TL)</p>
           
         </div>
         <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f1">Menünüzün dijital menüye aktarılması</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f2">qr.fmjapps.com’da size özel menü adresi</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f3">İşletmenize özel yönetim paneli ve giriş hesabı</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f4">Baskıya hazır QR masa kartları</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f5">Kurulum ve kullanım kılavuzu</span></li></ul>
         <div class="pk-actions">
           <a class="btn primary" href="/siparis/?paket=qr" data-en-href="/en/order/?paket=qr"><span data-i18n="pk.buy">Satın al</span> <b aria-hidden="true">→</b></a>
-          <a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="pk.ask">WhatsApp’tan sorun</a>
+          <a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="price.monthly.wa">Aylık ödeme için yazın</a>
         </div>
         <p class="pk-trust" data-i18n="pk.trustQr">iyzico ile güvenli ödeme · 14 gün içinde gerekçe göstermeden cayma hakkı · Faturalı</p>
       </div>
-      <div class="pk-card pk-addon reveal">
+      <div class="pk-card pk-addon pk-bundle reveal">
         <div class="pk-top">
-          <h3><span data-i18n="pk.ar.name">3D model ve artırılmış gerçeklik</span> <i class="ar-new" data-i18n="qr.new">Yeni</i></h3>
-          <p class="pk-price"><b data-i18n="pk.ar.price">Teklif alın</b> <span data-i18n="pk.ar.per">ürün sayısına göre fiyatlandırılır</span></p>
-          <p class="pk-extra" data-i18n="pk.ar.only">QR Menü’ye isteğe bağlı ek; tek başına satılmaz. Kaç ürün için model hazırlanacağını siz seçersiniz.</p>
+          <h3><span data-i18n="bd.name">QR Menü + Müdavim paketi</span> <i class="ar-new"><span data-i18n="bd.tag">Kampanya</span></i></h3>
+          <p class="pk-price"><b data-i18n="bd.price">2.300 TL</b> <span data-i18n="bd.per">+ KDV / yıl (toplam 2.760 TL)</span></p>
+          <p class="pk-extra" data-i18n="bd.month">ya da aylık 280 TL + KDV (toplam 336 TL)</p>
         </div>
-        <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f1">Seçtiğiniz ürünler için 3D model; menüde “3D gör”, “Ölçüler” ve destekleyen telefonlarda “Masada gör”</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f2">Model gerçek ölçüye göre boyutlanır, yayından önce onayınıza sunulur</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f3">İzmir içi ürün çekimi isteğe bağlı</span></li></ul>
-        <div class="pk-actions">
-          <a class="btn primary" href="#iletisim" data-subject="qrmenu"><span data-i18n="qr.ar.buy">3D için teklif alın</span> <b aria-hidden="true">→</b></a>
-          <a class="btn ghost" href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener" data-i18n="qr.ar.try">Canlı örneği açın</a>
-        </div>
+        <dl class="pk-save">
+          <div><dt><span data-i18n="bd.y">Yıllık ödemede</span></dt><dd><s><span data-i18n="bd.y.old">2.650 TL</span></s> <b data-i18n="bd.y.save">350 TL + KDV kazanç</b></dd></div>
+          <div><dt><span data-i18n="bd.m">Aylık ödemede</span></dt><dd><s><span data-i18n="bd.m.old">320 TL</span></s> <b data-i18n="bd.m.save">ayda 40 TL + KDV kazanç</b></dd></div>
+        </dl>
+        <p class="pk-gift" data-i18n="bd.stand">Müdavim standı hediye.</p>
+        <div class="pk-actions"><a class="btn primary" href="/siparis/?paket=paket" data-en-href="/en/order/?paket=paket"><span data-i18n="pk.buy">Satın al</span> <b aria-hidden="true">→</b></a><a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="price.monthly.wa">Aylık ödeme için yazın</a></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DİĞER ÜRÜNLER -->
+  <section class="sec alt page" id="birlikte">
+    <div class="wrap">
+      <header class="sec-head center reveal">
+        <p class="eyebrow" data-i18n="x.kick">Birlikte daha iyi</p>
+        <h2 data-i18n="x.title">Bunlar da işinize yarar</h2>
+      </header>
+      <div class="x-grid">
+        <a class="card x-card reveal" href="/3d-menu/" data-en-href="/en/3d-menu/"><img src="/assets/home/3d.webp" alt="" width="600" height="1200" loading="lazy" decoding="async"><span class="x-txt"><b data-i18n="home.s.3d">3D Menü Modelleme</b><span class="x-d" data-i18n="x.3d.d">Müşteri ürünü 3D çevirir, masasında gerçek boyutunda görür.</span><span class="x-p" data-i18n="x.3d.p">Ürün başına yıllık 140 TL + KDV</span><span class="x-go" data-i18n="x.go">Sayfasına gidin →</span></span></a>
+        <a class="card x-card reveal" href="/mudavim/" data-en-href="/en/mudavim/"><img src="/assets/home/mudavim.webp" alt="" width="600" height="1200" loading="lazy" decoding="async"><span class="x-txt"><b data-i18n="home.s.mudavim">Müdavim</b><span class="x-d" data-i18n="x.md.d">Uygulamasız dijital damga kartı; müşteriniz tekrar gelir.</span><span class="x-p" data-i18n="x.md.p">Yıllık 1.200 TL + KDV, stand hediye</span><span class="x-go" data-i18n="x.go">Sayfasına gidin →</span></span></a>
       </div>
     </div>
   </section>
@@ -463,7 +481,7 @@
         <details name="faq"><summary data-i18n="qr.q4">Ürün fotoğraflarım yok, sorun olur mu?</summary><p data-i18n="qr.a4">Olmaz. Kurulumda ürünlere örnek görseller ekliyoruz. Sonra kendi fotoğraflarınızı telefondan yükleyip değiştirebilirsiniz.</p></details>
         <details name="faq"><summary data-i18n="qr.q5">Müşteriler menüden sipariş verebilir ya da ödeme yapabilir mi?</summary><p data-i18n="qr.a5">Hayır. QR Menü menünüzü gösterir; sipariş ve ödeme işletmenizin her zamanki düzeniyle devam eder.</p></details>
         <details name="faq"><summary data-i18n="qr.q6">Kurulum ne kadar sürer?</summary><p data-i18n="qr.a6">Menünüzün fotoğrafını ve logonuzu gönderdiğinizde kurulumu hızla yapıyoruz; çoğu zaman aynı gün yayında olur.</p></details>
-        <details name="faq"><summary data-i18n="qr.q7">Ücreti ne kadar?</summary><p data-i18n="qr.a7">QR Menü yıllık 1.450 TL + KDV’dir (toplam 1.740 TL). İsteğe bağlı 3D model ve artırılmış gerçeklik eki için ürün sayınızı yazın, teklif verelim. QR Menü siparişini yukarıdaki “Satın al” düğmesinden verebilirsiniz.</p></details>
+        <details name="faq"><summary data-i18n="qr.q7">Ücreti ne kadar?</summary><p data-i18n="qr.a7">QR Menü yıllık 1.450 TL + KDV (toplam 1.740 TL) ya da aylık 160 TL + KDV’dir. 3D model ürün başına yıllık 140 TL + KDV. Müdavim ile birlikte alırsanız paket yıllık 2.300 TL + KDV’dir.</p></details>
         <details name="faq"><summary data-i18n="qr.q8">3D model için ne göndermem gerekiyor?</summary><p data-i18n="qr.a8">Her ürün için farklı açılardan çekilmiş en az 5 net fotoğraf ve ürünün ölçüsü (yükseklik ve en uzun kenar ya da çap) yeterli. Nasıl çekileceğini size tarif ederiz; fotoğraflarda yalnızca ürün olmalı. Modeli hazırlayıp önizleme olarak gösteririz, onayınızla menüye ekleriz.</p></details>
         <details name="faq"><summary data-i18n="qr.q9">“Masada gör” her telefonda çalışır mı?</summary><p data-i18n="qr.a9">Hayır, telefonun kamera, sensör ve tarayıcı desteğine bağlıdır; çoğu yeni iPhone ve ARCore destekli Android telefonda çalışır. Karanlık, parlak ya da desensiz zeminde yüzeyi bulmakta zorlanabilir. Desteklemeyen telefonlarda müşteri ürünü yine 3D olarak çevirip ölçülerini görür.</p></details>
         <details name="faq"><summary data-i18n="qr.q10">Fotoğrafları siz çekebilir misiniz?</summary><p data-i18n="qr.a10">İzmir il sınırları içindeyseniz evet: işletmenize bir kez gelip ürünlerin fotoğraflarını çekiyoruz; ücreti teklifte belirtilir. İzmir dışındaysanız fotoğrafları siz çekiyorsunuz; nasıl çekileceğini yazılı ve görüntülü olarak anlatıyoruz.</p></details>
@@ -541,9 +559,9 @@
 <nav class="pager" id="pager" aria-label="Sayfalar" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
-<script src="/qr-menu/qr-hero.js?v=171226v" defer></script>
+<script src="/qr-menu/qr-hero.js?v=181226a" defer></script>
 </body>
 </html>

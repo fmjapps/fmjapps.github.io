@@ -34,7 +34,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -83,8 +83,8 @@
           <a href="/ja/website/" data-en-href="/en/website/" data-i18n="web.name">ウェブサイト</a>
           <a href="/ja/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QRメニュー</a>
           <a href="/ja/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">ご意見・苦情受付QRシステム</a>
-          <a href="/ja/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3Dメニューモデリング</a>
-          <a href="/ja/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">ポイントカード</a>
+          <a href="/ja/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">3Dメニューモデリング</a>
+          <a href="/ja/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">ポイントカード</a>
         </div>
       </div>
       <a href="/ja/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">モバイルアプリ</a>
@@ -151,7 +151,25 @@
                 <small data-i18n="ord.qr.desc">デジタルメニュー、管理パネル、QRテーブルカード、利用ガイド</small>
               </span>
             </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="mudavim">
+              <span class="o-pack-in">
+                <b data-i18n="home.s.mudavim">ポイントカード</b>
+                <span class="o-price" data-i18n-html="ord.md.price">1,200 TL <small>＋税／年（税込1,440 TL）</small></span>
+                <small data-i18n="ord.md.desc">デジタルカード、レジ画面、管理画面、スタンド進呈</small>
+              </span>
+            </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="paket">
+              <span class="o-pack-in">
+                <b data-i18n="bd.name">QRメニュー＋ロイヤルティカード セット</b>
+                <span class="o-price" data-i18n-html="ord.bd.price">2,300 TL <small>＋税／年（税込2,760 TL）</small></span>
+                <small data-i18n="ord.bd.desc">2つまとめて、スタンド進呈</small>
+                <span class="o-pack-tag" data-i18n="ord.bd.tag">350 TL＋税お得</span>
+              </span>
+            </label>
           </div>
+          <p class="o-note" data-i18n-html="ord.monthly">月払い（QRメニュー160 TL、ロイヤルティカード160 TL、両方280 TL＋税）は<a href="https://wa.me/905333181555" target="_blank" rel="noopener">WhatsAppでご連絡</a>ください。このページは年払いのみです。</p>
         </fieldset>
 
         <!-- 2. Proje -->
@@ -176,11 +194,41 @@
             <p class="o-note" data-i18n="ord.f.domain.note">ドメイン料金は、登録を行うCloudflareの現在の価格をTLに換算して計算し、ご注文金額に加算されます。料金が高い場合は、別の名前や拡張子（.comや.netなど）をお試しください。より安くなることがあります。選択した期間の終了時に更新しない場合、サイトは公開停止になります。期限前にお知らせします。</p>
           </div>
 
-          <div class="o-qr" data-for="qr" hidden>
+          <div class="o-qr" data-for="qr paket mudavim" hidden>
             <label class="o-field"><span data-i18n-html="ord.f.menuaddr">メニューのアドレス <em>（任意）</em></span>
               <span class="o-prefix"><i>qr.fmjapps.com/</i><input name="menuAdres" maxlength="40" placeholder="yourbusiness" autocapitalize="off" spellcheck="false" data-i18n-ph="ord.f.menuaddr.ph"></span>
             </label>
             <p class="o-note" data-i18n="ord.f.menuaddr.note">メニューはこのアドレスで公開されます。空欄の場合は、事業者名をもとに当社で決定します。</p>
+          </div>
+
+          <!-- QR Menü eki: 3D model ve artırılmış gerçeklik (fiyat ve koşullar: mesafeli satış sözleşmesi madde 03-06).
+               Varsayılan kapalı; açılınca ürün sayısı, fotoğraf seçeneği ve fiyat görünür. -->
+          <div class="o-ek" data-for="qr paket" hidden>
+            <label class="o-addon">
+              <input type="checkbox" name="ek3d" id="ek3d">
+              <span class="o-addon-in">
+                <span class="o-switch" aria-hidden="true"></span>
+                <span class="o-addon-txt">
+                  <b data-i18n-html="ord.ek.t">3Dモデルと拡張現実を追加 <i class="o-new">新</i> <em>オプション</em></b>
+                  <small data-i18n="ord.ek.d">1商品あたり年間＋140 TL＋税。3Dで回して寸法を確認、対応端末では実寸でテーブルに表示。</small>
+                </span>
+              </span>
+            </label>
+
+            <div class="o-3d" data-ek="3d" hidden>
+              <label class="o-field"><span data-i18n="ord.ek.q">何商品分の3Dモデルを作成しますか？</span>
+                <span class="o-qty">
+                  <input name="urun3d" id="urun3d" type="number" inputmode="numeric" min="1" max="200" step="1" placeholder="例：15" data-i18n-ph="ord.ek.ph">
+                  <i id="urun3dSum">ürün × 140 TL + KDV</i>
+                </span>
+              </label>
+              <div class="o-radios" role="radiogroup" aria-label="写真" data-i18n-aria="ord.ek.photos">
+                <label class="o-check"><input type="radio" name="foto" value="ben" checked><span data-i18n-html="ord.ek.r1"><b>写真は自分で撮影します。</b>1商品につき5枚以上の写真と商品のサイズがあれば十分です。撮影方法はご案内します。</span></label>
+                <label class="o-check"><input type="radio" name="foto" value="cekim"><span data-i18n-html="ord.ek.r2"><b>商品撮影を希望します</b>（イズミル市内のみ）：お店に伺って撮影します。+1,000 TL + 消費税(VAT)、訪問は1回です。</span></label>
+              </div>
+              <p class="o-domain-res bad" id="cekimRes" aria-live="polite"></p>
+              <p class="o-note" data-i18n-html="ord.ek.note">モデルを作成し、プレビューとしてお見せします。ご承認をいただいてからメニューに追加します。スマートフォンで実際の例をお試しください：<a href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener">qr.fmjapps.com/fmj-3d-deneme</a></p>
+            </div>
           </div>
 
           <label class="o-field"><span data-i18n-html="ord.f.brief">ご要望を簡単にご記入ください <em>（任意）</em></span><textarea name="aciklama" rows="3" maxlength="2000" placeholder="事業の内容、サイトに載せたい内容、好きな色や参考にしたいサイトなど" data-i18n-ph="ord.f.brief.ph"></textarea></label>
@@ -232,6 +280,8 @@
           <label class="o-check"><input type="checkbox" name="sozlesme"><span data-i18n-html="ord.c.terms"><a href="/sozlesmeler/mesafeli-satis/" target="_blank" rel="noopener">通信販売契約</a>と<a href="/sozlesmeler/teslimat-iade/" target="_blank" rel="noopener">提供および返品条件</a>を読み、同意します。</span></label>
           <p class="o-note" id="trLegal" data-i18n="ord.c.legaltr" hidden>契約書および事前説明書はトルコ語です。</p>
           <label class="o-check" data-for="web"><input type="checkbox" name="alanAdiOnay"><span data-i18n="ord.c.domain">お支払い後ただちに、ドメイン名を私の名義で登録することを希望します。登録が行われた時点で、この項目についてのクーリングオフ（撤回）の権利が終了することを理解しています。</span></label>
+          <label class="o-check" data-ek="3d" hidden><input type="checkbox" name="onay3d"><span data-i18n="ord.c.3d">撤回期間中に3Dモデルを作成し、メニューに追加することを希望します。公開されたモデルについては、撤回の権利が終了することを理解しています。</span></label>
+          <label class="o-check" data-cekim hidden><input type="checkbox" name="cekimOnay"><span data-i18n="ord.c.shoot">撤回期間中に商品撮影を行うことを希望します。撮影が行われた時点で、この項目についての撤回の権利が終了することを理解しています。</span></label>
           <p class="o-note" data-i18n-html="ord.c.privacy">ご注文の履行および請求書の発行のため、お客様の個人情報を取り扱います：<a href="/privacy/site/" target="_blank" rel="noopener">プライバシーおよびKVKKに関する通知</a>。カード情報が当社に届くことはありません。お支払いはiyzicoのページで行われます。</p>
           <button class="btn primary o-pay" type="submit" id="payBtn"><span data-i18n="ord.c.pay">支払い義務のあるご注文を確定する</span> <b aria-hidden="true">→</b></button>
           <img class="o-paylogos" src="/assets/pay/iyzico-band-colored.png" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy" width="429" height="32">
@@ -298,8 +348,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
-<script src="/siparis/siparis.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
+<script src="/siparis/siparis.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

@@ -34,7 +34,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -83,8 +83,8 @@
           <a href="/zh/website/" data-en-href="/en/website/" data-i18n="web.name">网站</a>
           <a href="/zh/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">扫码菜单</a>
           <a href="/zh/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">意见与投诉二维码系统</a>
-          <a href="/zh/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D 菜单建模</a>
-          <a href="/zh/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">会员集章卡</a>
+          <a href="/zh/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">3D 菜单建模</a>
+          <a href="/zh/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">会员集章卡</a>
         </div>
       </div>
       <a href="/zh/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">手机应用</a>
@@ -151,7 +151,25 @@
                 <small data-i18n="ord.qr.desc">电子菜单、管理后台、二维码桌牌、使用指南</small>
               </span>
             </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="mudavim">
+              <span class="o-pack-in">
+                <b data-i18n="home.s.mudavim">会员集章卡</b>
+                <span class="o-price" data-i18n-html="ord.md.price">1,200 TL <small>+ 增值税 / 年（合计 1,440 TL）</small></span>
+                <small data-i18n="ord.md.desc">电子积章卡、收银屏、管理后台、赠立牌</small>
+              </span>
+            </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="paket">
+              <span class="o-pack-in">
+                <b data-i18n="bd.name">二维码菜单 + 积章卡套餐</b>
+                <span class="o-price" data-i18n-html="ord.bd.price">2,300 TL <small>+ 增值税 / 年（合计 2,760 TL）</small></span>
+                <small data-i18n="ord.bd.desc">两项一起，赠立牌</small>
+                <span class="o-pack-tag" data-i18n="ord.bd.tag">省 350 TL + 增值税</span>
+              </span>
+            </label>
           </div>
+          <p class="o-note" data-i18n-html="ord.monthly">如需按月付款（二维码菜单 160 TL、积章卡 160 TL、两者 280 TL + 增值税），请<a href="https://wa.me/905333181555" target="_blank" rel="noopener">通过 WhatsApp 联系</a>；本页仅支持年付。</p>
         </fieldset>
 
         <!-- 2. Proje -->
@@ -176,11 +194,41 @@
             <p class="o-note" data-i18n="ord.f.domain.note">域名价格按我们注册域名所用的 Cloudflare 当前价格折算为 TL，并计入订单总额。如果价格偏高，可以换一个名称或后缀（如 .com、.net），可能会更划算。若所选年限届满后未续费，您的网站将下线；到期前我们会提醒您。</p>
           </div>
 
-          <div class="o-qr" data-for="qr" hidden>
+          <div class="o-qr" data-for="qr paket mudavim" hidden>
             <label class="o-field"><span data-i18n-html="ord.f.menuaddr">菜单网址 <em>（选填）</em></span>
               <span class="o-prefix"><i>qr.fmjapps.com/</i><input name="menuAdres" maxlength="40" placeholder="yourbusiness" autocapitalize="off" spellcheck="false" data-i18n-ph="ord.f.menuaddr.ph"></span>
             </label>
             <p class="o-note" data-i18n="ord.f.menuaddr.note">您的菜单将发布在此网址；如果留空，我们会根据商家名称为您设定。</p>
+          </div>
+
+          <!-- QR Menü eki: 3D model ve artırılmış gerçeklik (fiyat ve koşullar: mesafeli satış sözleşmesi madde 03-06).
+               Varsayılan kapalı; açılınca ürün sayısı, fotoğraf seçeneği ve fiyat görünür. -->
+          <div class="o-ek" data-for="qr paket" hidden>
+            <label class="o-addon">
+              <input type="checkbox" name="ek3d" id="ek3d">
+              <span class="o-addon-in">
+                <span class="o-switch" aria-hidden="true"></span>
+                <span class="o-addon-txt">
+                  <b data-i18n-html="ord.ek.t">加购 3D 模型与增强现实 <i class="o-new">新</i> <em>可选</em></b>
+                  <small data-i18n="ord.ek.d">每个产品每年 +140 TL + 增值税。顾客可 3D 旋转查看、了解尺寸，在支持的手机上以实际大小摆在桌上。</small>
+                </span>
+              </span>
+            </label>
+
+            <div class="o-3d" data-ek="3d" hidden>
+              <label class="o-field"><span data-i18n="ord.ek.q">需要为多少件产品制作 3D 模型？</span>
+                <span class="o-qty">
+                  <input name="urun3d" id="urun3d" type="number" inputmode="numeric" min="1" max="200" step="1" placeholder="例如 15" data-i18n-ph="ord.ek.ph">
+                  <i id="urun3dSum">ürün × 140 TL + KDV</i>
+                </span>
+              </label>
+              <div class="o-radios" role="radiogroup" aria-label="照片" data-i18n-aria="ord.ek.photos">
+                <label class="o-check"><input type="radio" name="foto" value="ben" checked><span data-i18n-html="ord.ek.r1"><b>我自己拍摄照片。</b>每件产品至少 5 张照片并提供产品尺寸即可；我们会告诉您如何拍摄。</span></label>
+                <label class="o-check"><input type="radio" name="foto" value="cekim"><span data-i18n-html="ord.ek.r2"><b>我需要产品拍摄</b>（仅限伊兹密尔市内）：我们上门到您的店里拍摄，+1,000 TL + 增值税，一次上门。</span></label>
+              </div>
+              <p class="o-domain-res bad" id="cekimRes" aria-live="polite"></p>
+              <p class="o-note" data-i18n-html="ord.ek.note">我们会制作模型并以预览形式展示给您；经您确认后再添加到菜单中。欢迎在手机上体验在线示例：<a href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener">qr.fmjapps.com/fmj-3d-deneme</a></p>
+            </div>
           </div>
 
           <label class="o-field"><span data-i18n-html="ord.f.brief">简单介绍一下 <em>（选填）</em></span><textarea name="aciklama" rows="3" maxlength="2000" placeholder="您从事什么业务、网站需要包含哪些内容、喜欢的颜色或参考网站……" data-i18n-ph="ord.f.brief.ph"></textarea></label>
@@ -232,6 +280,8 @@
           <label class="o-check"><input type="checkbox" name="sozlesme"><span data-i18n-html="ord.c.terms">我已阅读并同意<a href="/sozlesmeler/mesafeli-satis/" target="_blank" rel="noopener">远程销售协议</a>以及<a href="/sozlesmeler/teslimat-iade/" target="_blank" rel="noopener">交付与退货条款</a>。</span></label>
           <p class="o-note" id="trLegal" data-i18n="ord.c.legaltr" hidden>协议及告知文件均为土耳其语。</p>
           <label class="o-check" data-for="web"><input type="checkbox" name="alanAdiOnay"><span data-i18n="ord.c.domain">我希望付款后立即以我的名义注册域名；我了解域名一经注册，该项目的撤销权即告终止。</span></label>
+          <label class="o-check" data-ek="3d" hidden><input type="checkbox" name="onay3d"><span data-i18n="ord.c.3d">我希望在撤销期内制作 3D 模型并添加到我的菜单；我了解已上线的模型将不再享有撤销权。</span></label>
+          <label class="o-check" data-cekim hidden><input type="checkbox" name="cekimOnay"><span data-i18n="ord.c.shoot">我希望在撤销期内完成产品拍摄；我了解拍摄完成后，该项目的撤销权即告终止。</span></label>
           <p class="o-note" data-i18n-html="ord.c.privacy">我们将处理您的个人数据，用于履行订单和开具发票：<a href="/privacy/site/" target="_blank" rel="noopener">隐私与 KVKK 告知声明</a>。我们不会获取您的银行卡信息；付款在 iyzico 的页面上完成。</p>
           <button class="btn primary o-pay" type="submit" id="payBtn"><span data-i18n="ord.c.pay">确认订单并承担付款义务</span> <b aria-hidden="true">→</b></button>
           <img class="o-paylogos" src="/assets/pay/iyzico-band-colored.png" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy" width="429" height="32">
@@ -298,8 +348,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
-<script src="/siparis/siparis.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
+<script src="/siparis/siparis.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

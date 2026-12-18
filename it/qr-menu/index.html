@@ -43,7 +43,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -94,8 +94,8 @@
           <a href="/it/website/" data-en-href="/en/website/" data-i18n="web.name">Sito web</a>
           <a href="/it/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">Menu QR</a>
           <a href="/it/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">Sistema QR per suggerimenti e reclami</a>
-          <a href="/it/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">Modellazione 3D del menu</a>
-          <a href="/it/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Carta fedeltà</a>
+          <a href="/it/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">Modellazione 3D del menu</a>
+          <a href="/it/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">Carta fedeltà</a>
         </div>
       </div>
       <a href="/it/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">App mobili</a>
@@ -145,10 +145,10 @@
             <span class="ho-p"><b data-i18n="pk.qr.price">1.450 TL</b> <small data-i18n="qr.hero.opt1.per">+ IVA / anno</small></span>
             <span class="ho-buy"><span data-i18n="pk.buy">Acquista ora</span> →</span>
           </a>
-          <a class="hero-opt hero-opt3d" href="#iletisim" data-subject="qrmenu">
+          <a class="hero-opt hero-opt3d" href="/it/3d-menu/" data-en-href="/en/3d-menu/">
             <span class="ho-t"><span data-i18n="qr.hero.opt2">QR Menu + 3D</span> <b class="kick3d">3D</b></span>
-            <span class="ho-p"><b data-i18n="qr.quote">Richieda un preventivo</b></span>
-            <span class="ho-buy"><span data-i18n="qr.quote.go">Ci scriva</span> →</span>
+            <span class="ho-p"><b data-i18n="qr.hero.opt2.price">+140 TL</b> <small data-i18n="qr.hero.opt2.per">+ IVA / prodotto / anno</small></span>
+            <span class="ho-buy"><span data-i18n="home.more">Scopri</span> →</span>
           </a>
         </div>
       </div>
@@ -420,30 +420,48 @@
         <h2 data-i18n="pk.qr.title">Un anno di utilizzo, un prezzo chiaro.</h2>
         <p data-i18n="pk.qr.lede">Il Suo menu resta online per un anno intero e può aggiornare prezzi, piatti e foto dal pannello quando vuole.</p>
       </header>
+      <div class="pk-grid">
       <div class="pk-card reveal">
         <div class="pk-top">
           <h3 data-i18n="pk.qr.name">QR Menu</h3>
           <p class="pk-price"><b data-i18n="pk.qr.price">1.450 TL</b> <span data-i18n="pk.qr.per">+ IVA / anno (totale 1.740 TL)</span></p>
+          <p class="pk-extra" data-i18n="qr.pk.month">oppure 160 TL + IVA al mese (192 TL totali)</p>
           
         </div>
         <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f1">Il Suo menu trasformato in menu digitale</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f2">Un indirizzo dedicato al Suo menu su qr.fmjapps.com</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f3">Pannello di gestione e accesso dedicati al Suo locale</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f4">Segnatavolo QR pronti per la stampa</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f5">Attivazione e guida all’uso</span></li></ul>
         <div class="pk-actions">
           <a class="btn primary" href="/it/order/?paket=qr" data-en-href="/en/order/?paket=qr"><span data-i18n="pk.buy">Acquista ora</span> <b aria-hidden="true">→</b></a>
-          <a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="pk.ask">Ci scriva su WhatsApp</a>
+          <a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="price.monthly.wa">Pagamento mensile: scrivici</a>
         </div>
         <p class="pk-trust" data-i18n="pk.trustQr">Pagamento sicuro con iyzico · Diritto di recesso entro 14 giorni senza motivazione · Con fattura</p>
       </div>
-      <div class="pk-card pk-addon reveal">
+      <div class="pk-card pk-addon pk-bundle reveal">
         <div class="pk-top">
-          <h3><span data-i18n="pk.ar.name">Modelli 3D e realtà aumentata</span> <i class="ar-new" data-i18n="qr.new">Novità</i></h3>
-          <p class="pk-price"><b data-i18n="pk.ar.price">Richieda un preventivo</b> <span data-i18n="pk.ar.per">prezzo in base al numero di prodotti</span></p>
-          <p class="pk-extra" data-i18n="pk.ar.only">Opzione aggiuntiva facoltativa di QR Menu; non si vende da sola. È Lei a scegliere per quanti prodotti creare il modello.</p>
+          <h3><span data-i18n="bd.name">Pacchetto Menu QR + Fedeltà</span> <i class="ar-new"><span data-i18n="bd.tag">Offerta</span></i></h3>
+          <p class="pk-price"><b data-i18n="bd.price">2.300 TL</b> <span data-i18n="bd.per">+ IVA / anno (2.760 TL totali)</span></p>
+          <p class="pk-extra" data-i18n="bd.month">oppure 280 TL + IVA al mese (336 TL totali)</p>
         </div>
-        <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f1">Modelli 3D dei prodotti che sceglie; “Vedi in 3D”, “Dimensioni” e, sui telefoni compatibili, “Vedi sul tavolo” nel Suo menu</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f2">Ogni modello è scalato alla grandezza reale e Le viene inviato per l’approvazione prima della pubblicazione</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f3">Servizio fotografico dei prodotti a İzmir (facoltativo)</span></li></ul>
-        <div class="pk-actions">
-          <a class="btn primary" href="#iletisim" data-subject="qrmenu"><span data-i18n="qr.ar.buy">Preventivo per il 3D</span> <b aria-hidden="true">→</b></a>
-          <a class="btn ghost" href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener" data-i18n="qr.ar.try">Apri la demo dal vivo</a>
-        </div>
+        <dl class="pk-save">
+          <div><dt><span data-i18n="bd.y">Pagamento annuale</span></dt><dd><s><span data-i18n="bd.y.old">2.650 TL</span></s> <b data-i18n="bd.y.save">risparmi 350 TL + IVA</b></dd></div>
+          <div><dt><span data-i18n="bd.m">Pagamento mensile</span></dt><dd><s><span data-i18n="bd.m.old">320 TL</span></s> <b data-i18n="bd.m.save">risparmi 40 TL + IVA al mese</b></dd></div>
+        </dl>
+        <p class="pk-gift" data-i18n="bd.stand">Espositore della carta fedeltà in omaggio.</p>
+        <div class="pk-actions"><a class="btn primary" href="/it/order/?paket=paket" data-en-href="/en/order/?paket=paket"><span data-i18n="pk.buy">Acquista ora</span> <b aria-hidden="true">→</b></a><a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="price.monthly.wa">Pagamento mensile: scrivici</a></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DİĞER ÜRÜNLER -->
+  <section class="sec alt page" id="birlikte">
+    <div class="wrap">
+      <header class="sec-head center reveal">
+        <p class="eyebrow" data-i18n="x.kick">Meglio insieme</p>
+        <h2 data-i18n="x.title">Potrebbero servirti anche</h2>
+      </header>
+      <div class="x-grid">
+        <a class="card x-card reveal" href="/it/3d-menu/" data-en-href="/en/3d-menu/"><img src="/assets/home/3d.webp" alt="" width="600" height="1200" loading="lazy" decoding="async"><span class="x-txt"><b data-i18n="home.s.3d">Modellazione 3D del menu</b><span class="x-d" data-i18n="x.3d.d">Il cliente ruota il prodotto in 3D e lo vede a grandezza reale sul tavolo.</span><span class="x-p" data-i18n="x.3d.p">140 TL + IVA a prodotto all’anno</span><span class="x-go" data-i18n="x.go">Vai alla pagina →</span></span></a>
+        <a class="card x-card reveal" href="/it/mudavim/" data-en-href="/en/mudavim/"><img src="/assets/home/mudavim.webp" alt="" width="600" height="1200" loading="lazy" decoding="async"><span class="x-txt"><b data-i18n="home.s.mudavim">Carta fedeltà</b><span class="x-d" data-i18n="x.md.d">Carta a timbri senza app; i clienti tornano.</span><span class="x-p" data-i18n="x.md.p">1.200 TL + IVA all’anno, espositore in omaggio</span><span class="x-go" data-i18n="x.go">Vai alla pagina →</span></span></a>
       </div>
     </div>
   </section>
@@ -462,7 +480,7 @@
         <details name="faq"><summary data-i18n="qr.q4">Non ho foto dei miei piatti. È un problema?</summary><p data-i18n="qr.a4">Per niente. Con l’attivazione aggiungiamo immagini di esempio ai piatti. In seguito potrà sostituirle caricando le Sue foto dal telefono.</p></details>
         <details name="faq"><summary data-i18n="qr.q5">I clienti possono ordinare o pagare tramite il menu?</summary><p data-i18n="qr.a5">No. QR Menu mostra il Suo menu; ordini e pagamenti continuano come di consueto nel Suo locale.</p></details>
         <details name="faq"><summary data-i18n="qr.q6">Quanto tempo richiede l’attivazione?</summary><p data-i18n="qr.a6">Appena ci invia la foto del menu e il Suo logo, lo attiviamo rapidamente; nella maggior parte dei casi è online il giorno stesso.</p></details>
-        <details name="faq"><summary data-i18n="qr.q7">Quanto costa?</summary><p data-i18n="qr.a7">Menu QR costa 1.450 TL + IVA all'anno (1.740 TL in totale). Per il modulo facoltativo con modelli 3D e realtà aumentata, ci indichi il numero di prodotti e le invieremo un preventivo. Può ordinare Menu QR con il pulsante “Acquista” qui sopra.</p></details>
+        <details name="faq"><summary data-i18n="qr.q7">Quanto costa?</summary><p data-i18n="qr.a7">Il menu QR costa 1.450 TL + IVA all’anno (1.740 TL totali) o 160 TL + IVA al mese. Il modello 3D costa 140 TL + IVA a prodotto all’anno. Con la carta fedeltà il pacchetto è 2.300 TL + IVA all’anno.</p></details>
         <details name="faq"><summary data-i18n="qr.q8">Cosa devo inviare per un modello 3D?</summary><p data-i18n="qr.a8">Almeno 5 foto nitide di ogni prodotto, scattate da angolazioni diverse, più le sue dimensioni (altezza e lato più lungo o diametro). Le spieghiamo come scattarle; nelle foto deve esserci solo il prodotto. Creiamo il modello, Le mostriamo un’anteprima e lo aggiungiamo al Suo menu dopo la Sua approvazione.</p></details>
         <details name="faq"><summary data-i18n="qr.q9">“Vedi sul tavolo” funziona su tutti i telefoni?</summary><p data-i18n="qr.a9">No. Dipende dalla fotocamera, dai sensori e dal browser del telefono; funziona sulla maggior parte degli iPhone recenti e sui telefoni Android compatibili con ARCore. Su superfici scure, lucide o uniformi può far fatica a trovare il piano. Sui telefoni non compatibili i clienti possono comunque ruotare il prodotto in 3D e vederne le dimensioni.</p></details>
         <details name="faq"><summary data-i18n="qr.q10">Potete scattare voi le foto per noi?</summary><p data-i18n="qr.a10">Se si trova nella provincia di İzmir, sì: veniamo una volta nella sua attività e fotografiamo i prodotti; il costo è indicato nel preventivo. Fuori da İzmir le foto le scatta lei; le spieghiamo come fare con istruzioni scritte e video.</p></details>
@@ -540,9 +558,9 @@
 <nav class="pager" id="pager" aria-label="Pagine" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
-<script src="/qr-menu/qr-hero.js?v=171226v" defer></script>
+<script src="/qr-menu/qr-hero.js?v=181226a" defer></script>
 </body>
 </html>

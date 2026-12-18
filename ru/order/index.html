@@ -34,7 +34,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -83,8 +83,8 @@
           <a href="/ru/website/" data-en-href="/en/website/" data-i18n="web.name">Сайт</a>
           <a href="/ru/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QR-меню</a>
           <a href="/ru/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">QR-система отзывов и жалоб</a>
-          <a href="/ru/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D-моделирование меню</a>
-          <a href="/ru/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Карта лояльности</a>
+          <a href="/ru/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">3D-моделирование меню</a>
+          <a href="/ru/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">Карта лояльности</a>
         </div>
       </div>
       <a href="/ru/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">Мобильные приложения</a>
@@ -151,7 +151,25 @@
                 <small data-i18n="ord.qr.desc">Цифровое меню, панель управления, QR-карточки для столов, инструкция</small>
               </span>
             </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="mudavim">
+              <span class="o-pack-in">
+                <b data-i18n="home.s.mudavim">Карта лояльности</b>
+                <span class="o-price" data-i18n-html="ord.md.price">1 200 TL <small>+ НДС / год (всего 1 440 TL)</small></span>
+                <small data-i18n="ord.md.desc">Цифровая карта, экран кассира, панель, подставка в подарок</small>
+              </span>
+            </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="paket">
+              <span class="o-pack-in">
+                <b data-i18n="bd.name">Пакет QR-меню + карта лояльности</b>
+                <span class="o-price" data-i18n-html="ord.bd.price">2 300 TL <small>+ НДС / год (всего 2 760 TL)</small></span>
+                <small data-i18n="ord.bd.desc">Вместе, подставка в подарок</small>
+                <span class="o-pack-tag" data-i18n="ord.bd.tag">Выгода 350 TL + НДС</span>
+              </span>
+            </label>
           </div>
+          <p class="o-note" data-i18n-html="ord.monthly">Для помесячной оплаты (QR-меню 160 TL, карта 160 TL, вместе 280 TL + НДС) <a href="https://wa.me/905333181555" target="_blank" rel="noopener">напишите в WhatsApp</a>; на этой странице только оплата за год.</p>
         </fieldset>
 
         <!-- 2. Proje -->
@@ -176,11 +194,41 @@
             <p class="o-note" data-i18n="ord.f.domain.note">Цена домена рассчитывается по актуальной цене Cloudflare, где мы его регистрируем, переводится в TL и добавляется к сумме заказа. Если цена высока, попробуйте другое имя или зону (например, .com или .net): может оказаться дешевле. Если по окончании выбранного срока домен не продлить, ваш сайт перестанет работать; мы напомним вам до истечения срока.</p>
           </div>
 
-          <div class="o-qr" data-for="qr" hidden>
+          <div class="o-qr" data-for="qr paket mudavim" hidden>
             <label class="o-field"><span data-i18n-html="ord.f.menuaddr">Адрес меню <em>(необязательно)</em></span>
               <span class="o-prefix"><i>qr.fmjapps.com/</i><input name="menuAdres" maxlength="40" placeholder="vashbiznes" autocapitalize="off" spellcheck="false" data-i18n-ph="ord.f.menuaddr.ph"></span>
             </label>
             <p class="o-note" data-i18n="ord.f.menuaddr.note">Ваше меню будет опубликовано по этому адресу; если оставить поле пустым, мы подберём адрес по названию вашего бизнеса.</p>
+          </div>
+
+          <!-- QR Menü eki: 3D model ve artırılmış gerçeklik (fiyat ve koşullar: mesafeli satış sözleşmesi madde 03-06).
+               Varsayılan kapalı; açılınca ürün sayısı, fotoğraf seçeneği ve fiyat görünür. -->
+          <div class="o-ek" data-for="qr paket" hidden>
+            <label class="o-addon">
+              <input type="checkbox" name="ek3d" id="ek3d">
+              <span class="o-addon-in">
+                <span class="o-switch" aria-hidden="true"></span>
+                <span class="o-addon-txt">
+                  <b data-i18n-html="ord.ek.t">Добавить 3D-модель и дополненную реальность <i class="o-new">Новинка</i> <em>по желанию</em></b>
+                  <small data-i18n="ord.ek.d">+140 TL + НДС за продукт в год. Гость вращает продукт в 3D, видит размеры и на поддерживаемых телефонах смотрит на него на столе.</small>
+                </span>
+              </span>
+            </label>
+
+            <div class="o-3d" data-ek="3d" hidden>
+              <label class="o-field"><span data-i18n="ord.ek.q">Для скольких товаров подготовить 3D-модель?</span>
+                <span class="o-qty">
+                  <input name="urun3d" id="urun3d" type="number" inputmode="numeric" min="1" max="200" step="1" placeholder="например, 15" data-i18n-ph="ord.ek.ph">
+                  <i id="urun3dSum">ürün × 140 TL + KDV</i>
+                </span>
+              </label>
+              <div class="o-radios" role="radiogroup" aria-label="Фотографии" data-i18n-aria="ord.ek.photos">
+                <label class="o-check"><input type="radio" name="foto" value="ben" checked><span data-i18n-html="ord.ek.r1"><b>Сфотографирую сам(а).</b> Достаточно не менее 5 фотографий каждого товара и его размеров; мы объясним, как снимать.</span></label>
+                <label class="o-check"><input type="radio" name="foto" value="cekim"><span data-i18n-html="ord.ek.r2"><b>Нужна предметная съёмка</b> (только в Измире): мы приедем к вам и всё снимем, +1,000 TL + НДС, один выезд.</span></label>
+              </div>
+              <p class="o-domain-res bad" id="cekimRes" aria-live="polite"></p>
+              <p class="o-note" data-i18n-html="ord.ek.note">Мы подготовим модели и покажем их для предварительного просмотра; после вашего одобрения добавим их в ваше меню. Посмотрите живой пример на телефоне: <a href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener">qr.fmjapps.com/fmj-3d-deneme</a></p>
+            </div>
           </div>
 
           <label class="o-field"><span data-i18n-html="ord.f.brief">Коротко расскажите о задаче <em>(необязательно)</em></span><textarea name="aciklama" rows="3" maxlength="2000" placeholder="Чем занимается ваш бизнес, что должно быть на сайте, какие цвета вам нравятся или примеры сайтов…" data-i18n-ph="ord.f.brief.ph"></textarea></label>
@@ -232,6 +280,8 @@
           <label class="o-check"><input type="checkbox" name="sozlesme"><span data-i18n-html="ord.c.terms">Я ознакомился(ась) и согласен(на) с <a href="/sozlesmeler/mesafeli-satis/" target="_blank" rel="noopener">договором дистанционной продажи</a> и <a href="/sozlesmeler/teslimat-iade/" target="_blank" rel="noopener">условиями доставки и возврата</a>.</span></label>
           <p class="o-note" id="trLegal" data-i18n="ord.c.legaltr" hidden>Тексты соглашений и информации представлены на турецком языке.</p>
           <label class="o-check" data-for="web"><input type="checkbox" name="alanAdiOnay"><span data-i18n="ord.c.domain">Прошу зарегистрировать доменное имя на моё имя сразу после оплаты; я понимаю, что после регистрации моё право на отказ по этой позиции прекращается.</span></label>
+          <label class="o-check" data-ek="3d" hidden><input type="checkbox" name="onay3d"><span data-i18n="ord.c.3d">Прошу подготовить 3D-модели и добавить их в моё меню в течение срока отказа; я понимаю, что для опубликованных моделей право на отказ прекращается.</span></label>
+          <label class="o-check" data-cekim hidden><input type="checkbox" name="cekimOnay"><span data-i18n="ord.c.shoot">Прошу провести предметную съёмку в течение срока отказа; я понимаю, что после проведения съёмки право на отказ по этой позиции прекращается.</span></label>
           <p class="o-note" data-i18n-html="ord.c.privacy">Ваши персональные данные обрабатываются для выполнения заказа и выставления счёта: <a href="/privacy/site/" target="_blank" rel="noopener">Уведомление о конфиденциальности и KVKK</a>. Данные вашей карты нам не передаются; оплата происходит на странице iyzico.</p>
           <button class="btn primary o-pay" type="submit" id="payBtn"><span data-i18n="ord.c.pay">Подтвердить заказ с обязательством оплаты</span> <b aria-hidden="true">→</b></button>
           <img class="o-paylogos" src="/assets/pay/iyzico-band-colored.png" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy" width="429" height="32">
@@ -298,8 +348,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
-<script src="/siparis/siparis.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
+<script src="/siparis/siparis.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

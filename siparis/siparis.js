@@ -46,6 +46,8 @@
     "ord.y4": "4 yıl",
     "ord.y5": "5 yıl",
     "ordj.pk.web": "Web Sitesi",
+    "ordj.pk.mudavim": "Müdavim (1 yıllık kullanım, stand hediye)",
+    "ordj.pk.paket": "QR Menü + Müdavim paketi (1 yıllık kullanım, stand hediye)",
     "ordj.pk.qr": "QR Menü (1 yıllık kullanım)",
     "ordj.l3d": "3D model ve AR ({n} ürün × {p} TL)",
     "ordj.lshoot": "Ürün çekimi (İzmir içi)",
@@ -122,10 +124,12 @@
   var KDV = 0.20;
   var PACKS = {
     web: { k: 'ordj.pk.web', price: 3700, domain: true },
-    qr: { k: 'ordj.pk.qr', price: 1450, domain: false }
+    qr: { k: 'ordj.pk.qr', price: 1450, domain: false, ek: true },
+    mudavim: { k: 'ordj.pk.mudavim', price: 1200, domain: false },
+    paket: { k: 'ordj.pk.paket', price: 2300, domain: false, ek: true }
   };
-  // QR Menü'ye 3D model ve artırılmış gerçeklik eki: ürün başına ücret, isteğe bağlı İzmir içi çekim (sunucuyla aynı)
-  var EK3D = { perItem: 100, min: 1, max: 200, shoot: 1000 };
+  // QR Menü'ye 3D model ve artırılmış gerçeklik eki: ürün başına yıllık ücret, isteğe bağlı İzmir içi çekim (sunucuyla aynı)
+  var EK3D = { perItem: 140, min: 1, max: 200, shoot: 1000 };
   var isIzmir = function (il) { return String(il || '').trim().toLocaleLowerCase('tr').replace(/ı/g, 'i').replace(/[^a-z]/g, '') === 'izmir'; };
   var DRAFT = 'fmj-siparis-taslak';
 
@@ -150,9 +154,9 @@
   var field = function (n) { return form.elements[n]; };
   var radio = function (n, def) { var r = form.querySelector('input[name=' + n + ']:checked'); return r ? r.value : def; };
   var fmtTl = function (n) { return num(n) + ' TL'; };
-  // 3D eki durumu: yalnız QR Menü seçiliyken
+  // 3D eki durumu: yalnız QR Menü içeren paketlerde
   function ek3d() {
-    if (pkgKey() !== 'qr' || !field('ek3d') || !field('ek3d').checked) return null;
+    if (!PACKS[pkgKey()].ek || !field('ek3d') || !field('ek3d').checked) return null;
     var n = urunIn.value.trim() === '' ? NaN : Number(urunIn.value);
     return { n: n, ok: Number.isInteger(n) && n >= EK3D.min && n <= EK3D.max, cekim: radio('foto', 'ben') === 'cekim' };
   }
@@ -166,7 +170,7 @@
   /* ---------- Özet ---------- */
   function render() {
     var key = pkgKey(), p = PACKS[key];
-    form.querySelectorAll('[data-for]').forEach(function (el) { el.hidden = el.getAttribute('data-for') !== key; });
+    form.querySelectorAll('[data-for]').forEach(function (el) { el.hidden = el.getAttribute('data-for').split(' ').indexOf(key) < 0; });
     var tip = (form.querySelector('input[name=faturaTip]:checked') || {}).value || 'bireysel';
     form.querySelectorAll('[data-fatura]').forEach(function (el) { el.hidden = el.getAttribute('data-fatura') !== tip; });
     var e3 = ek3d();
@@ -284,6 +288,9 @@
   function saveDraft() {
     var o = collect(), keep = {};
     KEEP.forEach(function (n) { keep[n] = o[n]; });
+    keep.ek3d = !!(field('ek3d') && field('ek3d').checked);
+    keep.urun3d = urunIn.value;
+    keep.foto = radio('foto', 'ben');
     
     try { sessionStorage.setItem(DRAFT, JSON.stringify(keep)); } catch (e) {}
   }
@@ -291,6 +298,7 @@
     var o = null;
     try { o = JSON.parse(sessionStorage.getItem(DRAFT) || 'null'); } catch (e) {}
     if (!o) return;
+    if (o.ek3d) field('ek3d').checked = true;
     KEEP.forEach(function (n) {
       var el = field(n);
       if (!el || o[n] == null) return;
@@ -392,6 +400,8 @@
   var q = new URLSearchParams(location.search);
   var pk = q.get('paket');
   if (pk && PACKS[pk]) { var r = form.querySelector('input[name=paket][value="' + pk + '"]'); if (r) r.checked = true; }
+  // Tanıtım sayfalarındaki 3D düğmeleri: /siparis/?paket=qr&ek=3d
+  if (q.get('ek') === '3d') field('ek3d').checked = true;
   if (q.get('hata')) showAlert(s('ordj.err.hata'));
   render();
   if (pkgKey() === 'web' && normDomain(domainIn.value)) checkDomain();

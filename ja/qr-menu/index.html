@@ -43,7 +43,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -94,8 +94,8 @@
           <a href="/ja/website/" data-en-href="/en/website/" data-i18n="web.name">ウェブサイト</a>
           <a href="/ja/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QRメニュー</a>
           <a href="/ja/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">ご意見・苦情受付QRシステム</a>
-          <a href="/ja/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3Dメニューモデリング</a>
-          <a href="/ja/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">ポイントカード</a>
+          <a href="/ja/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">3Dメニューモデリング</a>
+          <a href="/ja/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">ポイントカード</a>
         </div>
       </div>
       <a href="/ja/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">モバイルアプリ</a>
@@ -145,10 +145,10 @@
             <span class="ho-p"><b data-i18n="pk.qr.price">1,450 TL</b> <small data-i18n="qr.hero.opt1.per">+ 税 / 年</small></span>
             <span class="ho-buy"><span data-i18n="pk.buy">今すぐ購入</span> →</span>
           </a>
-          <a class="hero-opt hero-opt3d" href="#iletisim" data-subject="qrmenu">
+          <a class="hero-opt hero-opt3d" href="/ja/3d-menu/" data-en-href="/en/3d-menu/">
             <span class="ho-t"><span data-i18n="qr.hero.opt2">QR Menu + 3D</span> <b class="kick3d">3D</b></span>
-            <span class="ho-p"><b data-i18n="qr.quote">見積もりを依頼</b></span>
-            <span class="ho-buy"><span data-i18n="qr.quote.go">お問い合わせ</span> →</span>
+            <span class="ho-p"><b data-i18n="qr.hero.opt2.price">+140 TL</b> <small data-i18n="qr.hero.opt2.per">＋税／商品／年</small></span>
+            <span class="ho-buy"><span data-i18n="home.more">詳しく見る</span> →</span>
           </a>
         </div>
       </div>
@@ -420,30 +420,48 @@
         <h2 data-i18n="pk.qr.title">1年間使えて、わかりやすい料金。</h2>
         <p data-i18n="pk.qr.lede">メニューは丸1年間公開され、価格や商品、写真はいつでも管理画面から更新できます。</p>
       </header>
+      <div class="pk-grid">
       <div class="pk-card reveal">
         <div class="pk-top">
           <h3 data-i18n="pk.qr.name">QR Menu</h3>
           <p class="pk-price"><b data-i18n="pk.qr.price">1,450 TL</b> <span data-i18n="pk.qr.per">+ VAT／年（合計 1,740 TL）</span></p>
+          <p class="pk-extra" data-i18n="qr.pk.month">または月額160 TL＋税（税込192 TL）</p>
           
         </div>
         <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f1">今のメニューをデジタルメニューに</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f2">qr.fmjapps.com 上の専用メニューアドレス</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f3">お店専用の管理画面とログイン情報</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f4">印刷用QRテーブルカード</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f5">初期設定と使い方ガイド</span></li></ul>
         <div class="pk-actions">
           <a class="btn primary" href="/ja/order/?paket=qr" data-en-href="/en/order/?paket=qr"><span data-i18n="pk.buy">今すぐ購入</span> <b aria-hidden="true">→</b></a>
-          <a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="pk.ask">WhatsAppで問い合わせる</a>
+          <a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="price.monthly.wa">月払いはお問い合わせ</a>
         </div>
         <p class="pk-trust" data-i18n="pk.trustQr">iyzico による安全な決済 · 14日以内なら理由を問わず撤回可能 · 請求書発行</p>
       </div>
-      <div class="pk-card pk-addon reveal">
+      <div class="pk-card pk-addon pk-bundle reveal">
         <div class="pk-top">
-          <h3><span data-i18n="pk.ar.name">3D モデルと拡張現実</span> <i class="ar-new" data-i18n="qr.new">新機能</i></h3>
-          <p class="pk-price"><b data-i18n="pk.ar.price">見積もりを依頼</b> <span data-i18n="pk.ar.per">料金は商品数に応じて決まります</span></p>
-          <p class="pk-extra" data-i18n="pk.ar.only">QR Menu のオプションで、単体では販売していません。モデルを作る商品の数はお選びいただけます。</p>
+          <h3><span data-i18n="bd.name">QRメニュー＋ロイヤルティカード セット</span> <i class="ar-new"><span data-i18n="bd.tag">キャンペーン</span></i></h3>
+          <p class="pk-price"><b data-i18n="bd.price">2,300 TL</b> <span data-i18n="bd.per">＋税／年（税込2,760 TL）</span></p>
+          <p class="pk-extra" data-i18n="bd.month">または月額280 TL＋税（税込336 TL）</p>
         </div>
-        <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f1">ご希望の商品の 3D モデル。メニューに「3D で見る」「寸法」、対応スマートフォンでは「テーブルに置いて見る」を表示</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f2">各モデルは実物大に合わせて調整し、公開前に確認用としてお送りします</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f3">İzmir内は商品撮影も選択可能</span></li></ul>
-        <div class="pk-actions">
-          <a class="btn primary" href="#iletisim" data-subject="qrmenu"><span data-i18n="qr.ar.buy">3Dの見積もりを依頼</span> <b aria-hidden="true">→</b></a>
-          <a class="btn ghost" href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener" data-i18n="qr.ar.try">ライブデモを開く</a>
-        </div>
+        <dl class="pk-save">
+          <div><dt><span data-i18n="bd.y">年払い</span></dt><dd><s><span data-i18n="bd.y.old">2,650 TL</span></s> <b data-i18n="bd.y.save">350 TL＋税お得</b></dd></div>
+          <div><dt><span data-i18n="bd.m">月払い</span></dt><dd><s><span data-i18n="bd.m.old">320 TL</span></s> <b data-i18n="bd.m.save">毎月40 TL＋税お得</b></dd></div>
+        </dl>
+        <p class="pk-gift" data-i18n="bd.stand">ロイヤルティカード用スタンド進呈。</p>
+        <div class="pk-actions"><a class="btn primary" href="/ja/order/?paket=paket" data-en-href="/en/order/?paket=paket"><span data-i18n="pk.buy">今すぐ購入</span> <b aria-hidden="true">→</b></a><a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="price.monthly.wa">月払いはお問い合わせ</a></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DİĞER ÜRÜNLER -->
+  <section class="sec alt page" id="birlikte">
+    <div class="wrap">
+      <header class="sec-head center reveal">
+        <p class="eyebrow" data-i18n="x.kick">組み合わせてもっと便利</p>
+        <h2 data-i18n="x.title">こちらもおすすめ</h2>
+      </header>
+      <div class="x-grid">
+        <a class="card x-card reveal" href="/ja/3d-menu/" data-en-href="/en/3d-menu/"><img src="/assets/home/3d.webp" alt="" width="600" height="1200" loading="lazy" decoding="async"><span class="x-txt"><b data-i18n="home.s.3d">3Dメニューモデリング</b><span class="x-d" data-i18n="x.3d.d">商品を3Dで回し、テーブルで実寸確認。</span><span class="x-p" data-i18n="x.3d.p">1商品あたり年間140 TL＋税</span><span class="x-go" data-i18n="x.go">ページを見る →</span></span></a>
+        <a class="card x-card reveal" href="/ja/mudavim/" data-en-href="/en/mudavim/"><img src="/assets/home/mudavim.webp" alt="" width="600" height="1200" loading="lazy" decoding="async"><span class="x-txt"><b data-i18n="home.s.mudavim">ポイントカード</b><span class="x-d" data-i18n="x.md.d">アプリ不要のスタンプカードで再来店。</span><span class="x-p" data-i18n="x.md.p">年間1,200 TL＋税、スタンド進呈</span><span class="x-go" data-i18n="x.go">ページを見る →</span></span></a>
       </div>
     </div>
   </section>
@@ -462,7 +480,7 @@
         <details name="faq"><summary data-i18n="qr.q4">商品の写真がないのですが、大丈夫ですか？</summary><p data-i18n="qr.a4">まったく問題ありません。導入時に商品へサンプル画像を入れます。あとからスマホでご自身の写真をアップロードして差し替えられます。</p></details>
         <details name="faq"><summary data-i18n="qr.q5">お客様はメニューから注文や支払いができますか？</summary><p data-i18n="qr.a5">いいえ。QR Menu はメニューを表示するサービスです。注文とお支払いは、これまでどおりお店のやり方で行います。</p></details>
         <details name="faq"><summary data-i18n="qr.q6">導入にはどのくらいかかりますか？</summary><p data-i18n="qr.a6">メニューの写真とロゴを送っていただければ、すばやく導入します。多くの場合、その日のうちに公開できます。</p></details>
-        <details name="faq"><summary data-i18n="qr.q7">料金はいくらですか？</summary><p data-i18n="qr.a7">QRメニューは年額 1,450 TL + 付加価値税（合計 1,740 TL）です。オプションの3Dモデルと拡張現実（AR）をご希望の場合は、商品数をお知らせいただければ見積もりをお送りします。QRメニューは上の「購入」ボタンからご注文いただけます。</p></details>
+        <details name="faq"><summary data-i18n="qr.q7">料金はいくらですか？</summary><p data-i18n="qr.a7">QRメニューは年間1,450 TL＋税（税込1,740 TL）、または月額160 TL＋税。3Dモデルは1商品あたり年間140 TL＋税。ロイヤルティカードとのセットは年間2,300 TL＋税です。</p></details>
         <details name="faq"><summary data-i18n="qr.q8">3D モデルのために何を送ればよいですか？</summary><p data-i18n="qr.a8">各商品について、異なる角度から撮ったピントの合った写真を 5 枚以上と、サイズ（高さと最長辺または直径）をお送りください。撮り方はご案内します。写真には商品だけを写してください。モデルを制作してプレビューをお見せし、ご承認後にメニューへ追加します。</p></details>
         <details name="faq"><summary data-i18n="qr.q9">「テーブルに置いて見る」はすべてのスマートフォンで使えますか？</summary><p data-i18n="qr.a9">いいえ。スマートフォンのカメラ、センサー、ブラウザの対応状況によります。最近の iPhone の多くと、ARCore 対応の Android スマートフォンで利用できます。暗い面・光沢のある面・無地の面では平面の認識に時間がかかることがあります。非対応のスマートフォンでも、3D で商品を回したり寸法を確認したりできます。</p></details>
         <details name="faq"><summary data-i18n="qr.q10">写真の撮影をお願いできますか？</summary><p data-i18n="qr.a10">İzmir県内であれば可能です。一度お店に伺って商品を撮影します。料金はお見積もりに記載します。İzmir県外の場合はお客様に撮影していただき、方法は文章と動画でご案内します。</p></details>
@@ -540,9 +558,9 @@
 <nav class="pager" id="pager" aria-label="ページ" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
-<script src="/qr-menu/qr-hero.js?v=171226v" defer></script>
+<script src="/qr-menu/qr-hero.js?v=181226a" defer></script>
 </body>
 </html>

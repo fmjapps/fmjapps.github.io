@@ -43,7 +43,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -94,8 +94,8 @@
           <a href="/ar/website/" data-en-href="/en/website/" data-i18n="web.name">موقع إلكتروني</a>
           <a href="/ar/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">قائمة QR</a>
           <a href="/ar/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">نظام QR للاقتراحات والشكاوى</a>
-          <a href="/ar/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">تصميم القائمة ثلاثي الأبعاد</a>
-          <a href="/ar/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">بطاقة الولاء</a>
+          <a href="/ar/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">تصميم القائمة ثلاثي الأبعاد</a>
+          <a href="/ar/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">بطاقة الولاء</a>
         </div>
       </div>
       <a href="/ar/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">تطبيقات الجوال</a>
@@ -145,10 +145,10 @@
             <span class="ho-p"><b data-i18n="pk.qr.price">1,450 TL</b> <small data-i18n="qr.hero.opt1.per">+ الضريبة / سنة</small></span>
             <span class="ho-buy"><span data-i18n="pk.buy">اشتروا الآن</span> →</span>
           </a>
-          <a class="hero-opt hero-opt3d" href="#iletisim" data-subject="qrmenu">
+          <a class="hero-opt hero-opt3d" href="/ar/3d-menu/" data-en-href="/en/3d-menu/">
             <span class="ho-t"><span data-i18n="qr.hero.opt2">QR Menu + 3D</span> <b class="kick3d">3D</b></span>
-            <span class="ho-p"><b data-i18n="qr.quote">اطلبوا عرض سعر</b></span>
-            <span class="ho-buy"><span data-i18n="qr.quote.go">راسلونا</span> →</span>
+            <span class="ho-p"><b data-i18n="qr.hero.opt2.price">+140 ليرة</b> <small data-i18n="qr.hero.opt2.per">+ الضريبة / منتج / سنة</small></span>
+            <span class="ho-buy"><span data-i18n="home.more">استكشفوا</span> →</span>
           </a>
         </div>
       </div>
@@ -420,30 +420,48 @@
         <h2 data-i18n="pk.qr.title">سنة كاملة من الاستخدام، وسعر واضح.</h2>
         <p data-i18n="pk.qr.lede">تبقى قائمتكم متاحة على الإنترنت لمدة سنة كاملة، ويمكنكم تحديث الأسعار والأصناف والصور من اللوحة متى شئتم.</p>
       </header>
+      <div class="pk-grid">
       <div class="pk-card reveal">
         <div class="pk-top">
           <h3 data-i18n="pk.qr.name">QR Menu</h3>
           <p class="pk-price"><b data-i18n="pk.qr.price">1,450 TL</b> <span data-i18n="pk.qr.per">+ ضريبة القيمة المضافة / سنويًا (الإجمالي 1,740 TL)</span></p>
+          <p class="pk-extra" data-i18n="qr.pk.month">أو 160 ليرة + الضريبة شهريًا (الإجمالي 192 ليرة)</p>
           
         </div>
         <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f1">تحويل قائمتكم إلى قائمة رقمية</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f2">عنوان خاص بقائمتكم على qr.fmjapps.com</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f3">لوحة إدارة وبيانات دخول خاصة بمنشأتكم</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f4">بطاقات طاولات QR جاهزة للطباعة</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f5">الإعداد ودليل الاستخدام</span></li></ul>
         <div class="pk-actions">
           <a class="btn primary" href="/ar/order/?paket=qr" data-en-href="/en/order/?paket=qr"><span data-i18n="pk.buy">اشتروا الآن</span> <b aria-hidden="true">→</b></a>
-          <a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="pk.ask">اسألونا عبر WhatsApp</a>
+          <a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="price.monthly.wa">للدفع الشهري راسلنا</a>
         </div>
         <p class="pk-trust" data-i18n="pk.trustQr">دفع آمن عبر iyzico · حق العدول خلال 14 يومًا دون إبداء أسباب · مع فاتورة</p>
       </div>
-      <div class="pk-card pk-addon reveal">
+      <div class="pk-card pk-addon pk-bundle reveal">
         <div class="pk-top">
-          <h3><span data-i18n="pk.ar.name">نماذج ثلاثية الأبعاد وواقع معزّز</span> <i class="ar-new" data-i18n="qr.new">جديد</i></h3>
-          <p class="pk-price"><b data-i18n="pk.ar.price">اطلبوا عرض سعر</b> <span data-i18n="pk.ar.per">السعر حسب عدد المنتجات</span></p>
-          <p class="pk-extra" data-i18n="pk.ar.only">إضافة اختيارية إلى QR Menu؛ لا تُباع منفردة. أنتم تختارون عدد المنتجات التي يُصنع لها نموذج.</p>
+          <h3><span data-i18n="bd.name">باقة قائمة QR + بطاقة الولاء</span> <i class="ar-new"><span data-i18n="bd.tag">عرض</span></i></h3>
+          <p class="pk-price"><b data-i18n="bd.price">2,300 ليرة</b> <span data-i18n="bd.per">+ الضريبة / سنة (الإجمالي 2,760 ليرة)</span></p>
+          <p class="pk-extra" data-i18n="bd.month">أو 280 ليرة + الضريبة شهريًا (الإجمالي 336 ليرة)</p>
         </div>
-        <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f1">نماذج ثلاثية الأبعاد للمنتجات التي تختارونها؛ «عرض ثلاثي الأبعاد» و«الأبعاد»، وفي الهواتف المدعومة «شاهده على الطاولة»، ضمن قائمتكم</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f2">يُضبط كل نموذج على الحجم الحقيقي ويُرسل إليكم للموافقة قبل نشره</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f3">تصوير المنتجات داخل İzmir (اختياري)</span></li></ul>
-        <div class="pk-actions">
-          <a class="btn primary" href="#iletisim" data-subject="qrmenu"><span data-i18n="qr.ar.buy">اطلبوا عرض سعر 3D</span> <b aria-hidden="true">→</b></a>
-          <a class="btn ghost" href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener" data-i18n="qr.ar.try">افتحوا العرض التجريبي المباشر</a>
-        </div>
+        <dl class="pk-save">
+          <div><dt><span data-i18n="bd.y">بالدفع السنوي</span></dt><dd><s><span data-i18n="bd.y.old">2,650 ليرة</span></s> <b data-i18n="bd.y.save">توفّر 350 ليرة + الضريبة</b></dd></div>
+          <div><dt><span data-i18n="bd.m">بالدفع الشهري</span></dt><dd><s><span data-i18n="bd.m.old">320 ليرة</span></s> <b data-i18n="bd.m.save">توفّر 40 ليرة + الضريبة شهريًا</b></dd></div>
+        </dl>
+        <p class="pk-gift" data-i18n="bd.stand">حامل بطاقة الولاء هدية.</p>
+        <div class="pk-actions"><a class="btn primary" href="/ar/order/?paket=paket" data-en-href="/en/order/?paket=paket"><span data-i18n="pk.buy">اشتروا الآن</span> <b aria-hidden="true">→</b></a><a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="price.monthly.wa">للدفع الشهري راسلنا</a></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DİĞER ÜRÜNLER -->
+  <section class="sec alt page" id="birlikte">
+    <div class="wrap">
+      <header class="sec-head center reveal">
+        <p class="eyebrow" data-i18n="x.kick">معًا أفضل</p>
+        <h2 data-i18n="x.title">قد تفيدك أيضًا</h2>
+      </header>
+      <div class="x-grid">
+        <a class="card x-card reveal" href="/ar/3d-menu/" data-en-href="/en/3d-menu/"><img src="/assets/home/3d.webp" alt="" width="600" height="1200" loading="lazy" decoding="async"><span class="x-txt"><b data-i18n="home.s.3d">تصميم القائمة ثلاثي الأبعاد</b><span class="x-d" data-i18n="x.3d.d">يدير الزبون المنتج ثلاثيًا ويراه على الطاولة بحجمه الحقيقي.</span><span class="x-p" data-i18n="x.3d.p">140 ليرة + الضريبة لكل منتج سنويًا</span><span class="x-go" data-i18n="x.go">إلى الصفحة ←</span></span></a>
+        <a class="card x-card reveal" href="/ar/mudavim/" data-en-href="/en/mudavim/"><img src="/assets/home/mudavim.webp" alt="" width="600" height="1200" loading="lazy" decoding="async"><span class="x-txt"><b data-i18n="home.s.mudavim">بطاقة الولاء</b><span class="x-d" data-i18n="x.md.d">بطاقة أختام رقمية بلا تطبيق؛ زبائنك يعودون.</span><span class="x-p" data-i18n="x.md.p">1,200 ليرة + الضريبة سنويًا مع حامل هدية</span><span class="x-go" data-i18n="x.go">إلى الصفحة ←</span></span></a>
       </div>
     </div>
   </section>
@@ -462,7 +480,7 @@
         <details name="faq"><summary data-i18n="qr.q4">ليست لديّ صور لأصنافي. هل هذه مشكلة؟</summary><p data-i18n="qr.a4">إطلاقًا. نضيف صورًا نموذجية إلى أصنافكم عند الإعداد، ويمكنكم لاحقًا استبدالها برفع صوركم من الهاتف.</p></details>
         <details name="faq"><summary data-i18n="qr.q5">هل يستطيع الزبائن الطلب أو الدفع من خلال القائمة؟</summary><p data-i18n="qr.a5">لا. يعرض QR Menu قائمتكم، أما الطلب والدفع فيستمران بالطريقة المعتادة في منشأتكم.</p></details>
         <details name="faq"><summary data-i18n="qr.q6">كم يستغرق الإعداد؟</summary><p data-i18n="qr.a6">بمجرد أن ترسلوا إلينا صورة قائمتكم وشعاركم نُجري الإعداد بسرعة؛ وغالبًا ما تكون القائمة متاحة في اليوم نفسه.</p></details>
-        <details name="faq"><summary data-i18n="qr.q7">كم التكلفة؟</summary><p data-i18n="qr.a7">سعر قائمة QR هو 1,450 TL + ضريبة القيمة المضافة سنويًا (الإجمالي 1,740 TL). أما الإضافة الاختيارية للنماذج ثلاثية الأبعاد والواقع المعزز، فأخبرونا بعدد منتجاتكم لنرسل إليكم عرض سعر. يمكنكم طلب قائمة QR من زر “شراء” أعلاه.</p></details>
+        <details name="faq"><summary data-i18n="qr.q7">كم التكلفة؟</summary><p data-i18n="qr.a7">قائمة QR بـ 1,450 ليرة + الضريبة سنويًا (الإجمالي 1,740 ليرة) أو 160 ليرة + الضريبة شهريًا. النموذج ثلاثي الأبعاد 140 ليرة + الضريبة لكل منتج سنويًا. ومع بطاقة الولاء تكون الباقة 2,300 ليرة + الضريبة سنويًا.</p></details>
         <details name="faq"><summary data-i18n="qr.q8">ماذا أرسل لإنشاء نموذج ثلاثي الأبعاد؟</summary><p data-i18n="qr.a8">5 صور واضحة على الأقل لكل منتج من زوايا مختلفة، مع حجمه (الارتفاع وأطول ضلع أو القطر). نشرح لكم كيفية التصوير؛ ويجب أن يظهر المنتج وحده في الصور. ننشئ النموذج ونعرض لكم معاينة ونضيفه إلى قائمتكم بعد موافقتكم.</p></details>
         <details name="faq"><summary data-i18n="qr.q9">هل تعمل «شاهده على الطاولة» على جميع الهواتف؟</summary><p data-i18n="qr.a9">لا. تعتمد على كاميرا الهاتف ومستشعراته ومتصفحه؛ وتعمل على معظم هواتف iPhone الحديثة وهواتف Android الداعمة لـ ARCore. وقد يصعب عليها تحديد السطح في الأسطح الداكنة أو اللامعة أو الملساء. أما في الهواتف غير المدعومة فيمكن للزبائن مع ذلك تدوير المنتج بشكل ثلاثي الأبعاد ومعرفة أبعاده.</p></details>
         <details name="faq"><summary data-i18n="qr.q10">هل يمكنكم التقاط الصور بدلًا منا؟</summary><p data-i18n="qr.a10">إذا كنتم ضمن ولاية İzmir، فنعم: نزور منشأتكم مرة واحدة ونصوّر منتجاتكم، وتُذكر التكلفة في عرض السعر. أما خارج İzmir فتلتقطون الصور بأنفسكم، ونشرح لكم الطريقة كتابةً وبالفيديو.</p></details>
@@ -540,9 +558,9 @@
 <nav class="pager" id="pager" aria-label="الصفحات" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
-<script src="/qr-menu/qr-hero.js?v=171226v" defer></script>
+<script src="/qr-menu/qr-hero.js?v=181226a" defer></script>
 </body>
 </html>

@@ -34,7 +34,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -83,8 +83,8 @@
           <a href="/en/website/" data-en-href="/en/website/" data-i18n="web.name">Website</a>
           <a href="/en/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QR Menu</a>
           <a href="/en/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">Feedback &amp; Complaint QR System</a>
-          <a href="/en/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D Menu Modelling</a>
-          <a href="/en/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Loyalty Card</a>
+          <a href="/en/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">3D Menu Modelling</a>
+          <a href="/en/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">Loyalty Card</a>
         </div>
       </div>
       <a href="/en/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">Mobile apps</a>
@@ -151,7 +151,25 @@
                 <small data-i18n="ord.qr.desc">Digital menu, admin panel, QR table cards, user guide</small>
               </span>
             </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="mudavim">
+              <span class="o-pack-in">
+                <b data-i18n="home.s.mudavim">Loyalty Card</b>
+                <span class="o-price" data-i18n-html="ord.md.price">1,200 TL <small>+ VAT / year (1,440 TL total)</small></span>
+                <small data-i18n="ord.md.desc">Digital loyalty card, cashier screen, management panel, free stand</small>
+              </span>
+            </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="paket">
+              <span class="o-pack-in">
+                <b data-i18n="bd.name">QR Menu + Loyalty Card bundle</b>
+                <span class="o-price" data-i18n-html="ord.bd.price">2,300 TL <small>+ VAT / year (2,760 TL total)</small></span>
+                <small data-i18n="ord.bd.desc">Both together, free stand</small>
+                <span class="o-pack-tag" data-i18n="ord.bd.tag">Save 350 TL + VAT</span>
+              </span>
+            </label>
           </div>
+          <p class="o-note" data-i18n-html="ord.monthly">To pay monthly (QR Menu 160 TL, Loyalty Card 160 TL, both 280 TL + VAT), <a href="https://wa.me/905333181555" target="_blank" rel="noopener">write to us on WhatsApp</a>; this page takes yearly payment only.</p>
         </fieldset>
 
         <!-- 2. Proje -->
@@ -176,11 +194,41 @@
             <p class="o-note" data-i18n="ord.f.domain.note">The domain price is calculated from Cloudflare’s current price, where we register it, converted to TL and added to your order total. If the price is high, try a different name or extension (such as .com or .net); it may be cheaper. If the domain is not renewed at the end of the period you chose, your site goes offline; we remind you before it expires.</p>
           </div>
 
-          <div class="o-qr" data-for="qr" hidden>
+          <div class="o-qr" data-for="qr paket mudavim" hidden>
             <label class="o-field"><span data-i18n-html="ord.f.menuaddr">Menu address <em>(optional)</em></span>
               <span class="o-prefix"><i>qr.fmjapps.com/</i><input name="menuAdres" maxlength="40" placeholder="yourbusiness" autocapitalize="off" spellcheck="false" data-i18n-ph="ord.f.menuaddr.ph"></span>
             </label>
             <p class="o-note" data-i18n="ord.f.menuaddr.note">Your menu is published at this address; if you leave it empty, we choose one based on your business name.</p>
+          </div>
+
+          <!-- QR Menü eki: 3D model ve artırılmış gerçeklik (fiyat ve koşullar: mesafeli satış sözleşmesi madde 03-06).
+               Varsayılan kapalı; açılınca ürün sayısı, fotoğraf seçeneği ve fiyat görünür. -->
+          <div class="o-ek" data-for="qr paket" hidden>
+            <label class="o-addon">
+              <input type="checkbox" name="ek3d" id="ek3d">
+              <span class="o-addon-in">
+                <span class="o-switch" aria-hidden="true"></span>
+                <span class="o-addon-txt">
+                  <b data-i18n-html="ord.ek.t">Add a 3D model and augmented reality <i class="o-new">New</i> <em>optional</em></b>
+                  <small data-i18n="ord.ek.d">+140 TL + VAT per product per year. Customers rotate the product in 3D, see its dimensions and, on supported phones, view it at real size on the table.</small>
+                </span>
+              </span>
+            </label>
+
+            <div class="o-3d" data-ek="3d" hidden>
+              <label class="o-field"><span data-i18n="ord.ek.q">For how many products should we prepare a 3D model?</span>
+                <span class="o-qty">
+                  <input name="urun3d" id="urun3d" type="number" inputmode="numeric" min="1" max="200" step="1" placeholder="e.g. 15" data-i18n-ph="ord.ek.ph">
+                  <i id="urun3dSum">ürün × 140 TL + KDV</i>
+                </span>
+              </label>
+              <div class="o-radios" role="radiogroup" aria-label="Photos" data-i18n-aria="ord.ek.photos">
+                <label class="o-check"><input type="radio" name="foto" value="ben" checked><span data-i18n-html="ord.ek.r1"><b>I will take the photos myself.</b> At least 5 photos per product and its dimensions are enough; we will explain how to shoot them.</span></label>
+                <label class="o-check"><input type="radio" name="foto" value="cekim"><span data-i18n-html="ord.ek.r2"><b>I want a product shoot</b> (Izmir only): we come to your business and shoot, +1,000 TL + VAT, single visit.</span></label>
+              </div>
+              <p class="o-domain-res bad" id="cekimRes" aria-live="polite"></p>
+              <p class="o-note" data-i18n-html="ord.ek.note">We prepare the models and show them as a preview; with your approval we add them to your menu. Try a live example on your phone: <a href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener">qr.fmjapps.com/fmj-3d-deneme</a></p>
+            </div>
           </div>
 
           <label class="o-field"><span data-i18n-html="ord.f.brief">Tell us briefly <em>(optional)</em></span><textarea name="aciklama" rows="3" maxlength="2000" placeholder="What your business does, what the site should include, colors you like or example sites…" data-i18n-ph="ord.f.brief.ph"></textarea></label>
@@ -232,6 +280,8 @@
           <label class="o-check"><input type="checkbox" name="sozlesme"><span data-i18n-html="ord.c.terms">I have read and accept the <a href="/sozlesmeler/mesafeli-satis/" target="_blank" rel="noopener">distance sales agreement</a> and the <a href="/sozlesmeler/teslimat-iade/" target="_blank" rel="noopener">delivery and returns terms</a>.</span></label>
           <p class="o-note" id="trLegal" data-i18n="ord.c.legaltr" hidden>The agreement and information texts are in Turkish.</p>
           <label class="o-check" data-for="web"><input type="checkbox" name="alanAdiOnay"><span data-i18n="ord.c.domain">I want the domain name to be registered in my name right after payment; I understand that once it is registered, my right of withdrawal ends for this item.</span></label>
+          <label class="o-check" data-ek="3d" hidden><input type="checkbox" name="onay3d"><span data-i18n="ord.c.3d">I want the 3D models to be prepared and added to my menu during the withdrawal period; I understand that my right of withdrawal ends for models that have been published.</span></label>
+          <label class="o-check" data-cekim hidden><input type="checkbox" name="cekimOnay"><span data-i18n="ord.c.shoot">I want the product shoot to take place during the withdrawal period; I understand that once the shoot is done, my right of withdrawal ends for this item.</span></label>
           <p class="o-note" data-i18n-html="ord.c.privacy">Your personal data is processed to fulfil your order and issue an invoice: <a href="/privacy/site/" target="_blank" rel="noopener">Privacy and KVKK Notice</a>. We never receive your card details; payment is made on iyzico’s page.</p>
           <button class="btn primary o-pay" type="submit" id="payBtn"><span data-i18n="ord.c.pay">Confirm order with obligation to pay</span> <b aria-hidden="true">→</b></button>
           <img class="o-paylogos" src="/assets/pay/iyzico-band-colored.png" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy" width="429" height="32">
@@ -298,8 +348,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
-<script src="/siparis/siparis.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
+<script src="/siparis/siparis.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

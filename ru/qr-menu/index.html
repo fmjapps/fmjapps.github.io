@@ -43,7 +43,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -94,8 +94,8 @@
           <a href="/ru/website/" data-en-href="/en/website/" data-i18n="web.name">Сайт</a>
           <a href="/ru/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">QR-меню</a>
           <a href="/ru/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">QR-система отзывов и жалоб</a>
-          <a href="/ru/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">3D-моделирование меню</a>
-          <a href="/ru/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Карта лояльности</a>
+          <a href="/ru/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">3D-моделирование меню</a>
+          <a href="/ru/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">Карта лояльности</a>
         </div>
       </div>
       <a href="/ru/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">Мобильные приложения</a>
@@ -145,10 +145,10 @@
             <span class="ho-p"><b data-i18n="pk.qr.price">1 450 TL</b> <small data-i18n="qr.hero.opt1.per">+ НДС / год</small></span>
             <span class="ho-buy"><span data-i18n="pk.buy">Купить</span> →</span>
           </a>
-          <a class="hero-opt hero-opt3d" href="#iletisim" data-subject="qrmenu">
+          <a class="hero-opt hero-opt3d" href="/ru/3d-menu/" data-en-href="/en/3d-menu/">
             <span class="ho-t"><span data-i18n="qr.hero.opt2">QR Menu + 3D</span> <b class="kick3d">3D</b></span>
-            <span class="ho-p"><b data-i18n="qr.quote">Узнать стоимость</b></span>
-            <span class="ho-buy"><span data-i18n="qr.quote.go">Напишите нам</span> →</span>
+            <span class="ho-p"><b data-i18n="qr.hero.opt2.price">+140 TL</b> <small data-i18n="qr.hero.opt2.per">+ НДС / продукт / год</small></span>
+            <span class="ho-buy"><span data-i18n="home.more">Подробнее</span> →</span>
           </a>
         </div>
       </div>
@@ -420,30 +420,48 @@
         <h2 data-i18n="pk.qr.title">Год работы, понятная цена.</h2>
         <p data-i18n="pk.qr.lede">Ваше меню работает целый год, а цены, блюда и фото можно менять в панели в любое время.</p>
       </header>
+      <div class="pk-grid">
       <div class="pk-card reveal">
         <div class="pk-top">
           <h3 data-i18n="pk.qr.name">QR Menu</h3>
           <p class="pk-price"><b data-i18n="pk.qr.price">1 450 TL</b> <span data-i18n="pk.qr.per">+ НДС / год (итого 1 740 TL)</span></p>
+          <p class="pk-extra" data-i18n="qr.pk.month">или 160 TL + НДС в месяц (всего 192 TL)</p>
           
         </div>
         <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f1">Перенос вашего меню в электронный формат</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f2">Собственный адрес меню на qr.fmjapps.com</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f3">Панель управления и вход для вашего заведения</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f4">Готовые к печати QR-карточки для столов</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.qr.f5">Настройка и инструкция</span></li></ul>
         <div class="pk-actions">
           <a class="btn primary" href="/ru/order/?paket=qr" data-en-href="/en/order/?paket=qr"><span data-i18n="pk.buy">Купить</span> <b aria-hidden="true">→</b></a>
-          <a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="pk.ask">Написать в WhatsApp</a>
+          <a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="price.monthly.wa">Помесячно: напишите нам</a>
         </div>
         <p class="pk-trust" data-i18n="pk.trustQr">Безопасная оплата через iyzico · Право отказа в течение 14 дней без объяснения причин · Выставляем счёт</p>
       </div>
-      <div class="pk-card pk-addon reveal">
+      <div class="pk-card pk-addon pk-bundle reveal">
         <div class="pk-top">
-          <h3><span data-i18n="pk.ar.name">3D-модели и дополненная реальность</span> <i class="ar-new" data-i18n="qr.new">Новинка</i></h3>
-          <p class="pk-price"><b data-i18n="pk.ar.price">Узнать стоимость</b> <span data-i18n="pk.ar.per">цена зависит от количества товаров</span></p>
-          <p class="pk-extra" data-i18n="pk.ar.only">Дополнительная опция к QR Menu; отдельно не продаётся. Вы сами выбираете, для скольких товаров делать модель.</p>
+          <h3><span data-i18n="bd.name">Пакет QR-меню + карта лояльности</span> <i class="ar-new"><span data-i18n="bd.tag">Акция</span></i></h3>
+          <p class="pk-price"><b data-i18n="bd.price">2 300 TL</b> <span data-i18n="bd.per">+ НДС / год (всего 2 760 TL)</span></p>
+          <p class="pk-extra" data-i18n="bd.month">или 280 TL + НДС в месяц (всего 336 TL)</p>
         </div>
-        <ul class="pk-feats"><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f1">3D-модели выбранных вами товаров; в вашем меню — «Смотреть в 3D», «Размеры» и, на поддерживаемых телефонах, «Посмотреть на столе»</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f2">Каждая модель масштабируется до реальных размеров и отправляется вам на утверждение до публикации</span></li><li><span class="pk-ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span><span data-i18n="pk.ar.f3">Съёмка товаров в пределах İzmir (по желанию)</span></li></ul>
-        <div class="pk-actions">
-          <a class="btn primary" href="#iletisim" data-subject="qrmenu"><span data-i18n="qr.ar.buy">Узнать цену 3D</span> <b aria-hidden="true">→</b></a>
-          <a class="btn ghost" href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener" data-i18n="qr.ar.try">Открыть живое демо</a>
-        </div>
+        <dl class="pk-save">
+          <div><dt><span data-i18n="bd.y">При оплате за год</span></dt><dd><s><span data-i18n="bd.y.old">2 650 TL</span></s> <b data-i18n="bd.y.save">экономия 350 TL + НДС</b></dd></div>
+          <div><dt><span data-i18n="bd.m">При оплате помесячно</span></dt><dd><s><span data-i18n="bd.m.old">320 TL</span></s> <b data-i18n="bd.m.save">экономия 40 TL + НДС в месяц</b></dd></div>
+        </dl>
+        <p class="pk-gift" data-i18n="bd.stand">Подставка для карты лояльности в подарок.</p>
+        <div class="pk-actions"><a class="btn primary" href="/ru/order/?paket=paket" data-en-href="/en/order/?paket=paket"><span data-i18n="pk.buy">Купить</span> <b aria-hidden="true">→</b></a><a class="btn ghost" href="https://wa.me/905333181555" target="_blank" rel="noopener" data-i18n="price.monthly.wa">Помесячно: напишите нам</a></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DİĞER ÜRÜNLER -->
+  <section class="sec alt page" id="birlikte">
+    <div class="wrap">
+      <header class="sec-head center reveal">
+        <p class="eyebrow" data-i18n="x.kick">Вместе лучше</p>
+        <h2 data-i18n="x.title">Вам может пригодиться</h2>
+      </header>
+      <div class="x-grid">
+        <a class="card x-card reveal" href="/ru/3d-menu/" data-en-href="/en/3d-menu/"><img src="/assets/home/3d.webp" alt="" width="600" height="1200" loading="lazy" decoding="async"><span class="x-txt"><b data-i18n="home.s.3d">3D-моделирование меню</b><span class="x-d" data-i18n="x.3d.d">Гость вращает продукт в 3D и видит его на столе в натуральную величину.</span><span class="x-p" data-i18n="x.3d.p">140 TL + НДС за продукт в год</span><span class="x-go" data-i18n="x.go">Открыть страницу →</span></span></a>
+        <a class="card x-card reveal" href="/ru/mudavim/" data-en-href="/en/mudavim/"><img src="/assets/home/mudavim.webp" alt="" width="600" height="1200" loading="lazy" decoding="async"><span class="x-txt"><b data-i18n="home.s.mudavim">Карта лояльности</b><span class="x-d" data-i18n="x.md.d">Цифровая карта без приложения; гости возвращаются.</span><span class="x-p" data-i18n="x.md.p">1 200 TL + НДС в год, подставка в подарок</span><span class="x-go" data-i18n="x.go">Открыть страницу →</span></span></a>
       </div>
     </div>
   </section>
@@ -462,7 +480,7 @@
         <details name="faq"><summary data-i18n="qr.q4">У меня нет фото блюд. Это проблема?</summary><p data-i18n="qr.a4">Совсем нет. При подключении мы добавляем к блюдам примерные изображения. Позже вы сможете заменить их своими фото, загрузив их с телефона.</p></details>
         <details name="faq"><summary data-i18n="qr.q5">Можно ли через меню сделать заказ или оплатить?</summary><p data-i18n="qr.a5">Нет. QR Menu показывает ваше меню; заказ и оплата проходят так, как обычно принято в вашем заведении.</p></details>
         <details name="faq"><summary data-i18n="qr.q6">Сколько времени занимает подключение?</summary><p data-i18n="qr.a6">Как только вы пришлёте фото меню и логотип, мы быстро всё настроим; чаще всего меню начинает работать в тот же день.</p></details>
-        <details name="faq"><summary data-i18n="qr.q7">Сколько это стоит?</summary><p data-i18n="qr.a7">QR-меню стоит 1 450 TL + НДС в год (всего 1 740 TL). Для дополнительной опции с 3D-моделями и дополненной реальностью сообщите нам количество товаров, и мы пришлём расчёт. Заказать QR-меню можно кнопкой «Купить» выше.</p></details>
+        <details name="faq"><summary data-i18n="qr.q7">Сколько это стоит?</summary><p data-i18n="qr.a7">QR-меню стоит 1 450 TL + НДС в год (всего 1 740 TL) или 160 TL + НДС в месяц. 3D-модель — 140 TL + НДС за продукт в год. Пакет с картой лояльности — 2 300 TL + НДС в год.</p></details>
         <details name="faq"><summary data-i18n="qr.q8">Что нужно прислать для 3D-модели?</summary><p data-i18n="qr.a8">Не менее 5 чётких фотографий каждого товара с разных ракурсов и его размеры (высота и самая длинная сторона или диаметр). Мы объясним, как снимать; на фото должен быть только товар. Мы создадим модель, покажем превью и добавим её в ваше меню после вашего одобрения.</p></details>
         <details name="faq"><summary data-i18n="qr.q9">Работает ли «Посмотреть на столе» на всех телефонах?</summary><p data-i18n="qr.a9">Нет. Это зависит от камеры, датчиков и браузера телефона; функция работает на большинстве современных iPhone и на Android-телефонах с поддержкой ARCore. На тёмных, блестящих или однотонных поверхностях ей может быть трудно найти плоскость. На телефонах без поддержки гости всё равно могут вращать товар в 3D и смотреть его размеры.</p></details>
         <details name="faq"><summary data-i18n="qr.q10">Вы можете сделать фото за нас?</summary><p data-i18n="qr.a10">Если вы находитесь в провинции İzmir, да: мы один раз приедем в ваше заведение и сфотографируем товары; стоимость указана в предложении. За пределами İzmir фото делаете вы, а мы объясняем, как это сделать, текстом и на видео.</p></details>
@@ -540,9 +558,9 @@
 <nav class="pager" id="pager" aria-label="Страницы" data-i18n-aria="pages"></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
-<script src="/qr-menu/qr-hero.js?v=171226v" defer></script>
+<script src="/qr-menu/qr-hero.js?v=181226a" defer></script>
 </body>
 </html>

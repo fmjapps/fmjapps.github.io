@@ -34,7 +34,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -83,8 +83,8 @@
           <a href="/fr/website/" data-en-href="/en/website/" data-i18n="web.name">Site web</a>
           <a href="/fr/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">Menu QR</a>
           <a href="/fr/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">Système QR de suggestions et réclamations</a>
-          <a href="/fr/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">Modélisation 3D de menus</a>
-          <a href="/fr/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Carte de fidélité</a>
+          <a href="/fr/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">Modélisation 3D de menus</a>
+          <a href="/fr/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">Carte de fidélité</a>
         </div>
       </div>
       <a href="/fr/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">Applications mobiles</a>
@@ -151,7 +151,25 @@
                 <small data-i18n="ord.qr.desc">Menu numérique, panneau d’administration, cartes QR pour les tables, guide d’utilisation</small>
               </span>
             </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="mudavim">
+              <span class="o-pack-in">
+                <b data-i18n="home.s.mudavim">Carte de fidélité</b>
+                <span class="o-price" data-i18n-html="ord.md.price">1 200 TL <small>+ TVA / an (1 440 TL au total)</small></span>
+                <small data-i18n="ord.md.desc">Carte de fidélité numérique, écran de caisse, panneau, support offert</small>
+              </span>
+            </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="paket">
+              <span class="o-pack-in">
+                <b data-i18n="bd.name">Pack Menu QR + Fidélité</b>
+                <span class="o-price" data-i18n-html="ord.bd.price">2 300 TL <small>+ TVA / an (2 760 TL au total)</small></span>
+                <small data-i18n="ord.bd.desc">Les deux ensemble, support offert</small>
+                <span class="o-pack-tag" data-i18n="ord.bd.tag">Économie de 350 TL + TVA</span>
+              </span>
+            </label>
           </div>
+          <p class="o-note" data-i18n-html="ord.monthly">Pour payer au mois (Menu QR 160 TL, Fidélité 160 TL, les deux 280 TL + TVA), <a href="https://wa.me/905333181555" target="_blank" rel="noopener">écrivez-nous sur WhatsApp</a> ; cette page n’encaisse que l’annuel.</p>
         </fieldset>
 
         <!-- 2. Proje -->
@@ -176,11 +194,41 @@
             <p class="o-note" data-i18n="ord.f.domain.note">Le prix du nom de domaine est calculé à partir du tarif actuel de Cloudflare, chez qui nous l’enregistrons, converti en TL et ajouté au total de votre commande. Si le prix est élevé, essayez un autre nom ou une autre extension (comme .com ou .net) ; ce sera peut-être moins cher. Si le nom de domaine n’est pas renouvelé à la fin de la durée choisie, votre site sera mis hors ligne ; nous vous préviendrons avant l’expiration.</p>
           </div>
 
-          <div class="o-qr" data-for="qr" hidden>
+          <div class="o-qr" data-for="qr paket mudavim" hidden>
             <label class="o-field"><span data-i18n-html="ord.f.menuaddr">Adresse du menu <em>(facultatif)</em></span>
               <span class="o-prefix"><i>qr.fmjapps.com/</i><input name="menuAdres" maxlength="40" placeholder="votreentreprise" autocapitalize="off" spellcheck="false" data-i18n-ph="ord.f.menuaddr.ph"></span>
             </label>
             <p class="o-note" data-i18n="ord.f.menuaddr.note">Votre menu est publié à cette adresse ; si vous la laissez vide, nous en choisirons une d’après le nom de votre entreprise.</p>
+          </div>
+
+          <!-- QR Menü eki: 3D model ve artırılmış gerçeklik (fiyat ve koşullar: mesafeli satış sözleşmesi madde 03-06).
+               Varsayılan kapalı; açılınca ürün sayısı, fotoğraf seçeneği ve fiyat görünür. -->
+          <div class="o-ek" data-for="qr paket" hidden>
+            <label class="o-addon">
+              <input type="checkbox" name="ek3d" id="ek3d">
+              <span class="o-addon-in">
+                <span class="o-switch" aria-hidden="true"></span>
+                <span class="o-addon-txt">
+                  <b data-i18n-html="ord.ek.t">Ajouter un modèle 3D et la réalité augmentée <i class="o-new">Nouveau</i> <em>en option</em></b>
+                  <small data-i18n="ord.ek.d">+140 TL + TVA par produit et par an. Le client fait pivoter le produit en 3D, voit ses dimensions et, sur les téléphones compatibles, le voit en taille réelle sur la table.</small>
+                </span>
+              </span>
+            </label>
+
+            <div class="o-3d" data-ek="3d" hidden>
+              <label class="o-field"><span data-i18n="ord.ek.q">Pour combien de produits devons-nous préparer un modèle 3D ?</span>
+                <span class="o-qty">
+                  <input name="urun3d" id="urun3d" type="number" inputmode="numeric" min="1" max="200" step="1" placeholder="p. ex. 15" data-i18n-ph="ord.ek.ph">
+                  <i id="urun3dSum">ürün × 140 TL + KDV</i>
+                </span>
+              </label>
+              <div class="o-radios" role="radiogroup" aria-label="Photos" data-i18n-aria="ord.ek.photos">
+                <label class="o-check"><input type="radio" name="foto" value="ben" checked><span data-i18n-html="ord.ek.r1"><b>Je prendrai les photos moi-même.</b> Au moins 5 photos par produit et ses dimensions suffisent ; nous vous expliquerons comment les prendre.</span></label>
+                <label class="o-check"><input type="radio" name="foto" value="cekim"><span data-i18n-html="ord.ek.r2"><b>Je souhaite une séance photo des produits</b> (à Izmir uniquement) : nous venons dans votre établissement pour les photographier, +1 000 TL + TVA, une seule visite.</span></label>
+              </div>
+              <p class="o-domain-res bad" id="cekimRes" aria-live="polite"></p>
+              <p class="o-note" data-i18n-html="ord.ek.note">Nous préparons les modèles et vous les présentons en aperçu ; avec votre accord, nous les ajoutons à votre menu. Essayez un exemple en direct sur votre téléphone : <a href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener">qr.fmjapps.com/fmj-3d-deneme</a></p>
+            </div>
           </div>
 
           <label class="o-field"><span data-i18n-html="ord.f.brief">Présentez-vous en quelques mots <em>(facultatif)</em></span><textarea name="aciklama" rows="3" maxlength="2000" placeholder="Ce que fait votre entreprise, ce que le site doit contenir, les couleurs que vous aimez ou des exemples de sites…" data-i18n-ph="ord.f.brief.ph"></textarea></label>
@@ -232,6 +280,8 @@
           <label class="o-check"><input type="checkbox" name="sozlesme"><span data-i18n-html="ord.c.terms">J’ai lu et j’accepte le <a href="/sozlesmeler/mesafeli-satis/" target="_blank" rel="noopener">contrat de vente à distance</a> ainsi que les <a href="/sozlesmeler/teslimat-iade/" target="_blank" rel="noopener">conditions de livraison et de retour</a>.</span></label>
           <p class="o-note" id="trLegal" data-i18n="ord.c.legaltr" hidden>Le contrat et les informations précontractuelles sont rédigés en turc.</p>
           <label class="o-check" data-for="web"><input type="checkbox" name="alanAdiOnay"><span data-i18n="ord.c.domain">Je souhaite que le nom de domaine soit enregistré à mon nom dès le paiement ; je sais qu’une fois l’enregistrement effectué, mon droit de rétractation s’éteint pour cet élément.</span></label>
+          <label class="o-check" data-ek="3d" hidden><input type="checkbox" name="onay3d"><span data-i18n="ord.c.3d">Je souhaite que les modèles 3D soient préparés et ajoutés à mon menu pendant le délai de rétractation ; je sais que mon droit de rétractation s’éteint pour les modèles mis en ligne.</span></label>
+          <label class="o-check" data-cekim hidden><input type="checkbox" name="cekimOnay"><span data-i18n="ord.c.shoot">Je souhaite que la séance photo des produits ait lieu pendant le délai de rétractation ; je sais qu’une fois la séance réalisée, mon droit de rétractation s’éteint pour cet élément.</span></label>
           <p class="o-note" data-i18n-html="ord.c.privacy">Vos données personnelles sont traitées pour exécuter votre commande et établir la facture : <a href="/privacy/site/" target="_blank" rel="noopener">Politique de confidentialité et notice KVKK</a>. Nous ne recevons jamais vos données de carte ; le paiement s’effectue sur la page d’iyzico.</p>
           <button class="btn primary o-pay" type="submit" id="payBtn"><span data-i18n="ord.c.pay">Confirmer la commande avec obligation de paiement</span> <b aria-hidden="true">→</b></button>
           <img class="o-paylogos" src="/assets/pay/iyzico-band-colored.png" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy" width="429" height="32">
@@ -298,8 +348,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
-<script src="/siparis/siparis.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
+<script src="/siparis/siparis.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

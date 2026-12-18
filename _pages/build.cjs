@@ -70,8 +70,8 @@ function siteNav(lang) {
           <a href="${lang === 'tr' ? '/web-sitesi/' : L + '/website/'}">${x('web.name')}</a>
           <a href="${L}/qr-menu/">${x('home.s.qr')}</a>
           <a href="${homeOf(lang, 'c-otomat')}">${x('home.s.otomat')}</a>
-          <a href="${L}/qr-menu/#fiyat">${x('home.s.3d')}</a>
-          <a href="${homeOf(lang, 'c-mudavim')}">${x('home.s.mudavim')}</a>
+          <a href="${L}/3d-menu/">${x('home.s.3d')}</a>
+          <a href="${L}/mudavim/">${x('home.s.mudavim')}</a>
         </div>
       </div>
       <a href="${appsPath(lang)}">${x('nav.mobile')}</a>
@@ -180,7 +180,7 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${BASE + urlOf(app
 <link rel="icon" href="/assets/favicon-16.png" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/app.css?v=171226v">
+<link rel="stylesheet" href="/app.css?v=181226a">
 <script src="/app.js"></script>
 </head>
 <body style="--acc:${app.acc}${app.acc2 ? ';--acc-2:' + app.acc2 : ''}">
@@ -354,6 +354,8 @@ const TEMPLATES = [
   { id: 'mirus', out: l => l === 'tr' ? '/mirus/' : '/' + l + '/mirus/', meta: 'mirus.meta', og: l => '/assets/og-mirus-' + l + '.jpg' },
   { id: 'about', out: aboutPath, meta: 'about.meta', og: l => '/assets/og-site-' + l + '.jpg' },
   { id: 'qrmenu', out: l => l === 'tr' ? '/qr-menu/' : '/' + l + '/qr-menu/', meta: 'qr.meta', og: l => '/assets/og-qrmenu-' + l + '.jpg' },
+  { id: 'threed', out: l => l === 'tr' ? '/3d-menu/' : '/' + l + '/3d-menu/', meta: 'd3.meta', og: l => '/assets/og-qrmenu-' + l + '.jpg' },
+  { id: 'mudavim', out: l => l === 'tr' ? '/mudavim/' : '/' + l + '/mudavim/', meta: 'md.meta', og: l => '/assets/og-site-' + l + '.jpg' },
   { id: 'web', out: l => l === 'tr' ? '/web-sitesi/' : '/' + l + '/website/', meta: 'web.meta', og: l => '/assets/og-web-' + l + '.jpg' },
   // Sipariş sayfaları dizine girmez (noindex); site haritasına da yazılmaz
   { id: 'order', out: orderPath, meta: 'ord.meta', og: l => '/assets/og-site-' + l + '.jpg', noindex: true },

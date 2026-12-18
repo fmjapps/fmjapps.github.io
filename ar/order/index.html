@@ -34,7 +34,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -83,8 +83,8 @@
           <a href="/ar/website/" data-en-href="/en/website/" data-i18n="web.name">موقع إلكتروني</a>
           <a href="/ar/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">قائمة QR</a>
           <a href="/ar/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">نظام QR للاقتراحات والشكاوى</a>
-          <a href="/ar/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">تصميم القائمة ثلاثي الأبعاد</a>
-          <a href="/ar/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">بطاقة الولاء</a>
+          <a href="/ar/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">تصميم القائمة ثلاثي الأبعاد</a>
+          <a href="/ar/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">بطاقة الولاء</a>
         </div>
       </div>
       <a href="/ar/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">تطبيقات الجوال</a>
@@ -151,7 +151,25 @@
                 <small data-i18n="ord.qr.desc">قائمة رقمية، ولوحة إدارة، وبطاقات QR للطاولات، ودليل استخدام</small>
               </span>
             </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="mudavim">
+              <span class="o-pack-in">
+                <b data-i18n="home.s.mudavim">بطاقة الولاء</b>
+                <span class="o-price" data-i18n-html="ord.md.price">1,200 ليرة <small>+ الضريبة / سنة (الإجمالي 1,440 ليرة)</small></span>
+                <small data-i18n="ord.md.desc">بطاقة ولاء رقمية، شاشة صندوق، لوحة إدارة، حامل هدية</small>
+              </span>
+            </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="paket">
+              <span class="o-pack-in">
+                <b data-i18n="bd.name">باقة قائمة QR + بطاقة الولاء</b>
+                <span class="o-price" data-i18n-html="ord.bd.price">2,300 ليرة <small>+ الضريبة / سنة (الإجمالي 2,760 ليرة)</small></span>
+                <small data-i18n="ord.bd.desc">الاثنان معًا مع حامل هدية</small>
+                <span class="o-pack-tag" data-i18n="ord.bd.tag">توفير 350 ليرة + الضريبة</span>
+              </span>
+            </label>
           </div>
+          <p class="o-note" data-i18n-html="ord.monthly">للدفع الشهري (قائمة QR ‏160 ليرة، بطاقة الولاء 160 ليرة، الاثنان 280 ليرة + الضريبة) <a href="https://wa.me/905333181555" target="_blank" rel="noopener">راسلنا على واتساب</a>؛ هذه الصفحة للدفع السنوي فقط.</p>
         </fieldset>
 
         <!-- 2. Proje -->
@@ -176,11 +194,41 @@
             <p class="o-note" data-i18n="ord.f.domain.note">يُحتسب سعر النطاق وفق السعر الحالي لدى Cloudflare، حيث نسجّله، ثم يُحوَّل إلى TL ويُضاف إلى إجمالي طلبكم. إذا كان السعر مرتفعًا فجرّبوا اسمًا أو امتدادًا آخر (مثل .com أو .net)؛ فقد يكون أرخص. وإذا لم يُجدَّد النطاق في نهاية المدة التي اخترتموها، يتوقف موقعكم عن العمل؛ وسنذكّركم قبل انتهاء المدة.</p>
           </div>
 
-          <div class="o-qr" data-for="qr" hidden>
+          <div class="o-qr" data-for="qr paket mudavim" hidden>
             <label class="o-field"><span data-i18n-html="ord.f.menuaddr">عنوان القائمة <em>(اختياري)</em></span>
               <span class="o-prefix"><i>qr.fmjapps.com/</i><input name="menuAdres" maxlength="40" placeholder="yourbusiness" autocapitalize="off" spellcheck="false" data-i18n-ph="ord.f.menuaddr.ph"></span>
             </label>
             <p class="o-note" data-i18n="ord.f.menuaddr.note">تُنشر قائمتكم على هذا العنوان؛ وإذا تركتموه فارغًا فسنختار عنوانًا بحسب اسم نشاطكم التجاري.</p>
+          </div>
+
+          <!-- QR Menü eki: 3D model ve artırılmış gerçeklik (fiyat ve koşullar: mesafeli satış sözleşmesi madde 03-06).
+               Varsayılan kapalı; açılınca ürün sayısı, fotoğraf seçeneği ve fiyat görünür. -->
+          <div class="o-ek" data-for="qr paket" hidden>
+            <label class="o-addon">
+              <input type="checkbox" name="ek3d" id="ek3d">
+              <span class="o-addon-in">
+                <span class="o-switch" aria-hidden="true"></span>
+                <span class="o-addon-txt">
+                  <b data-i18n-html="ord.ek.t">إضافة نموذج ثلاثي الأبعاد وواقع معزز <i class="o-new">جديد</i> <em>اختياري</em></b>
+                  <small data-i18n="ord.ek.d">+140 ليرة + الضريبة لكل منتج سنويًا. يدير الزبون المنتج ثلاثيًا ويرى مقاساته ويشاهده على الطاولة في الهواتف المدعومة.</small>
+                </span>
+              </span>
+            </label>
+
+            <div class="o-3d" data-ek="3d" hidden>
+              <label class="o-field"><span data-i18n="ord.ek.q">لكم منتجًا نجهّز نموذجًا ثلاثي الأبعاد؟</span>
+                <span class="o-qty">
+                  <input name="urun3d" id="urun3d" type="number" inputmode="numeric" min="1" max="200" step="1" placeholder="مثال: 15" data-i18n-ph="ord.ek.ph">
+                  <i id="urun3dSum">ürün × 140 TL + KDV</i>
+                </span>
+              </label>
+              <div class="o-radios" role="radiogroup" aria-label="الصور" data-i18n-aria="ord.ek.photos">
+                <label class="o-check"><input type="radio" name="foto" value="ben" checked><span data-i18n-html="ord.ek.r1"><b>سألتقط الصور بنفسي.</b> يكفي 5 صور على الأقل لكل منتج مع أبعاده؛ وسنشرح لكم طريقة التصوير.</span></label>
+                <label class="o-check"><input type="radio" name="foto" value="cekim"><span data-i18n-html="ord.ek.r2"><b>أريد جلسة تصوير للمنتجات</b> (في إزمير فقط): نأتي إلى نشاطكم ونصوّر، +1,000 TL + ضريبة القيمة المضافة، لزيارة واحدة.</span></label>
+              </div>
+              <p class="o-domain-res bad" id="cekimRes" aria-live="polite"></p>
+              <p class="o-note" data-i18n-html="ord.ek.note">نجهّز النماذج ونعرضها لكم كمعاينة؛ وبعد موافقتكم نضيفها إلى قائمتكم. جرّبوا مثالًا حيًا على هاتفكم: <a href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener">qr.fmjapps.com/fmj-3d-deneme</a></p>
+            </div>
           </div>
 
           <label class="o-field"><span data-i18n-html="ord.f.brief">أخبرونا باختصار <em>(اختياري)</em></span><textarea name="aciklama" rows="3" maxlength="2000" placeholder="ما نشاطكم، وما الذي ينبغي أن يتضمنه الموقع، والألوان التي تعجبكم أو مواقع تعجبكم كأمثلة…" data-i18n-ph="ord.f.brief.ph"></textarea></label>
@@ -232,6 +280,8 @@
           <label class="o-check"><input type="checkbox" name="sozlesme"><span data-i18n-html="ord.c.terms">قرأتُ <a href="/sozlesmeler/mesafeli-satis/" target="_blank" rel="noopener">عقد البيع عن بُعد</a> و<a href="/sozlesmeler/teslimat-iade/" target="_blank" rel="noopener">شروط التسليم والإرجاع</a> وأوافق عليهما.</span></label>
           <p class="o-note" id="trLegal" data-i18n="ord.c.legaltr" hidden>نصوص الاتفاقيات والمعلومات باللغة التركية.</p>
           <label class="o-check" data-for="web"><input type="checkbox" name="alanAdiOnay"><span data-i18n="ord.c.domain">أرغب في تسجيل اسم النطاق باسمي فور الدفع؛ وأدرك أنه بمجرد التسجيل ينتهي حقي في العدول عن هذا البند.</span></label>
+          <label class="o-check" data-ek="3d" hidden><input type="checkbox" name="onay3d"><span data-i18n="ord.c.3d">أرغب في تجهيز النماذج ثلاثية الأبعاد وإضافتها إلى قائمتي خلال مدة العدول؛ وأدرك أن حقي في العدول ينتهي بالنسبة إلى النماذج التي نُشرت.</span></label>
+          <label class="o-check" data-cekim hidden><input type="checkbox" name="cekimOnay"><span data-i18n="ord.c.shoot">أرغب في إجراء جلسة تصوير المنتجات خلال مدة العدول؛ وأدرك أنه بمجرد إجراء التصوير ينتهي حقي في العدول عن هذا البند.</span></label>
           <p class="o-note" data-i18n-html="ord.c.privacy">تُعالَج بياناتكم الشخصية لتنفيذ طلبكم وإصدار الفاتورة: <a href="/privacy/site/" target="_blank" rel="noopener">إشعار الخصوصية وKVKK</a>. لا نطّلع على بيانات بطاقتكم إطلاقًا؛ ويتم الدفع على صفحة iyzico.</p>
           <button class="btn primary o-pay" type="submit" id="payBtn"><span data-i18n="ord.c.pay">تأكيد الطلب مع الالتزام بالدفع</span> <b aria-hidden="true">→</b></button>
           <img class="o-paylogos" src="/assets/pay/iyzico-band-colored.png" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy" width="429" height="32">
@@ -298,8 +348,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
-<script src="/siparis/siparis.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
+<script src="/siparis/siparis.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>

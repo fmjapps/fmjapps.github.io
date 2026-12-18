@@ -34,7 +34,7 @@
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/site.css?v=171226v">
+<link rel="stylesheet" href="/site.css?v=181226a">
 <script>
   // Tema ve dil, sayfa çizilmeden önce seçilir (yanıp sönmesin diye)
   (function () {
@@ -83,8 +83,8 @@
           <a href="/id/website/" data-en-href="/en/website/" data-i18n="web.name">Situs Web</a>
           <a href="/id/qr-menu/" data-en-href="/en/qr-menu/" data-i18n="home.s.qr">Menu QR</a>
           <a href="/id/#c-otomat" data-en-href="/en/#c-otomat" data-i18n="home.s.otomat">Sistem QR Saran &amp; Keluhan</a>
-          <a href="/id/qr-menu/#fiyat" data-en-href="/en/qr-menu/#fiyat" data-i18n="home.s.3d">Pemodelan Menu 3D</a>
-          <a href="/id/#c-mudavim" data-en-href="/en/#c-mudavim" data-i18n="home.s.mudavim">Kartu Loyalitas</a>
+          <a href="/id/3d-menu/" data-en-href="/en/3d-menu/" data-i18n="home.s.3d">Pemodelan Menu 3D</a>
+          <a href="/id/mudavim/" data-en-href="/en/mudavim/" data-i18n="home.s.mudavim">Kartu Loyalitas</a>
         </div>
       </div>
       <a href="/id/apps/" data-en-href="/en/apps/" data-i18n="nav.mobile">Aplikasi seluler</a>
@@ -151,7 +151,25 @@
                 <small data-i18n="ord.qr.desc">Menu digital, panel admin, kartu QR untuk meja, panduan penggunaan</small>
               </span>
             </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="mudavim">
+              <span class="o-pack-in">
+                <b data-i18n="home.s.mudavim">Kartu Loyalitas</b>
+                <span class="o-price" data-i18n-html="ord.md.price">1.200 TL <small>+ PPN / tahun (total 1.440 TL)</small></span>
+                <small data-i18n="ord.md.desc">Kartu loyalitas digital, layar kasir, panel, stan gratis</small>
+              </span>
+            </label>
+            <label class="o-pack">
+              <input type="radio" name="paket" value="paket">
+              <span class="o-pack-in">
+                <b data-i18n="bd.name">Paket Menu QR + Kartu loyalitas</b>
+                <span class="o-price" data-i18n-html="ord.bd.price">2.300 TL <small>+ PPN / tahun (total 2.760 TL)</small></span>
+                <small data-i18n="ord.bd.desc">Keduanya sekaligus, stan gratis</small>
+                <span class="o-pack-tag" data-i18n="ord.bd.tag">Hemat 350 TL + PPN</span>
+              </span>
+            </label>
           </div>
+          <p class="o-note" data-i18n-html="ord.monthly">Untuk bayar bulanan (Menu QR 160 TL, Kartu loyalitas 160 TL, keduanya 280 TL + PPN) <a href="https://wa.me/905333181555" target="_blank" rel="noopener">hubungi via WhatsApp</a>; halaman ini hanya untuk tahunan.</p>
         </fieldset>
 
         <!-- 2. Proje -->
@@ -176,11 +194,41 @@
             <p class="o-note" data-i18n="ord.f.domain.note">Harga domain dihitung dari harga terbaru Cloudflare, tempat kami mendaftarkannya, lalu dikonversi ke TL dan ditambahkan ke total pesanan. Jika harganya tinggi, coba nama atau ekstensi lain (seperti .com atau .net); mungkin lebih murah. Jika domain tidak diperpanjang di akhir masa yang Anda pilih, situs Anda akan offline; kami akan mengingatkan Anda sebelum masa berlaku habis.</p>
           </div>
 
-          <div class="o-qr" data-for="qr" hidden>
+          <div class="o-qr" data-for="qr paket mudavim" hidden>
             <label class="o-field"><span data-i18n-html="ord.f.menuaddr">Alamat menu <em>(opsional)</em></span>
               <span class="o-prefix"><i>qr.fmjapps.com/</i><input name="menuAdres" maxlength="40" placeholder="bisnisanda" autocapitalize="off" spellcheck="false" data-i18n-ph="ord.f.menuaddr.ph"></span>
             </label>
             <p class="o-note" data-i18n="ord.f.menuaddr.note">Menu Anda diterbitkan di alamat ini; jika dikosongkan, kami yang menentukan berdasarkan nama bisnis Anda.</p>
+          </div>
+
+          <!-- QR Menü eki: 3D model ve artırılmış gerçeklik (fiyat ve koşullar: mesafeli satış sözleşmesi madde 03-06).
+               Varsayılan kapalı; açılınca ürün sayısı, fotoğraf seçeneği ve fiyat görünür. -->
+          <div class="o-ek" data-for="qr paket" hidden>
+            <label class="o-addon">
+              <input type="checkbox" name="ek3d" id="ek3d">
+              <span class="o-addon-in">
+                <span class="o-switch" aria-hidden="true"></span>
+                <span class="o-addon-txt">
+                  <b data-i18n-html="ord.ek.t">Tambahkan model 3D dan augmented reality <i class="o-new">Baru</i> <em>opsional</em></b>
+                  <small data-i18n="ord.ek.d">+140 TL + PPN per produk per tahun. Pelanggan memutar produk 3D, melihat ukurannya, dan di ponsel yang mendukung melihatnya di meja.</small>
+                </span>
+              </span>
+            </label>
+
+            <div class="o-3d" data-ek="3d" hidden>
+              <label class="o-field"><span data-i18n="ord.ek.q">Untuk berapa produk model 3D perlu dibuat?</span>
+                <span class="o-qty">
+                  <input name="urun3d" id="urun3d" type="number" inputmode="numeric" min="1" max="200" step="1" placeholder="mis. 15" data-i18n-ph="ord.ek.ph">
+                  <i id="urun3dSum">ürün × 140 TL + KDV</i>
+                </span>
+              </label>
+              <div class="o-radios" role="radiogroup" aria-label="Foto" data-i18n-aria="ord.ek.photos">
+                <label class="o-check"><input type="radio" name="foto" value="ben" checked><span data-i18n-html="ord.ek.r1"><b>Saya akan memotret sendiri.</b> Cukup minimal 5 foto per produk beserta ukurannya; kami akan menjelaskan cara memotretnya.</span></label>
+                <label class="o-check"><input type="radio" name="foto" value="cekim"><span data-i18n-html="ord.ek.r2"><b>Saya ingin jasa pemotretan produk</b> (hanya di Izmir): kami datang ke bisnis Anda untuk memotret, +1.000 TL + PPN, satu kali kunjungan.</span></label>
+              </div>
+              <p class="o-domain-res bad" id="cekimRes" aria-live="polite"></p>
+              <p class="o-note" data-i18n-html="ord.ek.note">Kami menyiapkan model dan menampilkannya sebagai pratinjau; setelah Anda setujui, kami menambahkannya ke menu Anda. Coba contoh langsung di ponsel Anda: <a href="https://qr.fmjapps.com/fmj-3d-deneme" target="_blank" rel="noopener">qr.fmjapps.com/fmj-3d-deneme</a></p>
+            </div>
           </div>
 
           <label class="o-field"><span data-i18n-html="ord.f.brief">Ceritakan singkat <em>(opsional)</em></span><textarea name="aciklama" rows="3" maxlength="2000" placeholder="Bisnis Anda bergerak di bidang apa, apa yang perlu ada di situs, warna favorit atau contoh situs…" data-i18n-ph="ord.f.brief.ph"></textarea></label>
@@ -232,6 +280,8 @@
           <label class="o-check"><input type="checkbox" name="sozlesme"><span data-i18n-html="ord.c.terms">Saya telah membaca dan menyetujui <a href="/sozlesmeler/mesafeli-satis/" target="_blank" rel="noopener">perjanjian penjualan jarak jauh</a> serta <a href="/sozlesmeler/teslimat-iade/" target="_blank" rel="noopener">ketentuan pengiriman dan pengembalian</a>.</span></label>
           <p class="o-note" id="trLegal" data-i18n="ord.c.legaltr" hidden>Teks perjanjian dan informasi tersedia dalam bahasa Turki.</p>
           <label class="o-check" data-for="web"><input type="checkbox" name="alanAdiOnay"><span data-i18n="ord.c.domain">Saya ingin nama domain didaftarkan atas nama saya segera setelah pembayaran; saya memahami bahwa setelah didaftarkan, hak pembatalan saya untuk item ini berakhir.</span></label>
+          <label class="o-check" data-ek="3d" hidden><input type="checkbox" name="onay3d"><span data-i18n="ord.c.3d">Saya ingin model 3D disiapkan dan ditambahkan ke menu saya selama masa pembatalan; saya memahami bahwa hak pembatalan saya berakhir untuk model yang sudah dipublikasikan.</span></label>
+          <label class="o-check" data-cekim hidden><input type="checkbox" name="cekimOnay"><span data-i18n="ord.c.shoot">Saya ingin pemotretan produk dilakukan selama masa pembatalan; saya memahami bahwa setelah pemotretan dilakukan, hak pembatalan saya untuk item ini berakhir.</span></label>
           <p class="o-note" data-i18n-html="ord.c.privacy">Data pribadi Anda diproses untuk memenuhi pesanan dan menerbitkan faktur: <a href="/privacy/site/" target="_blank" rel="noopener">Pemberitahuan Privasi dan KVKK</a>. Data kartu Anda tidak pernah sampai ke kami; pembayaran dilakukan di halaman iyzico.</p>
           <button class="btn primary o-pay" type="submit" id="payBtn"><span data-i18n="ord.c.pay">Konfirmasi pesanan dengan kewajiban membayar</span> <b aria-hidden="true">→</b></button>
           <img class="o-paylogos" src="/assets/pay/iyzico-band-colored.png" alt="iyzico ile Öde, Mastercard, Visa, American Express, Troy" width="429" height="32">
@@ -298,8 +348,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="/site.js?v=171226v" defer></script>
-<script src="/siparis/siparis.js?v=171226v" defer></script>
+<script src="/site.js?v=181226a" defer></script>
+<script src="/siparis/siparis.js?v=181226a" defer></script>
 <script src="https://mirus.fmjapps.com/widget.js" data-mirus="zYmfgbxrnjYCWGAk" data-color="#FF4F2E" async></script>
 <script src="/mirus-tema.js" defer></script>
 </body>
