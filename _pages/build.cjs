@@ -69,7 +69,7 @@ function siteNav(lang) {
           <a href="${L}/mirus/">Mirus</a>
           <a href="${lang === 'tr' ? '/web-sitesi/' : L + '/website/'}">${x('web.name')}</a>
           <a href="${L}/qr-menu/">${x('home.s.qr')}</a>
-          <a href="${homeOf(lang, 'c-otomat')}">${x('home.s.otomat')}</a>
+          <a href="${L}/oneri-sikayet/">${x('home.s.otomat')}</a>
           <a href="${L}/3d-menu/">${x('home.s.3d')}</a>
           <a href="${L}/mudavim/">${x('home.s.mudavim')}</a>
         </div>
@@ -355,6 +355,7 @@ const TEMPLATES = [
   { id: 'about', out: aboutPath, meta: 'about.meta', og: l => '/assets/og-site-' + l + '.jpg' },
   { id: 'qrmenu', out: l => l === 'tr' ? '/qr-menu/' : '/' + l + '/qr-menu/', meta: 'qr.meta', og: l => '/assets/og-qrmenu-' + l + '.jpg' },
   { id: 'threed', out: l => l === 'tr' ? '/3d-menu/' : '/' + l + '/3d-menu/', meta: 'd3.meta', og: l => '/assets/og-qrmenu-' + l + '.jpg' },
+  { id: 'feedback', out: l => l === 'tr' ? '/oneri-sikayet/' : '/' + l + '/oneri-sikayet/', meta: 'fb.meta', og: l => '/assets/og-site-' + l + '.jpg' },
   { id: 'mudavim', out: l => l === 'tr' ? '/mudavim/' : '/' + l + '/mudavim/', meta: 'md.meta', og: l => '/assets/og-site-' + l + '.jpg' },
   { id: 'web', out: l => l === 'tr' ? '/web-sitesi/' : '/' + l + '/website/', meta: 'web.meta', og: l => '/assets/og-web-' + l + '.jpg' },
   // Sipariş sayfaları dizine girmez (noindex); site haritasına da yazılmaz
