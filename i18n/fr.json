@@ -934,9 +934,9 @@
  "home.f.qr1": "Mise à jour en quelques secondes",
  "home.f.qr2": "Modèles de design prêts à l’emploi",
  "home.f.qr3": "Plus de frais d’impression récurrents",
- "home.f.otomat1": "Une étiquette QR pour chaque point",
+ "home.f.otomat1": "Une étiquette QR pour chaque distributeur",
  "home.f.otomat2": "Brouillon WhatsApp ou e-mail",
- "home.f.otomat3": "Machines, tables, salles, appareils",
+ "home.f.otomat3": "Guide des moyens de paiement",
  "home.live": "Exemple en direct",
  "home.f.3d1": "Vue 3D sur le téléphone",
  "home.f.3d2": "Taille réelle sur la table",
@@ -1153,5 +1153,6 @@
  "fb.a2": "Sur votre numéro WhatsApp ou votre adresse e-mail. La personne envoie depuis sa propre application ; aucun panneau à surveiller.",
  "fb.q3": "Je n’ai pas de distributeurs. Puis-je l’utiliser ?",
  "fb.a3": "Oui. Il s’adapte aux tables, chambres, boutiques, ascenseurs ou tout autre point.",
- "fb.cta": "Rassemblons les signalements"
+ "fb.cta": "Rassemblons les signalements",
+ "fb.card3": "Machines, tables, salles, appareils"
 }

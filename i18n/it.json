@@ -934,9 +934,9 @@
  "home.f.qr1": "Aggiornamenti in pochi secondi",
  "home.f.qr2": "Modelli grafici già pronti",
  "home.f.qr3": "Nessun costo di stampa ricorrente",
- "home.f.otomat1": "Un’etichetta QR per ogni punto",
+ "home.f.otomat1": "Un'etichetta QR per ogni distributore",
  "home.f.otomat2": "Bozza WhatsApp o e-mail",
- "home.f.otomat3": "Macchine, tavoli, stanze, apparecchi",
+ "home.f.otomat3": "Guida ai metodi di pagamento",
  "home.live": "Esempio dal vivo",
  "home.f.3d1": "Vista 3D sul telefono",
  "home.f.3d2": "Grandezza naturale sul tavolo",
@@ -1153,5 +1153,6 @@
  "fb.a2": "Al tuo numero WhatsApp o indirizzo e-mail. La persona invia dalla propria app; non c’è un pannello separato da controllare.",
  "fb.q3": "Non ho distributori. Posso usarlo lo stesso?",
  "fb.a3": "Sì. Si adatta a tavoli, camere, negozi, ascensori o qualsiasi punto.",
- "fb.cta": "Raccogliamo le segnalazioni"
+ "fb.cta": "Raccogliamo le segnalazioni",
+ "fb.card3": "Macchine, tavoli, stanze, apparecchi"
 }

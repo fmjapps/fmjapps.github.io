@@ -934,9 +934,9 @@
  "home.f.qr1": "Updates in seconds",
  "home.f.qr2": "Ready-made design templates",
  "home.f.qr3": "No ongoing printing costs",
- "home.f.otomat1": "A QR label for every spot",
+ "home.f.otomat1": "A QR label for each machine",
  "home.f.otomat2": "WhatsApp or email draft",
- "home.f.otomat3": "Machines, tables, rooms, equipment",
+ "home.f.otomat3": "Payment method guide",
  "home.live": "Live example",
  "home.f.3d1": "3D view on the phone",
  "home.f.3d2": "Real size on the table",
@@ -1153,5 +1153,6 @@
  "fb.a2": "To your WhatsApp number or email address. The person sends it from their own app; there is no separate panel to watch.",
  "fb.q3": "I don't have vending machines. Can I still use it?",
  "fb.a3": "Yes. It adapts to tables, rooms, shops, lifts or any other spot.",
- "fb.cta": "Let's bring your feedback together"
+ "fb.cta": "Let's bring your feedback together",
+ "fb.card3": "Machines, tables, rooms, equipment"
 }

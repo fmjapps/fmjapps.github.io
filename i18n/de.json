@@ -934,9 +934,9 @@
  "home.f.qr1": "Aktualisierung in Sekunden",
  "home.f.qr2": "Fertige Designvorlagen",
  "home.f.qr3": "Keine laufenden Druckkosten",
- "home.f.otomat1": "Ein QR-Etikett für jeden Ort",
+ "home.f.otomat1": "Eigenes QR-Etikett je Automat",
  "home.f.otomat2": "Entwurf für WhatsApp oder E-Mail",
- "home.f.otomat3": "Automaten, Tische, Räume, Geräte",
+ "home.f.otomat3": "Anleitung zu Zahlungsarten",
  "home.live": "Live-Beispiel",
  "home.f.3d1": "3D-Ansicht auf dem Smartphone",
  "home.f.3d2": "Originalgröße auf dem Tisch",
@@ -1153,5 +1153,6 @@
  "fb.a2": "An Ihre WhatsApp-Nummer oder E-Mail-Adresse. Gesendet wird aus der eigenen App der Person; Sie müssen kein Extra-Panel prüfen.",
  "fb.q3": "Ich habe keine Automaten. Kann ich es trotzdem nutzen?",
  "fb.a3": "Ja. Es passt zu Tischen, Zimmern, Läden, Aufzügen oder jedem anderen Ort.",
- "fb.cta": "Bündeln wir Ihre Meldungen"
+ "fb.cta": "Bündeln wir Ihre Meldungen",
+ "fb.card3": "Automaten, Tische, Räume, Geräte"
 }

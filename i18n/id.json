@@ -934,9 +934,9 @@
  "home.f.qr1": "Pembaruan dalam hitungan detik",
  "home.f.qr2": "Templat desain siap pakai",
  "home.f.qr3": "Tanpa biaya cetak berulang",
- "home.f.otomat1": "Label QR untuk setiap titik",
+ "home.f.otomat1": "Label QR khusus tiap mesin",
  "home.f.otomat2": "Draf WhatsApp atau email",
- "home.f.otomat3": "Mesin, meja, ruangan, peralatan",
+ "home.f.otomat3": "Panduan metode pembayaran",
  "home.live": "Contoh langsung",
  "home.f.3d1": "Tampilan 3D di ponsel",
  "home.f.3d2": "Ukuran asli di atas meja",
@@ -1153,5 +1153,6 @@
  "fb.a2": "Ke nomor WhatsApp atau alamat email Anda. Orang mengirim dari aplikasinya sendiri; tidak ada panel terpisah yang perlu dipantau.",
  "fb.q3": "Saya tidak punya mesin penjual. Bisa tetap memakai?",
  "fb.a3": "Bisa. Cocok untuk meja, kamar, toko, lift, atau titik lainnya.",
- "fb.cta": "Mari kumpulkan laporan Anda"
+ "fb.cta": "Mari kumpulkan laporan Anda",
+ "fb.card3": "Mesin, meja, ruangan, peralatan"
 }

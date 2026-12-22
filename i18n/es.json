@@ -934,9 +934,9 @@
  "home.f.qr1": "Actualización en segundos",
  "home.f.qr2": "Plantillas de diseño listas",
  "home.f.qr3": "Sin gastos continuos de impresión",
- "home.f.otomat1": "Etiqueta QR para cada punto",
+ "home.f.otomat1": "Etiqueta QR propia para cada máquina",
  "home.f.otomat2": "Borrador de WhatsApp o correo",
- "home.f.otomat3": "Máquinas, mesas, salas, equipos",
+ "home.f.otomat3": "Guía de métodos de pago",
  "home.live": "Ejemplo en vivo",
  "home.f.3d1": "Vista 3D en el teléfono",
  "home.f.3d2": "Tamaño real sobre la mesa",
@@ -1153,5 +1153,6 @@
  "fb.a2": "A su número de WhatsApp o a su correo. La persona envía desde su propia app; no hay un panel aparte que vigilar.",
  "fb.q3": "No tengo máquinas expendedoras. ¿Puedo usarlo?",
  "fb.a3": "Sí. Se adapta a mesas, habitaciones, tiendas, ascensores o cualquier punto.",
- "fb.cta": "Reunamos las opiniones"
+ "fb.cta": "Reunamos las opiniones",
+ "fb.card3": "Máquinas, mesas, salas, equipos"
 }
