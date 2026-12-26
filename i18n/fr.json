@@ -952,7 +952,7 @@
  "home.ref.n2": "distributeurs",
  "home.ref.n3": "langues sur le site",
  "home.ref.menu": "Voir le menu →",
- "home.app.h": "Nous avons aussi nos propres applications",
+ "home.app.h": "Les applications mobiles de FMJ Apps",
  "home.app.kayip": "Trouvez le propriétaire, démasquez l’imposteur.",
  "home.app.koleksiyoncu": "Repérez les faux dans une boutique d’antiquités.",
  "home.app.prizma": "Guidez le rayon jusqu’à la cible avec des miroirs.",
@@ -979,7 +979,7 @@
  "home.t.meta": "Approuvé par Meta",
  "home.t.google": "Google Cloud",
  "home.t.play": "5 applis sur Google Play",
- "home.lede2": "Nous concevons le logiciel adapté à votre activité, l’installons et le livrons prêt à l’emploi. Nous vous aidons à toucher vos clients plus vite et à travailler simplement.",
+ "home.lede2": "Chez FMJ Apps, nous concevons le logiciel adapté à votre activité, l’installons et le livrons prêt à l’emploi. Nous vous aidons à toucher vos clients plus vite et à travailler simplement.",
  "home.explore": "Voir les solutions",
  "home.chip.mirus": "Rendez-vous ajouté à l’agenda",
  "home.chip.web": "Hébergement gratuit",
@@ -1154,5 +1154,6 @@
  "fb.q3": "Je n’ai pas de distributeurs. Puis-je l’utiliser ?",
  "fb.a3": "Oui. Il s’adapte aux tables, chambres, boutiques, ascenseurs ou tout autre point.",
  "fb.cta": "Rassemblons les signalements",
- "fb.card3": "Machines, tables, salles, appareils"
+ "fb.card3": "Machines, tables, salles, appareils",
+ "panel.link": "Cliquez ici pour recevoir le lien de votre espace"
 }

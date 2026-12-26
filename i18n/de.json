@@ -952,7 +952,7 @@
  "home.ref.n2": "Automaten",
  "home.ref.n3": "Website-Sprachen",
  "home.ref.menu": "Zur Speisekarte →",
- "home.app.h": "Wir haben auch eigene Apps",
+ "home.app.h": "Die mobilen Apps von FMJ Apps",
  "home.app.kayip": "Finden Sie den Besitzer, entlarven Sie den Betrüger.",
  "home.app.koleksiyoncu": "Spüren Sie Fälschungen im Antiquitätenladen auf.",
  "home.app.prizma": "Lenken Sie den Strahl mit Spiegeln ins Ziel.",
@@ -979,7 +979,7 @@
  "home.t.meta": "Von Meta geprüft",
  "home.t.google": "Google Cloud",
  "home.t.play": "5 Apps bei Google Play",
- "home.lede2": "Wir entwickeln Software, die zu Ihrem Betrieb passt, richten sie ein und übergeben sie startklar. So erreichen Sie Kunden schneller und arbeiten einfacher.",
+ "home.lede2": "Wir von FMJ Apps entwickeln Software, die zu Ihrem Betrieb passt, richten sie ein und übergeben sie startklar. So erreichen Sie Kunden schneller und arbeiten einfacher.",
  "home.explore": "Lösungen ansehen",
  "home.chip.mirus": "Termin im Kalender",
  "home.chip.web": "Kostenloses Hosting",
@@ -1154,5 +1154,6 @@
  "fb.q3": "Ich habe keine Automaten. Kann ich es trotzdem nutzen?",
  "fb.a3": "Ja. Es passt zu Tischen, Zimmern, Läden, Aufzügen oder jedem anderen Ort.",
  "fb.cta": "Bündeln wir Ihre Meldungen",
- "fb.card3": "Automaten, Tische, Räume, Geräte"
+ "fb.card3": "Automaten, Tische, Räume, Geräte",
+ "panel.link": "Hier klicken und Panel-Link anfordern"
 }

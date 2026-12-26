@@ -952,7 +952,7 @@
  "home.ref.n2": "distributori",
  "home.ref.n3": "lingue del sito",
  "home.ref.menu": "Vedi il menu →",
- "home.app.h": "Abbiamo anche le nostre app",
+ "home.app.h": "Le app mobili di FMJ Apps",
  "home.app.kayip": "Trova il proprietario, smaschera l'impostore.",
  "home.app.koleksiyoncu": "Scova i falsi in un negozio di antiquariato.",
  "home.app.prizma": "Guida il raggio al bersaglio con gli specchi.",
@@ -979,7 +979,7 @@
  "home.t.meta": "Approvato da Meta",
  "home.t.google": "Google Cloud",
  "home.t.play": "5 app su Google Play",
- "home.lede2": "Progettiamo il software adatto alla vostra attività, lo installiamo e lo consegniamo pronto all’uso. Vi aiutiamo a raggiungere prima i clienti e a lavorare con semplicità.",
+ "home.lede2": "Noi di FMJ Apps progettiamo il software adatto alla vostra attività, lo installiamo e lo consegniamo pronto all’uso. Vi aiutiamo a raggiungere prima i clienti e a lavorare con semplicità.",
  "home.explore": "Scopri le soluzioni",
  "home.chip.mirus": "Appuntamento in calendario",
  "home.chip.web": "Hosting gratuito",
@@ -1154,5 +1154,6 @@
  "fb.q3": "Non ho distributori. Posso usarlo lo stesso?",
  "fb.a3": "Sì. Si adatta a tavoli, camere, negozi, ascensori o qualsiasi punto.",
  "fb.cta": "Raccogliamo le segnalazioni",
- "fb.card3": "Macchine, tavoli, stanze, apparecchi"
+ "fb.card3": "Macchine, tavoli, stanze, apparecchi",
+ "panel.link": "Clicchi qui per ricevere il link del pannello"
 }

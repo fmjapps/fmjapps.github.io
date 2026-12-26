@@ -952,7 +952,7 @@
  "home.ref.n2": "台售货机",
  "home.ref.n3": "种语言的网站",
  "home.ref.menu": "查看菜单 →",
- "home.app.h": "我们也有自研应用",
+ "home.app.h": "FMJ Apps 的移动应用",
  "home.app.kayip": "找到失主，识破冒领者。",
  "home.app.koleksiyoncu": "在古董店里辨别赝品。",
  "home.app.prizma": "用镜子把光束引向目标。",
@@ -979,7 +979,7 @@
  "home.t.meta": "Meta 审核通过",
  "home.t.google": "Google Cloud",
  "home.t.play": "Google Play 上有 5 款应用",
- "home.lede2": "我们按您的业务设计软件，完成部署并交付即用。帮助您更快触达顾客，更轻松地打理生意。",
+ "home.lede2": "FMJ Apps 按您的业务设计软件，完成部署并交付即用。帮助您更快触达顾客，更轻松地打理生意。",
  "home.explore": "查看解决方案",
  "home.chip.mirus": "预约已写入日历",
  "home.chip.web": "免费托管",
@@ -1154,5 +1154,6 @@
  "fb.q3": "我没有售货机，也能用吗？",
  "fb.a3": "可以。适用于餐桌、客房、商店、电梯或任何点位。",
  "fb.cta": "让反馈汇总到一处",
- "fb.card3": "机器、餐桌、房间、设备"
+ "fb.card3": "机器、餐桌、房间、设备",
+ "panel.link": "点击获取您的后台链接"
 }

@@ -952,7 +952,7 @@
  "home.ref.n2": "vending machines",
  "home.ref.n3": "site languages",
  "home.ref.menu": "See the menu →",
- "home.app.h": "We have our own apps too",
+ "home.app.h": "FMJ Apps mobile apps",
  "home.app.kayip": "Find the owner, catch the impostor.",
  "home.app.koleksiyoncu": "Spot the fakes in an antique shop.",
  "home.app.prizma": "Guide the beam to the target with mirrors.",
@@ -979,7 +979,7 @@
  "home.t.meta": "Meta-approved",
  "home.t.google": "Google Cloud",
  "home.t.play": "5 apps on Google Play",
- "home.lede2": "We design software that fits your business, set it up and hand it over ready to use. We help you reach customers faster and run your work with ease.",
+ "home.lede2": "At FMJ Apps, we design software that fits your business, set it up and hand it over ready to use. We help you reach customers faster and run your work with ease.",
  "home.explore": "See our solutions",
  "home.chip.mirus": "Appointment added to calendar",
  "home.chip.web": "Free hosting",
@@ -1154,5 +1154,6 @@
  "fb.q3": "I don't have vending machines. Can I still use it?",
  "fb.a3": "Yes. It adapts to tables, rooms, shops, lifts or any other spot.",
  "fb.cta": "Let's bring your feedback together",
- "fb.card3": "Machines, tables, rooms, equipment"
+ "fb.card3": "Machines, tables, rooms, equipment",
+ "panel.link": "Click here to get your panel link"
 }

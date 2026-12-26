@@ -2229,3 +2229,5 @@ body:has(.mobile-menu:not([hidden])) > div:last-child { visibility: hidden; }
   .x-card { padding: 14px; gap: 14px; }
   .x-card img { width: 68px; }
 }
+
+.qr-login a { display: inline-block; }

@@ -189,7 +189,7 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${BASE + urlOf(app
 <header class="nav">
   <div class="nav-in">
     <a class="brand" href="${homeOf(lang)}" aria-label="FMJ Apps">
-      <img class="logo on-light" src="/assets/brand/logo.svg" alt="" width="196" height="36"><img class="logo on-dark" src="/assets/brand/logo-koyu-zemin.svg" alt="" width="196" height="36"><span class="brand-tag">${esc(t.slogan)}</span>
+      <img class="logo on-light" src="/assets/brand/logo.svg" alt="FMJ Apps" width="196" height="36"><img class="logo on-dark" src="/assets/brand/logo-koyu-zemin.svg" alt="" width="196" height="36"><span class="brand-tag">${esc(t.slogan)}</span>
     </a>
     <nav class="links" aria-label="FMJ Apps">${siteNav(lang)}</nav>
     <div class="tools">
@@ -304,7 +304,7 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${BASE + urlOf(app
   </section>
   <footer class="foot">
     <div class="wrap foot-in">
-      <div class="foot-brand"><span class="foot-logo"><img class="logo on-light" src="/assets/brand/logo.svg" alt="" width="164" height="30"><img class="logo on-dark" src="/assets/brand/logo-koyu-zemin.svg" alt="" width="164" height="30"></span><span>${esc(t.slogan)}</span></div>
+      <div class="foot-brand"><span class="foot-logo"><img class="logo on-light" src="/assets/brand/logo.svg" alt="FMJ Apps" width="164" height="30"><img class="logo on-dark" src="/assets/brand/logo-koyu-zemin.svg" alt="" width="164" height="30"></span><span>${esc(t.slogan)}</span></div>
       <div class="foot-col">
         <span class="foot-h">${esc(t.footPrivacy)}</span>
         ${PRIVACY.map(([id, href]) => `<a href="${href}">${esc(APPS.find(a => a.id === id).text[lang].short)}</a>`).join('\n        ')}
@@ -444,7 +444,7 @@ function homePage(tpl, src, lang) {
   h = h.replace(/(<meta property="og:url" content=")[^"]*(")/, (m, a, b) => a + url + b);
   h = h.replace(/(<link rel="canonical" href=")[^"]*(")/, (m, a, b) => a + url + b);
   // Yapılandırılmış verideki Türkçe sayfa ve hizmet adları o dildeki karşılığıyla değişir
-  const LD_NAMES = { 'QR Menü': 'qr.name', 'Web Sitesi': 'web.name', 'Hakkımızda': 'nav.about', 'Hakkımızda · FMJ Apps': 'about.meta.title' };
+  const LD_NAMES = { 'QR Menü': 'qr.name', 'Öneri ve Şikâyet QR Sistemi': 'home.s.otomat', '3D Menü Modelleme': 'home.s.3d', 'Web Sitesi': 'web.name', 'Hakkımızda': 'nav.about', 'Hakkımızda · FMJ Apps': 'about.meta.title' };
   const ldName = n => LD_NAMES[n] && tx(LD_NAMES[n]) ? tx(LD_NAMES[n]) : n;
   h = ldOf(h, ld => (ld['@graph'] || []).forEach(node => {
     if (typeof node.name === 'string') node.name = ldName(node.name);

@@ -952,7 +952,7 @@
  "home.ref.n2": "máquinas",
  "home.ref.n3": "idiomas no site",
  "home.ref.menu": "Ver o cardápio →",
- "home.app.h": "Também temos nossos próprios apps",
+ "home.app.h": "Os aplicativos da FMJ Apps",
  "home.app.kayip": "Encontre o dono, pegue o impostor.",
  "home.app.koleksiyoncu": "Separe as falsificações em um antiquário.",
  "home.app.prizma": "Leve o raio até o alvo usando espelhos.",
@@ -979,7 +979,7 @@
  "home.t.meta": "Aprovado pela Meta",
  "home.t.google": "Google Cloud",
  "home.t.play": "5 apps no Google Play",
- "home.lede2": "Criamos o software certo para o seu negócio, instalamos e entregamos pronto a usar. Ajudamos a chegar mais depressa aos clientes e a trabalhar com facilidade.",
+ "home.lede2": "Na FMJ Apps, criamos o software certo para o seu negócio, instalamos e entregamos pronto a usar. Ajudamos a chegar mais depressa aos clientes e a trabalhar com facilidade.",
  "home.explore": "Ver soluções",
  "home.chip.mirus": "Marcação adicionada à agenda",
  "home.chip.web": "Alojamento grátis",
@@ -1154,5 +1154,6 @@
  "fb.q3": "Não tenho máquinas de venda. Posso usar?",
  "fb.a3": "Sim. Adapta-se a mesas, quartos, lojas, elevadores ou qualquer outro ponto.",
  "fb.cta": "Vamos reunir os avisos",
- "fb.card3": "Máquinas, mesas, salas, aparelhos"
+ "fb.card3": "Máquinas, mesas, salas, aparelhos",
+ "panel.link": "Clique para receber o link do seu painel"
 }

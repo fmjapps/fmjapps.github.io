@@ -952,7 +952,7 @@
  "home.ref.n2": "mesin penjual",
  "home.ref.n3": "bahasa situs",
  "home.ref.menu": "Lihat menu →",
- "home.app.h": "Kami juga punya aplikasi sendiri",
+ "home.app.h": "Aplikasi seluler FMJ Apps",
  "home.app.kayip": "Temukan pemiliknya, tangkap si penipu.",
  "home.app.koleksiyoncu": "Pilah barang palsu di toko antik.",
  "home.app.prizma": "Arahkan sinar ke sasaran dengan cermin.",
@@ -979,7 +979,7 @@
  "home.t.meta": "Disetujui Meta",
  "home.t.google": "Google Cloud",
  "home.t.play": "5 aplikasi di Google Play",
- "home.lede2": "Kami merancang perangkat lunak yang sesuai usaha Anda, memasangnya, dan menyerahkannya siap pakai. Kami bantu Anda menjangkau pelanggan lebih cepat dan bekerja lebih mudah.",
+ "home.lede2": "Di FMJ Apps, kami merancang perangkat lunak yang sesuai usaha Anda, memasangnya, dan menyerahkannya siap pakai. Kami bantu Anda menjangkau pelanggan lebih cepat dan bekerja lebih mudah.",
  "home.explore": "Lihat solusi",
  "home.chip.mirus": "Janji temu masuk kalender",
  "home.chip.web": "Hosting gratis",
@@ -1154,5 +1154,6 @@
  "fb.q3": "Saya tidak punya mesin penjual. Bisa tetap memakai?",
  "fb.a3": "Bisa. Cocok untuk meja, kamar, toko, lift, atau titik lainnya.",
  "fb.cta": "Mari kumpulkan laporan Anda",
- "fb.card3": "Mesin, meja, ruangan, peralatan"
+ "fb.card3": "Mesin, meja, ruangan, peralatan",
+ "panel.link": "Klik untuk mendapatkan tautan panel Anda"
 }
