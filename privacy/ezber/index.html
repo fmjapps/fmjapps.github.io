@@ -28,6 +28,8 @@
     <h2><span class="num">01</span>Topladığımız veriler</h2>
     <p>Uygulama; isim, e-posta, telefon numarası gibi kişisel hesap bilgisi toplamaz ve bize ait bir sunucuya hiçbir veri göndermez.</p>
     <p>Yazdığın, yapıştırdığın ya da dosyadan (TXT, PDF, Word, OpenDocument) veya fotoğraftan içe aktardığın metinler, karakter ve ses ayarların ve çalışma geçmişin (hangi satırlarda zorlandığın gibi) yalnızca cihazının yerel depolamasında saklanır. Uygulamayı kaldırdığında bu veriler cihazından silinir.</p>
+    <p>İlgi alanların, günlük soru cevapların, sınav ya da gösteri tarihlerin, alıntıların, bilgi kartların, okuma ilerlemen ve çalışma sürelerin de yalnızca cihazında saklanır; bize ya da başka birine gönderilmez.</p>
+    <p><b>Paylaşma yalnızca sen istersen olur.</b> “Arkadaşına sor” ve paylaşma düğmeleri telefonunun paylaşma ekranını açar. Neyin kiminle paylaşılacağını sen seçersin; Uygulama bunu görmez.</p>
     <p><b>Provada sesin kaydedilmez.</b> Mikrofon yalnızca “Eller serbest”, “Üst üste ekle” ve “Ezberden oku” modlarında, sıra sana geldiğinde açılır. Ses telefonda anlık olarak işlenir; bir dosyaya yazılmaz ve hiçbir yere gönderilmez.</p>
     <p><b>İsteğe bağlı replik kayıtları.</b> “Sesle kaydet” özelliğinde, yalnızca sen “Kaydet”e bastığında, replikler senin (ya da senin kaydettiğin kişinin) sesiyle kaydedilir ve provada çalınır. Bu kayıtlar yalnızca telefonunda, Uygulamanın klasöründe saklanır; hiçbir yere gönderilmez ve yedek dosyasına dahil edilmez. Kaydı tek tek ya da metni silerek hepsini silebilirsin. Başka birinin sesini kaydedeceksen onun iznini almak sana düşer.</p>
     <p>“Eller serbest” ve “Üst üste ekle” modlarında konuşman <b>telefonunda</b> yazıya çevrilip repliğinle karşılaştırılır. Bunun için telefonunun cihaz üzerinde çalışan ses tanıma hizmeti ya da bir kez indirilen Whisper modeli kullanılır. Uygulama hiçbir zaman çevrimiçi (sunucu tabanlı) ses tanıma kullanmaz.</p>
@@ -43,7 +45,7 @@
       <li><span class="perm">INTERNET</span><span>Yalnızca iki şey için: konuşma tanıma modelinin senin onayınla bir kez indirilmesi ve fotoğraftan metin okumada kullanılan Google ML Kit kitaplığının teşhis verisi göndermesi (bkz. madde 03). Metinlerin ve sesin hiçbir zaman gönderilmez.</span></li>
       <li><span class="perm">BILLING</span><span>İsteğe bağlı Pro aboneliğini Google Play üzerinden satın alabilmen ve Uygulamanın aboneliğinin etkin olup olmadığını öğrenebilmesi için (bkz. madde 03).</span></li>
       <li><span class="perm">ACCESS_NETWORK_STATE</span><span>Google ML Kit kitaplığının, teşhis verisini göndermeden önce bağlantı olup olmadığını kontrol etmesi için.</span></li>
-      <li><span class="perm">POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, VIBRATE</span><span>Yalnızca isteğe bağlı günlük hatırlatma için: bildirimi göstermek ve telefon yeniden başladığında hatırlatmayı yeniden kurmak. Hatırlatmayı açmazsan bildirim gönderilmez.</span></li>
+      <li><span class="perm">POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, VIBRATE</span><span>Yalnızca isteğe bağlı günlük bildirim (günün sorusu ya da çalışma hatırlatması) ve başlattığın çalışma süresinin dolduğunu haber vermek için: bildirimi göstermek ve telefon yeniden başladığında yeniden kurmak. İkisini de kullanmazsan bildirim gönderilmez.</span></li>
       <li><span class="perm">DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</span><span>Android'in bu uygulamaya özgü iç izni: Uygulamanın kendi bileşenleri arasındaki iletileri başka uygulamalara kapatır. Herhangi bir veriye erişim sağlamaz.</span></li>
     </ul>
   </section>
@@ -98,6 +100,8 @@
     <h2><span class="num">01</span>What we collect</h2>
     <p>The App collects no personal account information — no name, email, or phone number — and sends no data to any server of ours.</p>
     <p>The texts you type, paste or import from files (TXT, PDF, Word, OpenDocument) or photos, your character and voice settings, and your practice history (such as which lines you struggled with) are stored only in your device's local storage. Uninstalling the App removes them from your device.</p>
+    <p>Your interests, daily question answers, exam or show dates, quotes, flashcards, reading progress and study times are also stored only on your device and are never sent to us or anyone else.</p>
+    <p><b>Sharing happens only when you choose it.</b> “Ask a friend” and the share buttons open your phone's share sheet. You choose what to share and with whom; the App does not see it.</p>
     <p><b>Your voice is not recorded during rehearsal.</b> The microphone is turned on only in “Hands-free”, “Build up” and “Recite from memory” modes, when it's your turn. Audio is processed on the phone in real time; it is not written to a file and is not sent anywhere.</p>
     <p><b>Optional line recordings.</b> With “Record voices”, and only when you tap “Record”, lines are recorded in your voice (or the voice of the person you record) and played during rehearsal. These recordings are stored only on your phone, in the App's folder; they are never sent anywhere and are not included in backup files. You can delete them one by one, or all of them by deleting the text. If you record someone else, getting their permission is up to you.</p>
     <p>In “Hands-free” and “Build up” modes your speech is turned into text <b>on your phone</b> and compared with your line. This uses your phone's on-device speech recognition or the Whisper model, downloaded once. The App never uses online (server-based) speech recognition.</p>
@@ -113,7 +117,7 @@
       <li><span class="perm">INTERNET</span><span>Only for two things: downloading the speech recognition model once, with your approval, and the Google ML Kit library (used to read text from photos) sending diagnostic data (see section 03). Your texts and voice are never sent.</span></li>
       <li><span class="perm">BILLING</span><span>So you can buy the optional Pro subscription through Google Play and the App can tell whether your subscription is active (see section 03).</span></li>
       <li><span class="perm">ACCESS_NETWORK_STATE</span><span>Lets the Google ML Kit library check for a connection before sending diagnostic data.</span></li>
-      <li><span class="perm">POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, VIBRATE</span><span>Only for the optional daily reminder: to show the notification and to set the reminder again after the phone restarts. If you do not turn it on, no notifications are sent.</span></li>
+      <li><span class="perm">POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, VIBRATE</span><span>Only for the optional daily notification (question of the day or practice reminder) and to tell you when a study session you started is over: to show the notification and to set it again after the phone restarts. If you use neither, no notifications are sent.</span></li>
       <li><span class="perm">DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</span><span>An internal Android permission specific to this app that keeps messages between the App's own components closed to other apps. It gives access to no data.</span></li>
     </ul>
   </section>
