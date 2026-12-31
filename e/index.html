@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ezber Asistanı</title>
+<script>
+// fmjapps.com/e/?isletme-adi → Google Play; ad, kurulumun kaynağını ayırır.
+var place = location.search.slice(1).split('&')[0];
+if (!/^[a-z0-9-]{1,40}$/.test(place)) place = 'genel';
+location.replace('https://play.google.com/store/apps/details?id=com.fmjapps.ezberasistani&referrer=' +
+  encodeURIComponent('utm_source=qr&utm_campaign=' + place));
+</script>
+</head>
+<body>
+<p><a href="https://play.google.com/store/apps/details?id=com.fmjapps.ezberasistani">Ezber Asistanı'nı Google Play'de aç</a></p>
+</body>
+</html>
