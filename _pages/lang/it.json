@@ -67,7 +67,7 @@
     "Android",
     "Gratis",
     "Si gioca offline",
-    "9 lingue"
+    "14 lingue"
    ],
    "howTitle": "Come si gioca",
    "how": [
@@ -158,7 +158,7 @@
     ],
     [
      "Lingue",
-     "Inglese, turco, spagnolo, francese, portoghese, arabo, hindi, bengalese, cinese"
+     "Inglese, turco, tedesco, francese, spagnolo, portoghese, russo, italiano, arabo, indonesiano, hindi, cinese, giapponese, coreano"
     ]
    ],
    "faq": [
@@ -452,14 +452,14 @@
    "name": "Memorize: Lines, Speech, Poems",
    "short": "Memorize",
    "tag": "Impara a memoria a mani libere",
-   "title": "Memorize · Impara battute, poesie e discorsi a mani libere (Android)",
+   "title": "Memorize · Impara battute, poesie e discorsi a mani libere ({os})",
    "desc": "Ti legge il testo, ti ascolta quando tocca a te e ti suggerisce le parole quando ti blocchi. Impara battute, poesie e presentazioni senza toccare il telefono.",
    "lede": "Le battute di uno spettacolo, una poesia per la scuola, un discorso o una presentazione… Memorize ti legge il testo, ti ascolta quando tocca a te e ti viene in aiuto come un suggeritore a teatro quando ti blocchi. Esercitati senza toccare il telefono, mentre cammini o sei in viaggio.",
    "chips": [
-    "Android",
+    "{os}",
     "Niente account",
     "Niente pubblicità",
-    "10 lingue"
+    "14 lingue"
    ],
    "howTitle": "Come funziona",
    "how": [
@@ -473,7 +473,7 @@
     ],
     [
      "Inizia la prova",
-     "Quando tocca a te l'app ti ascolta; di' la tua battuta e, quando ti fermi, va avanti."
+     "Quando tocca a te l'app ti ascolta e controlla quello che dici. Se sbagli, legge la battuta giusta e te la fa ripetere."
     ],
     [
      "Se ti blocchi",
@@ -483,12 +483,44 @@
    "alts": [
     "Schermata di prova con le battute lette a turno",
     "Scelta dei personaggi e delle voci",
-    "Modalità di prova"
+    "Modalità di prova",
+    "Timer di studio e suoni di sottofondo",
+    "Trovare biblioteche e caffè dove studiare nelle vicinanze",
+    "Domanda e curiosità del giorno",
+    "Biblioteca: leggi, ascolta, impara"
    ],
    "feats": [
     [
-     "Prove a mani libere",
-     "Non serve toccare il telefono: l'app legge, ascolta e va avanti quando smetti di parlare."
+     "Ti mostra gli errori (Pro)",
+     "In modalità a mani libere ti mostra cosa hai detto, legge la versione giusta e te la fa ripetere."
+    ],
+    [
+     "Progressi e precisione",
+     "Nell'elenco vedi quanto sai di ogni testo e con quale precisione."
+    ],
+    [
+     "Trova dove studiare",
+     "Apri in Google Maps le biblioteche e i caffè dove studiare vicino a te e salva quelli che ti piacciono. L'app non chiede l'accesso alla posizione."
+    ],
+    [
+     "Domanda e curiosità del giorno",
+     "Ogni giorno una domanda nuova in base ai tuoi interessi. Condividila come immagine o aggiungila alla tua storia di Instagram."
+    ],
+    [
+     "Biblioteca",
+     "Poesie, racconti brevi, monologhi e discorsi famosi di pubblico dominio. Leggi, ascolta e inizia a imparare con un tocco."
+    ],
+    [
+     "Timer di studio",
+     "Sessioni di concentrazione, suoni di sottofondo e flashcard."
+    ],
+    [
+     "Presentazione provata pagina per pagina",
+     "Assegna un tempo a ogni pagina e vedi la durata totale e il ritmo del parlato. I suggerimenti con le parole chiave ti aiutano a imparare il filo del discorso invece di leggere parola per parola."
+    ],
+    [
+     "Prove a mani libere (Pro)",
+     "Non serve toccare il telefono: l'app legge, ascolta quando tocca a te e controlla quello che dici."
     ],
     [
      "Testi da qualsiasi fonte",
@@ -507,16 +539,12 @@
      "Ricorda dove inciampi e ti fa ripassare solo quelle battute."
     ],
     [
-     "Prove di presentazione",
-     "Timer, durata obiettivo e ritmo del parlato (parole al minuto). I suggerimenti con le parole chiave ti aiutano a imparare il filo del discorso invece di leggere parola per parola."
-    ],
-    [
      "I tuoi testi restano a te",
      "I tuoi testi restano sul tuo telefono. Durante le prove la tua voce non viene registrata: viene elaborata sul telefono e non viene mai inviata da nessuna parte."
     ],
     [
-     "10 lingue",
-     "Inglese, turco, tedesco, francese, spagnolo, portoghese, russo, italiano, arabo e indonesiano."
+     "14 lingue",
+     "Inglese, turco, tedesco, francese, spagnolo, portoghese, russo, italiano, arabo, indonesiano, hindi, cinese, giapponese e coreano."
     ]
    ],
    "info": [
@@ -526,11 +554,11 @@
     ],
     [
      "Piattaforma",
-     "Android (Google Play)"
+     "{platform}"
     ],
     [
      "Prezzo",
-     "Gratis. È disponibile un abbonamento Pro facoltativo tramite Google Play."
+     "La versione gratuita salva fino a 3 testi. Le prove a mani libere e i testi illimitati sono inclusi nell'abbonamento Pro, gratis per i primi 3 giorni e disponibile tramite {store}."
     ],
     [
      "Pubblicità",
@@ -546,13 +574,17 @@
     ],
     [
      "Lingue",
-     "Inglese, turco, tedesco, francese, spagnolo, portoghese, russo, italiano, arabo, indonesiano"
+     "Inglese, turco, tedesco, francese, spagnolo, portoghese, russo, italiano, arabo, indonesiano, hindi, cinese, giapponese, coreano"
     ]
    ],
    "faq": [
     [
      "A cosa serve Memorize?",
      "Battute teatrali, poesie, recite scolastiche, discorsi e presentazioni. Ognuno ha il suo modo di esercitarsi: prove con i personaggi, costruzione verso dopo verso, scomparsa progressiva e prove di presentazione a tempo."
+    ],
+    [
+     "Memorize è gratis?",
+     "Scaricarla è gratis e la versione gratuita salva fino a 3 testi. Per le prove a mani libere e i testi illimitati serve l'abbonamento Pro, che puoi provare gratis per 3 giorni."
     ],
     [
      "La mia voce viene registrata?",
@@ -572,9 +604,28 @@
     ],
     [
      "C'è una versione iOS?",
-     "Per ora no. L'app è disponibile solo su Android, tramite Google Play."
+     "{ios}"
     ]
-   ]
+   ],
+   "ios": {
+    "soon": "Presto su iPhone",
+    "store": "Presto sull'App Store",
+    "note": "Su Android, tramite Google Play. La versione per iPhone è in arrivo.",
+    "now": {
+     "os": "Android",
+     "store": "Google Play",
+     "platform": "Android (Google Play). Versione per iPhone in preparazione.",
+     "faq": "È in preparazione e arriverà presto sull'App Store. Per ora puoi scaricare l'app per Android da Google Play."
+    },
+    "live": {
+     "os": "Android e iPhone",
+     "store": "Google Play o App Store",
+     "platform": "Android (Google Play), iPhone (App Store)",
+     "faq": "Sì. Puoi scaricarla per iPhone dall'App Store.",
+     "status": "Su Google Play e sull'App Store",
+     "get": "Scarica dall'App Store"
+    }
+   }
   },
   "paydos": {
    "slug": "paydos",

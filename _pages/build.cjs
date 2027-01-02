@@ -89,8 +89,23 @@ function siteNav(lang) {
     `;
 }
 
+// iPhone sürümü olan uygulamalar (app.ios): metindeki {os}, {store}, {platform} ve {ios} yerleri
+// App Store'daki duruma göre dolar. app.ios yoksa sayfa yalnızca Android olarak üretilir.
+const osOf = app => app.ios && app.ios.live ? 'Android, iOS' : 'Android';
+function textOf(app, lang) {
+  const c = app.text[lang];
+  if (!app.ios) return c;
+  const v = app.ios.live ? c.ios.live : c.ios.now;
+  const map = { os: v.os, store: v.store, platform: v.platform, ios: v.faq };
+  const fill = x => typeof x === 'string' ? x.replace(/\{(os|store|platform|ios)\}/g, (m, k) => map[k])
+    : Array.isArray(x) ? x.map(fill) : x;
+  return Object.fromEntries(Object.entries(c).map(([k, x]) => [k, k === 'ios' ? x : fill(x)]));
+}
+
 function page(app, lang) {
-  const t = UI[lang], c = app.text[lang];
+  const t = UI[lang], c = textOf(app, lang);
+  const iosLive = !!app.ios && app.ios.live, iosSoon = !!app.ios && !app.ios.live;
+  const appStore = cls => iosLive ? `<a class="btn ${cls}" href="${app.ios.url}" target="_blank" rel="noopener">${esc(c.ios.live.get)}</a>` : '';
   const url = BASE + urlOf(app, lang);
   const group = app.kind === 'game' ? t.games : t.apps;
   const groupHash = app.kind === 'game' ? 'oyunlar' : 'uygulamalar';
@@ -100,14 +115,18 @@ function page(app, lang) {
   const playUrl = 'https://play.google.com/store/apps/details?id=' + (app.test && app.test.pkg);
   // Onay bekleyen uygulamada da test bağlantısı varsa katılım bölümü gösterilir; yayındakinde gösterilmez
   const canJoin = !!app.test && !isLive;
-  const half = Math.ceil(c.feats.length / 2);
+  // Özellikler telefonda ayrı sayfalara bölünür: 8'e kadar iki sayfa; fazlasında dörderli gider, artan son sayfaya
+  // eklenir (masaüstünde satırlar dörtlü olduğu için arada boşluk kalmaz)
+  const size = c.feats.length > 8 ? 4 : Math.ceil(c.feats.length / 2);
+  const parts = c.feats.length > 8 ? Math.floor(c.feats.length / 4) : 2;
+  const featParts = Array.from({ length: parts }, (_, n) => c.feats.slice(n * size, n === parts - 1 ? undefined : n * size + size));
 
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'MobileApplication', '@id': url + '#app', name: c.name, description: c.desc, url,
-        operatingSystem: 'Android', applicationCategory: app.category, inLanguage: lang,
+        operatingSystem: osOf(app), applicationCategory: app.category, inLanguage: lang,
         image: BASE + '/assets/' + app.id + '-icon.webp',
         screenshot: app.shots.map(s => BASE + shot(app, s, lang)),
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -126,9 +145,9 @@ function page(app, lang) {
 
   const join = isLive ? `
     <div class="join reveal">
-      <h2>${esc(t.liveTitle)}</h2>
-      <p class="join-lede">${esc(t.liveLede.replace('{name}', c.short))}</p>
-      <div class="cta"><a class="btn small tint" href="${playUrl}" target="_blank" rel="noopener">${esc(t.download)}</a></div>
+      <h2>${esc(iosLive ? c.ios.live.status : t.liveTitle)}</h2>
+      <p class="join-lede">${esc(iosLive ? c.desc : t.liveLede.replace('{name}', c.short))}</p>
+      <div class="cta"><a class="btn small tint" href="${playUrl}" target="_blank" rel="noopener">${esc(t.download)}</a>${appStore('small tint')}</div>
     </div>` : canJoin ? `
     <div class="join reveal">
       <h2>${esc(t.joinTitle)}</h2>
@@ -180,7 +199,7 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${BASE + urlOf(app
 <link rel="icon" href="/assets/favicon-16.png" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/app.css?v=181226a">
+<link rel="stylesheet" href="/app.css?v=020127a">
 <script src="/app.js"></script>
 </head>
 <body style="--acc:${app.acc}${app.acc2 ? ';--acc-2:' + app.acc2 : ''}">
@@ -221,16 +240,17 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${BASE + urlOf(app
           <div class="id">
             <img src="/assets/${app.id}-icon.webp" alt="" width="256" height="256">
             <div>
-              <p class="kind">${esc((app.kind === 'game' ? t.game : t.app).toLocaleUpperCase(lang))} · ANDROID</p>
+              <p class="kind">${esc((app.kind === 'game' ? t.game : t.app).toLocaleUpperCase(lang))} · ${esc(iosLive ? c.ios.live.os.toUpperCase() : 'ANDROID')}${iosSoon ? ` <span style="display:inline-block;letter-spacing:0;opacity:.75">· ${esc(c.ios.soon)}</span>` : ''}</p>
               <h1>${esc(c.name)}</h1>
               <p class="tagline">${esc(c.tag)}</p>
             </div>
           </div>
           <p class="lede">${esc(c.lede)}</p>
           <ul class="chips">${c.chips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-          <p class="status${isLive ? ' live' : isTest ? '' : ' soon'}"><i></i>${esc(isLive ? t.statusLive : isTest ? t.statusTest : t.statusSoon)}</p>
+          <p class="status${isLive ? ' live' : isTest ? '' : ' soon'}"><i></i>${esc(iosLive ? c.ios.live.status : isLive ? t.statusLive : isTest ? t.statusTest : t.statusSoon)}</p>${iosSoon ? `
+          <p class="status"><i></i>${esc(c.ios.store)}</p>` : ''}
           <div class="cta">
-            ${isLive ? `<a class="btn solid" href="${playUrl}" target="_blank" rel="noopener">${esc(t.download)}</a>` : ''}
+            ${isLive ? `<a class="btn solid" href="${playUrl}" target="_blank" rel="noopener">${esc(t.download)}</a>${appStore('solid')}` : ''}
             ${canJoin ? `<a class="btn solid" href="#katil">${esc(t.join)}</a>` : ''}
             <a class="btn ${isTest || isLive ? 'ghost' : 'solid'}" href="${appsOf(lang, 'iletisim')}">${esc(t.feedback)}</a>
           </div>
@@ -262,10 +282,10 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${BASE + urlOf(app
   </section>
 
   <section class="page alt split" data-label="${esc(t.features)}">
-    <div class="split-in stack">${[0, 1].map(n => `
-      <div class="half" data-label="${esc(t.features)} · ${n + 1}/2"><div class="wrap">
-        ${n === 0 ? `<header class="sec-head reveal"><h2>${esc(t.features)}</h2><span class="m-only">1 / 2</span></header>` : `<div class="sec-head reveal m-only" aria-hidden="true"><p class="h2">${esc(t.features)}</p><span>2 / 2</span></div>`}
-        <ul class="feats reveal">${c.feats.slice(n * half, n * half + half).map(([h, p]) => `
+    <div class="split-in stack">${featParts.map((list, n) => `
+      <div class="half" data-label="${esc(t.features)} · ${n + 1}/${parts}"><div class="wrap">
+        ${n === 0 ? `<header class="sec-head reveal"><h2>${esc(t.features)}</h2><span class="m-only">1 / ${parts}</span></header>` : `<div class="sec-head reveal m-only" aria-hidden="true"><p class="h2">${esc(t.features)}</p><span>${n + 1} / ${parts}</span></div>`}
+        <ul class="feats reveal">${list.map(([h, p]) => `
           <li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('')}
         </ul>
       </div></div>`).join('')}
@@ -324,7 +344,7 @@ ${LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${BASE + urlOf(app
         <a href="/privacy/">${esc(t.footPrivacy)}</a>
       </div>
     </div>
-    <div class="wrap"><p class="foot-bottom">© 2026 FMJ Apps · ${esc(t.android)}</p></div>
+    <div class="wrap"><p class="foot-bottom">© 2026 FMJ Apps · ${esc(iosLive ? c.ios.live.platform : iosSoon ? c.ios.note : t.android)}</p></div>
     <div class="wrap"><p class="foot-legal">Oğulcan Fidan · ${esc(t.vd)} · ${esc(t.vkn)} 3870844488 · ETBİS 4576267076 · İsmet İnönü Mah. 1267 Sk. Refah No: 12 İç Kapı No: 3, Menemen / İzmir, Türkiye · <a href="mailto:contact@fmjapps.com">contact@fmjapps.com</a> · <a href="tel:+905333181555">+90 533 318 15 55</a> · <a href="${aboutPath(lang)}">${esc(t.about)}</a></p></div>
   </footer>
 </div>
@@ -379,7 +399,7 @@ function prepareSource(tpl) {
   h = ldOf(h, ld => (ld['@graph'] || []).forEach(node => {
     if (node['@type'] !== 'MobileApplication') return;
     const app = appOfNode(node);
-    if (app) node.url = BASE + urlOf(app, 'tr');
+    if (app) { node.url = BASE + urlOf(app, 'tr'); node.operatingSystem = osOf(app); }
   }));
   const alts = HOME_LANGS_OK.map(l => `<link rel="alternate" hreflang="${l}" href="${BASE + tpl.out(l)}">`).join('\n') +
     `\n<link rel="alternate" hreflang="x-default" href="${BASE + tpl.out('tr')}">`;

@@ -71,7 +71,7 @@ const APPS = [
       title: 'Kayıp Eşya Bürosu · Günlük çıkarım oyunu (Android)',
       desc: 'Gardaki kayıp eşya bürosunda her gün altı ziyaretçi: eşyayı sahibine ver, sahtekârı yakala. Herkese aynı mesai, internetsiz oynanır.',
       lede: 'Merkez Gar\'ın kayıp eşya bürosunda tezgâhın arkasındasın, tezgâhın üstünde de ofisin kedisi Pamuk. Her gün kapıdan altı ziyaretçi girer: kimi gerçekten valizini arıyor, kimi panoda gördüğü eşyaya göz koymuş bir sahtekâr, kimi de dürüst ama eşyası henüz gelmemiş. Kimin kim olduğunu bulmak sana kalmış.',
-      chips: ['Android', 'Ücretsiz', 'İnternetsiz oynanır', '9 dil'],
+      chips: ['Android', 'Ücretsiz', 'İnternetsiz oynanır', '14 dil'],
       howTitle: 'Nasıl oynanır?',
       how: [
         ['Dinle', 'Ziyaretçi eşyasını anlatır. Rafa bak, tutanağı aç: bulunduğu saat, ayırt edici işareti, içindekiler.'],
@@ -98,7 +98,7 @@ const APPS = [
         ['İnternet', 'Gerekmez'],
         ['Hesap', 'Gerekmez. İlerlemen telefonunda durur.'],
         ['Sıralama', 'Google Play Games ile, isteğe bağlı'],
-        ['Diller', 'Türkçe, İngilizce, İspanyolca, Fransızca, Portekizce, Arapça, Hintçe, Bengalce, Çince']
+        ['Diller', 'Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, İtalyanca, Arapça, Endonezce, Hintçe, Çince, Japonca, Korece']
       ],
       faq: [
         ['Kayıp Eşya Bürosu ücretsiz mi?', 'Evet, indirmesi ve oynaması ücretsiz. Günün mesaisi her gün herkese açık. Arşivdeki eski mesailer mesai kartıyla oynanır; her gün bedava kart gelir, daha fazlasını ödüllü reklam izleyerek ya da dükkândan alabilirsin.'],
@@ -114,7 +114,7 @@ const APPS = [
       title: 'Lost & Found Office · A daily deduction game for Android',
       desc: 'Six visitors a day at a station lost and found: return items to their owners and catch the impostors. Same shift for everyone, plays offline.',
       lede: 'You\'re behind the counter of the Central Station lost and found office, and on top of it sits Pamuk, the office cat. Six visitors come through the door every day. Some really are looking for their suitcase, some are impostors who spotted an item on the notice board, and some are honest but their item simply hasn\'t turned up yet. Working out who\'s who is up to you.',
-      chips: ['Android', 'Free', 'Plays offline', '9 languages'],
+      chips: ['Android', 'Free', 'Plays offline', '14 languages'],
       howTitle: 'How to play',
       how: [
         ['Listen', 'Each visitor describes their item. Check the shelf and open the report: when it was found, its distinguishing mark, what\'s inside.'],
@@ -141,7 +141,7 @@ const APPS = [
         ['Internet', 'Not required'],
         ['Account', 'Not required. Your progress stays on your phone.'],
         ['Leaderboards', 'Through Google Play Games, optional'],
-        ['Languages', 'English, Turkish, Spanish, French, Portuguese, Arabic, Hindi, Bengali, Chinese']
+        ['Languages', 'English, Turkish, German, French, Spanish, Portuguese, Russian, Italian, Arabic, Indonesian, Hindi, Chinese, Japanese, Korean']
       ],
       faq: [
         ['Is Lost & Found Office free?', 'Yes, it\'s free to download and play. The daily shift is open to everyone every day. Older shifts in the archive are played with shift cards: you get free cards daily and can earn more by watching a rewarded ad or from the shop.'],
@@ -342,92 +342,120 @@ const APPS = [
   {
     id: 'ezber', kind: 'app', acc: '#2FC4A8', status: 'live',
     privacy: '/privacy/ezber/', test: { group: 'memorize-testers', pkg: 'com.fmjapps.ezberasistani' },
-    shots: [[1, 0], [2, 1], [3, 2]],
+    shots: [[1, 0], [2, 1], [7, 2], [3, 3], [4, 4], [5, 5], [6, 6]],
+    // App Store'da yayına girince live: true yapılır; düğme, platform, fiyat ve başlık metinleri kendiliğinden değişir
+    ios: { live: false, url: 'https://apps.apple.com/app/id6855378626' },
     category: 'EducationalApplication',
     tr: {
       slug: 'ezber', name: 'Ezber: Replik, Sunum, Şiir', short: 'Ezber', tag: 'Eller serbest ezber asistanı',
-      title: 'Ezber · Replik, şiir ve sunum ezberleme uygulaması (Android)',
+      title: 'Ezber · Replik, şiir ve sunum ezberleme uygulaması ({os})',
       desc: 'Metnini sana okur, sıra sana gelince dinler, takıldığında suflörlük yapar. Replik, şiir ve sunumları telefona dokunmadan ezberle.',
       lede: 'Tiyatro repliği, 23 Nisan şiiri, okul gösterisi, konuşma ya da sunum… Ezber metnini sana okur, sıra sana gelince dinler ve takıldığında suflör gibi yardım eder. Telefona dokunmadan, yürürken ya da yolculukta çalışabilirsin.',
-      chips: ['Android', 'Hesap yok', 'Reklam yok', '10 dil'],
+      chips: ['{os}', 'Hesap yok', 'Reklam yok', '14 dil'],
       howTitle: 'Nasıl çalışır?',
       how: [
         ['Metnini ekle', 'Yapıştır ya da TXT, PDF, Word dosyasından veya fotoğraftan aktar. Karakterler ve replikler kendiliğinden ayrılır.'],
         ['Karakterini seç', 'Hangi karakter olduğunu seç; diğer karakterler farklı seslerle okunur.'],
-        ['Provaya başla', 'Sıra sana gelince uygulama dinler; repliğini söyleyip susunca devam eder.'],
+        ['Provaya başla', 'Sıra sana gelince uygulama dinler ve söylediğini kontrol eder. Yanlışsa doğrusunu okur, tekrar söyletir.'],
         ['Takılırsan', 'Suflör önce ilk kelimeleri fısıldar, gerekirse repliğin tamamını okur.']
       ],
-      alts: ['Prova ekranı: replikler sırayla okunuyor', 'Karakter ve ses seçimi', 'Prova modları'],
+      alts: ['Prova ekranı: replikler sırayla okunuyor', 'Karakter ve ses seçimi', 'Prova modları', 'Çalışma sayacı ve arka plan sesleri', 'Yakındaki kütüphane ve çalışma kafelerini bulma', 'Günün sorusu ve bilgisi', 'Kütüphane: oku, dinle, ezberle'],
       feats: [
-        ['Eller serbest prova', 'Telefona dokunmadan çalışırsın: uygulama okur, dinler, sen susunca devam eder.'],
+        ['Yanlışını gösterir (Pro)', 'Eller serbest modda ne söylediğini gösterir, doğrusunu okur ve tekrar söyletir.'],
+        ['İlerleme ve doğruluk oranı', 'Her metnin ne kadarını bildiğini ve doğruluk oranını metin listesinde görürsün.'],
+        ['Çalışacak yer bul', 'Yakınındaki kütüphaneleri ve çalışma kafelerini Google Haritalar\'da aç, beğendiklerini kaydet. Uygulama konum izni istemez.'],
+        ['Günün sorusu ve bilgisi', 'İlgi alanına göre her gün yeni bir soru. Görselli paylaş ya da Instagram hikâyene ekle.'],
+        ['Kütüphane', 'Telif süresi dolmuş şiirler, kısa hikâyeler, tiratlar ve ünlü konuşmalar. Oku, dinle, tek dokunuşla ezbere al.'],
+        ['Çalışma sayacı', 'Odaklanma süresi, arka plan sesleri ve bilgi kartlarıyla ders çalış.'],
+        ['Sayfa sayfa sunum provası', 'Her sayfaya süre ver; toplam süreni ve konuşma hızını gör. Anahtar kelime ipuçlarıyla metne bağlı kalmadan akışı ezberle.'],
+        ['Eller serbest prova (Pro)', 'Telefona dokunmadan çalışırsın: uygulama okur, sıra sana gelince dinler ve söylediğini kontrol eder.'],
         ['Her kaynaktan metin', 'TXT, PDF, Word ya da fotoğraf. Emin olunamayan satırlar işaretlenir, tek dokunuşla düzeltilir.'],
         ['Şiir için üst üste ekleme', 'Önce 1. dize, sonra 1–2, sonra 1–3… Şiir parça parça yerine oturur.'],
         ['Kademeli silme', 'Her hatasız turda daha fazla kelime gizlenir.'],
         ['Zorlandığın satırlar', 'Takıldığın satırları hatırlar, istersen yalnızca onları çalıştırır.'],
-        ['Sunum provası', 'Süre sayacı, hedef süre ve konuşma hızı (kelime/dakika). Anahtar kelime ipuçlarıyla metne bağlı kalmadan akışı ezberlersin.'],
         ['Metinlerin sende kalır', 'Metinlerin telefonunda durur. Provada sesin kaydedilmez; telefonda anlık işlenir ve hiçbir yere gönderilmez.'],
-        ['10 dil', 'Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, İtalyanca, Arapça ve Endonezce.']
+        ['14 dil', 'Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, İtalyanca, Arapça, Endonezce, Hintçe, Çince, Japonca ve Korece.']
       ],
       info: [
         ['Tür', 'Eğitim · ezber ve prova'],
         ['Google Play\'deki adı', 'Ezber: Replik, Sunum, Şiir'],
-        ['Platform', 'Android (Google Play)'],
-        ['Fiyat', 'Ücretsiz. İsteğe bağlı Pro aboneliği Google Play üzerinden alınır.'],
+        ['Platform', '{platform}'],
+        ['Fiyat', 'Ücretsiz sürümde en fazla 3 metin. Eller serbest prova ve sınırsız metin Pro aboneliğiyle açılır; ilk 3 gün ücretsiz. Abonelik {store} üzerinden alınır.'],
         ['Reklam', 'Yok'],
         ['Hesap', 'Gerekmez'],
         ['Mikrofon', 'Yalnızca sıra sana geldiğinde açılır. Ses telefonda işlenir, kaydedilmez ve gönderilmez.'],
-        ['Diller', 'Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, İtalyanca, Arapça, Endonezce']
+        ['Diller', 'Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, Rusça, İtalyanca, Arapça, Endonezce, Hintçe, Çince, Japonca, Korece']
       ],
       faq: [
         ['Ezber nelerde işe yarar?', 'Tiyatro replikleri, şiirler, okul gösterileri, konuşmalar ve sunumlar için. Her biri için ayrı çalışma yolu var: karakterli prova, üst üste ekleme, kademeli silme ve süre tutan sunum provası.'],
+        ['Ezber ücretsiz mi?', 'İndirmesi ücretsiz; ücretsiz sürümde en fazla 3 metin kaydedebilirsin. Eller serbest prova ve sınırsız metin için Pro aboneliği gerekir, ilk 3 gün ücretsiz deneyebilirsin.'],
         ['Sesim kaydediliyor mu?', 'Provada hayır. Mikrofon yalnızca sıra sana geldiğinde açılır; ses telefonda anlık işlenir, bir dosyaya yazılmaz ve hiçbir yere gönderilmez. Replikleri kendi sesinle kaydetmek istersen bunu ayrıca, "Sesle kaydet" özelliğiyle sen başlatırsın; o kayıtlar da yalnızca telefonunda durur.'],
         ['Metinlerim bir yere gönderiliyor mu?', 'Hayır. Metinlerin, ayarların ve çalışma geçmişin yalnızca telefonunda saklanır.'],
         ['Reklam var mı?', 'Hayır. Uygulamada reklam yok, hesap açman da gerekmiyor.'],
         ['Hangi dosyalardan metin alabilirim?', 'TXT, PDF ve Word dosyalarından ya da bir fotoğraftan. İstersen metni doğrudan yapıştırabilirsin.'],
-        ['iOS sürümü var mı?', 'Şimdilik yok. Uygulama yalnızca Android\'de, Google Play üzerinden yayınlanıyor.']
-      ]
+        ['iOS sürümü var mı?', '{ios}']
+      ],
+      ios: {
+        soon: 'iPhone\'da yakında', store: 'App Store\'da yakında',
+        note: 'Android\'de, Google Play üzerinden. iPhone sürümü hazırlanıyor.',
+        now: { os: 'Android', store: 'Google Play', platform: 'Android (Google Play). iPhone sürümü hazırlanıyor.', faq: 'Hazırlanıyor. Yakında App Store\'da olacak. Şimdilik Android\'de, Google Play\'den indirebilirsin.' },
+        live: { os: 'Android ve iPhone', store: 'Google Play ya da App Store', platform: 'Android (Google Play), iPhone (App Store)', faq: 'Evet. iPhone\'una App Store\'dan indirebilirsin.', status: 'Google Play ve App Store\'da', get: 'App Store\'dan indir' }
+      }
     },
     en: {
       slug: 'memorize', name: 'Memorize: Lines, Speech, Poems', short: 'Memorize', tag: 'Hands-free memorization',
-      title: 'Memorize · Learn lines, poems and speeches hands-free (Android)',
+      title: 'Memorize · Learn lines, poems and speeches hands-free ({os})',
       desc: 'It reads your text to you, listens when it\'s your turn and prompts you when you get stuck. Learn lines, poems and presentations without touching your phone.',
       lede: 'Play lines, a poem for school, a speech or a presentation… Memorize reads your text to you, listens when it\'s your turn and prompts you like a stage prompter when you get stuck. Practise without touching your phone, while walking or commuting.',
-      chips: ['Android', 'No account', 'No ads', '10 languages'],
+      chips: ['{os}', 'No account', 'No ads', '14 languages'],
       howTitle: 'How it works',
       how: [
         ['Add your text', 'Paste it, or import it from TXT, PDF, Word or a photo. Characters and lines are split automatically.'],
         ['Choose your character', 'Pick who you are; the other characters are read in different voices.'],
-        ['Start rehearsing', 'When it\'s your turn the app listens; say your line and it carries on when you stop.'],
+        ['Start rehearsing', 'When it\'s your turn the app listens and checks what you say. If you get it wrong, it reads the correct line and has you say it again.'],
         ['If you get stuck', 'The prompter whispers the first words, then the whole line if needed.']
       ],
-      alts: ['Rehearsal screen with lines read in turn', 'Choosing characters and voices', 'Rehearsal modes'],
+      alts: ['Rehearsal screen with lines read in turn', 'Choosing characters and voices', 'Rehearsal modes', 'Study timer and background sounds', 'Finding libraries and study cafés nearby', 'Question and fact of the day', 'Library: read, listen, memorize'],
       feats: [
-        ['Hands-free rehearsal', 'No need to touch your phone: the app reads, listens, and carries on when you stop speaking.'],
+        ['Shows your mistakes (Pro)', 'In hands-free mode it shows what you said, reads the correct line and has you say it again.'],
+        ['Progress and accuracy', 'See how much of each text you know, and how accurately, right in your list.'],
+        ['Find a place to study', 'Open nearby libraries and study cafés in Google Maps and save the ones you like. The app doesn\'t ask for your location.'],
+        ['Question and fact of the day', 'A new question every day on what interests you. Share it as a picture or add it to your Instagram story.'],
+        ['Library', 'Public-domain poems, short stories, monologues and famous speeches. Read, listen, and start memorizing with one tap.'],
+        ['Study timer', 'Focus sessions, background sounds and flashcards.'],
+        ['Page-by-page presentation practice', 'Set a time for every page and see your total time and speaking pace. Key-word hints help you learn the flow instead of reading word by word.'],
+        ['Hands-free rehearsal (Pro)', 'No need to touch your phone: the app reads, listens when it\'s your turn and checks what you say.'],
         ['Text from anywhere', 'TXT, PDF, Word or a photo. Unclear lines are flagged and fixed with one tap.'],
         ['Build up a poem', 'Line 1, then 1–2, then 1–3… The poem settles in piece by piece.'],
         ['Progressive hiding', 'More words disappear after every perfect round.'],
         ['The lines you struggle with', 'It remembers where you stumble and lets you practise just those lines.'],
-        ['Presentation practice', 'Timer, target time and speaking pace (words per minute). Key-word hints help you learn the flow instead of reading word by word.'],
         ['Your texts stay with you', 'Your texts stay on your phone. Your voice is not recorded during rehearsal; it is processed on the phone and never sent anywhere.'],
-        ['10 languages', 'English, Turkish, German, French, Spanish, Portuguese, Russian, Italian, Arabic and Indonesian.']
+        ['14 languages', 'English, Turkish, German, French, Spanish, Portuguese, Russian, Italian, Arabic, Indonesian, Hindi, Chinese, Japanese and Korean.']
       ],
       info: [
         ['Category', 'Education · memorization and rehearsal'],
-        ['Platform', 'Android (Google Play)'],
-        ['Price', 'Free. An optional Pro subscription is available through Google Play.'],
+        ['Platform', '{platform}'],
+        ['Price', 'The free version keeps up to 3 texts. Hands-free rehearsal and unlimited texts come with the Pro subscription, free for the first 3 days and available through {store}.'],
         ['Ads', 'None'],
         ['Account', 'Not required'],
         ['Microphone', 'On only when it\'s your turn. Audio is processed on the phone, never recorded or sent.'],
-        ['Languages', 'English, Turkish, German, French, Spanish, Portuguese, Russian, Italian, Arabic, Indonesian']
+        ['Languages', 'English, Turkish, German, French, Spanish, Portuguese, Russian, Italian, Arabic, Indonesian, Hindi, Chinese, Japanese, Korean']
       ],
       faq: [
         ['What is Memorize good for?', 'Play lines, poems, school performances, speeches and presentations. Each has its own way of practising: rehearsal with characters, build-up, progressive hiding, and timed presentation practice.'],
+        ['Is Memorize free?', 'It\'s free to download, and the free version keeps up to 3 texts. Hands-free rehearsal and unlimited texts need the Pro subscription, which you can try free for 3 days.'],
         ['Is my voice recorded?', 'Not during rehearsal. The microphone is on only when it\'s your turn; audio is processed on the phone in real time, not written to a file and not sent anywhere. If you want to record lines in your own voice, you start that yourself with "Record voices", and those recordings also stay only on your phone.'],
         ['Are my texts sent anywhere?', 'No. Your texts, settings and practice history are stored only on your phone.'],
         ['Are there ads?', 'No. The app has no ads and needs no account.'],
         ['Which files can I import?', 'TXT, PDF and Word files, or a photo. You can also simply paste your text.'],
-        ['Is there an iOS version?', 'Not for now. The app is available on Android only, through Google Play.']
-      ]
+        ['Is there an iOS version?', '{ios}']
+      ],
+      ios: {
+        soon: 'Coming soon to iPhone', store: 'Coming soon to the App Store',
+        note: 'On Android, through Google Play. The iPhone version is on its way.',
+        now: { os: 'Android', store: 'Google Play', platform: 'Android (Google Play). iPhone version in the works.', faq: 'It\'s on its way and will be on the App Store soon. For now you can get the app for Android on Google Play.' },
+        live: { os: 'Android and iPhone', store: 'Google Play or the App Store', platform: 'Android (Google Play), iPhone (App Store)', faq: 'Yes. You can download it for iPhone from the App Store.', status: 'On Google Play and the App Store', get: 'Download on the App Store' }
+      }
     }
   },
 

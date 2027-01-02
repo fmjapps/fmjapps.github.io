@@ -711,3 +711,12 @@ html { scroll-padding-top: 96px; }
 .mm-logo small { font: 700 8.5px 'Inter', sans-serif; letter-spacing: .22em; color: #0086BD; }
 :root[data-theme="dark"] .mm-logo b { color: #F6F1E9; }
 :root[data-theme="dark"] .mm-logo small { color: #4CCBFF; }
+
+/* Telefonda dil ve tema düğmesi her dilde sığsın: ana sayfa düğmesi gizlenir (logo oraya götürür), uzun slogan kısalır */
+@media (max-width: 520px) {
+  .nav-in { gap: 10px; }
+  .tools { flex: none; }
+  .tools .home-mini { display: none; }
+  .brand, .brand:is(a) { flex: 0 1 auto; min-width: 0; }
+  .brand .brand-tag { overflow: hidden; text-overflow: ellipsis; }
+}

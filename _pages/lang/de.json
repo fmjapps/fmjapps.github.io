@@ -67,7 +67,7 @@
     "Android",
     "Kostenlos",
     "Offline spielbar",
-    "9 Sprachen"
+    "14 Sprachen"
    ],
    "howTitle": "So wird gespielt",
    "how": [
@@ -158,7 +158,7 @@
     ],
     [
      "Sprachen",
-     "Englisch, Türkisch, Spanisch, Französisch, Portugiesisch, Arabisch, Hindi, Bengalisch, Chinesisch"
+     "Englisch, Türkisch, Deutsch, Französisch, Spanisch, Portugiesisch, Russisch, Italienisch, Arabisch, Indonesisch, Hindi, Chinesisch, Japanisch, Koreanisch"
     ]
    ],
    "faq": [
@@ -452,14 +452,14 @@
    "name": "Memorize: Lines, Speech, Poems",
    "short": "Memorize",
    "tag": "Freihändig auswendig lernen",
-   "title": "Memorize · Rollentexte, Gedichte und Reden freihändig lernen (Android)",
+   "title": "Memorize · Rollentexte, Gedichte und Reden freihändig lernen ({os})",
    "desc": "Die App liest dir deinen Text vor, hört zu, wenn du dran bist, und hilft, wenn du hängst. Lern Rollen, Gedichte und Vorträge, ohne dein Handy anzufassen.",
    "lede": "Ein Rollentext fürs Theater, ein Gedicht für die Schule, eine Rede oder eine Präsentation… Memorize liest dir deinen Text vor, hört zu, wenn du dran bist, und flüstert wie eine Souffleuse, wenn du hängst. Üb, ohne dein Handy anzufassen, beim Spazierengehen oder Pendeln.",
    "chips": [
-    "Android",
+    "{os}",
     "Kein Konto",
     "Keine Werbung",
-    "10 Sprachen"
+    "14 Sprachen"
    ],
    "howTitle": "So funktioniert es",
    "how": [
@@ -473,7 +473,7 @@
     ],
     [
      "Probe starten",
-     "Wenn du dran bist, hört die App zu; sprich deinen Text, und sie macht weiter, sobald du aufhörst."
+     "Wenn du dran bist, hört die App zu und prüft, was du sagst. Liegst du falsch, liest sie die richtige Zeile vor und lässt sie dich wiederholen."
     ],
     [
      "Wenn du hängst",
@@ -483,12 +483,44 @@
    "alts": [
     "Probenbildschirm, auf dem die Zeilen abwechselnd gelesen werden",
     "Auswahl von Figuren und Stimmen",
-    "Probenmodi"
+    "Probenmodi",
+    "Lerntimer und Hintergrundklänge",
+    "Bibliotheken und Lerncafés in der Nähe finden",
+    "Frage und Fakt des Tages",
+    "Bibliothek: lesen, anhören, auswendig lernen"
    ],
    "feats": [
     [
-     "Freihändig proben",
-     "Du musst dein Handy nicht anfassen: Die App liest vor, hört zu und macht weiter, sobald du aufhörst zu sprechen."
+     "Zeigt dir deine Fehler (Pro)",
+     "Im Freihändig-Modus zeigt sie, was du gesagt hast, liest die richtige Zeile vor und lässt sie dich wiederholen."
+    ],
+    [
+     "Fortschritt und Genauigkeit",
+     "In deiner Liste siehst du, wie viel du von jedem Text kannst und wie genau."
+    ],
+    [
+     "Lernorte finden",
+     "Öffne Bibliotheken und Lerncafés in deiner Nähe in Google Maps und speichere, was dir gefällt. Die App fragt nicht nach deinem Standort."
+    ],
+    [
+     "Frage und Fakt des Tages",
+     "Jeden Tag eine neue Frage zu deinen Interessen. Teil sie als Bild oder füg sie deiner Instagram-Story hinzu."
+    ],
+    [
+     "Bibliothek",
+     "Gemeinfreie Gedichte, Kurzgeschichten, Monologe und berühmte Reden. Lesen, anhören und mit einem Tipp auswendig lernen."
+    ],
+    [
+     "Lerntimer",
+     "Fokuszeiten, Hintergrundklänge und Karteikarten."
+    ],
+    [
+     "Präsentationen Seite für Seite üben",
+     "Gib jeder Seite eine Zeit und sieh deine Gesamtzeit und dein Sprechtempo. Stichwort-Hinweise helfen dir, den Ablauf zu lernen, statt Wort für Wort abzulesen."
+    ],
+    [
+     "Freihändig proben (Pro)",
+     "Du musst dein Handy nicht anfassen: Die App liest vor, hört zu, wenn du dran bist, und prüft, was du sagst."
     ],
     [
      "Text aus jeder Quelle",
@@ -507,16 +539,12 @@
      "Die App merkt sich, wo du stolperst, und lässt dich genau diese Zeilen üben."
     ],
     [
-     "Präsentationen üben",
-     "Timer, Zielzeit und Sprechtempo (Wörter pro Minute). Stichwort-Hinweise helfen dir, den Ablauf zu lernen, statt Wort für Wort abzulesen."
-    ],
-    [
      "Deine Texte bleiben bei dir",
      "Deine Texte bleiben auf deinem Handy. Deine Stimme wird bei der Probe nicht aufgezeichnet; sie wird auf dem Handy verarbeitet und nirgendwohin gesendet."
     ],
     [
-     "10 Sprachen",
-     "Englisch, Türkisch, Deutsch, Französisch, Spanisch, Portugiesisch, Russisch, Italienisch, Arabisch und Indonesisch."
+     "14 Sprachen",
+     "Englisch, Türkisch, Deutsch, Französisch, Spanisch, Portugiesisch, Russisch, Italienisch, Arabisch, Indonesisch, Hindi, Chinesisch, Japanisch und Koreanisch."
     ]
    ],
    "info": [
@@ -526,11 +554,11 @@
     ],
     [
      "Plattform",
-     "Android (Google Play)"
+     "{platform}"
     ],
     [
      "Preis",
-     "Kostenlos. Ein optionales Pro-Abo gibt es über Google Play."
+     "Die kostenlose Version speichert bis zu 3 Texte. Freihändiges Proben und unbegrenzte Texte gibt es mit dem Pro-Abo, die ersten 3 Tage kostenlos, erhältlich über {store}."
     ],
     [
      "Werbung",
@@ -546,13 +574,17 @@
     ],
     [
      "Sprachen",
-     "Englisch, Türkisch, Deutsch, Französisch, Spanisch, Portugiesisch, Russisch, Italienisch, Arabisch, Indonesisch"
+     "Englisch, Türkisch, Deutsch, Französisch, Spanisch, Portugiesisch, Russisch, Italienisch, Arabisch, Indonesisch, Hindi, Chinesisch, Japanisch, Koreanisch"
     ]
    ],
    "faq": [
     [
      "Wofür eignet sich Memorize?",
      "Für Rollentexte, Gedichte, Schulaufführungen, Reden und Präsentationen. Für alles gibt es eine eigene Art zu üben: Probe mit Figuren, schrittweiser Aufbau, schrittweises Ausblenden und Präsentationsübung mit Zeitmessung."
+    ],
+    [
+     "Ist Memorize kostenlos?",
+     "Der Download ist kostenlos, und die kostenlose Version speichert bis zu 3 Texte. Für freihändiges Proben und unbegrenzte Texte brauchst du das Pro-Abo, das du 3 Tage kostenlos testen kannst."
     ],
     [
      "Wird meine Stimme aufgezeichnet?",
@@ -572,9 +604,28 @@
     ],
     [
      "Gibt es eine iOS-Version?",
-     "Vorerst nicht. Die App gibt es nur für Android, bei Google Play."
+     "{ios}"
     ]
-   ]
+   ],
+   "ios": {
+    "soon": "Bald fürs iPhone",
+    "store": "Bald im App Store",
+    "note": "Für Android, bei Google Play. Die iPhone-Version ist in Arbeit.",
+    "now": {
+     "os": "Android",
+     "store": "Google Play",
+     "platform": "Android (Google Play). iPhone-Version in Arbeit.",
+     "faq": "Sie ist in Arbeit und kommt bald in den App Store. Bis dahin gibt es die App für Android bei Google Play."
+    },
+    "live": {
+     "os": "Android und iPhone",
+     "store": "Google Play oder den App Store",
+     "platform": "Android (Google Play), iPhone (App Store)",
+     "faq": "Ja. Fürs iPhone gibt es die App im App Store.",
+     "status": "Bei Google Play und im App Store",
+     "get": "Im App Store laden"
+    }
+   }
   },
   "paydos": {
    "slug": "paydos",

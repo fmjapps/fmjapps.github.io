@@ -67,7 +67,7 @@
     "Android",
     "Gratis",
     "Tanpa internet",
-    "9 bahasa"
+    "14 bahasa"
    ],
    "howTitle": "Cara bermain",
    "how": [
@@ -158,7 +158,7 @@
     ],
     [
      "Bahasa",
-     "Inggris, Turki, Spanyol, Prancis, Portugis, Arab, Hindi, Bengali, Mandarin"
+     "Inggris, Turki, Jerman, Prancis, Spanyol, Portugis, Rusia, Italia, Arab, Indonesia, Hindi, Mandarin, Jepang, Korea"
     ]
    ],
    "faq": [
@@ -452,14 +452,14 @@
    "name": "Memorize: Lines, Speech, Poems",
    "short": "Memorize",
    "tag": "Menghafal tanpa pegang ponsel",
-   "title": "Memorize · Hafalkan dialog, puisi, dan pidato tanpa pegang ponsel (Android)",
+   "title": "Memorize · Hafalkan dialog, puisi, dan pidato tanpa pegang ponsel ({os})",
    "desc": "Membacakan naskahmu, mendengarkan saat giliranmu, dan membisikkan saat kamu lupa. Hafalkan dialog, puisi, dan presentasi tanpa menyentuh ponsel.",
    "lede": "Dialog panggung, puisi untuk sekolah, pidato, atau presentasi… Memorize membacakan naskahmu, mendengarkan saat giliranmu tiba, dan berbisik seperti pembisik panggung saat kamu lupa. Berlatihlah tanpa menyentuh ponsel, sambil jalan kaki atau di perjalanan.",
    "chips": [
-    "Android",
+    "{os}",
     "Tanpa akun",
     "Tanpa iklan",
-    "10 bahasa"
+    "14 bahasa"
    ],
    "howTitle": "Cara kerjanya",
    "how": [
@@ -473,7 +473,7 @@
     ],
     [
      "Mulai berlatih",
-     "Saat giliranmu tiba, aplikasi mendengarkan; ucapkan dialogmu, dan latihan berlanjut begitu kamu berhenti bicara."
+     "Saat giliranmu tiba, aplikasi mendengarkan dan memeriksa ucapanmu. Kalau salah, aplikasi membacakan dialog yang benar dan memintamu mengulanginya."
     ],
     [
      "Kalau kamu lupa",
@@ -483,12 +483,44 @@
    "alts": [
     "Layar latihan dengan dialog yang dibacakan bergiliran",
     "Memilih tokoh dan suara",
-    "Mode latihan"
+    "Mode latihan",
+    "Timer belajar dan suara latar",
+    "Mencari perpustakaan dan kafe belajar di sekitar",
+    "Pertanyaan dan fakta hari ini",
+    "Pustaka: baca, dengarkan, hafalkan"
    ],
    "feats": [
     [
-     "Latihan tanpa pegang ponsel",
-     "Ponsel tidak perlu disentuh: aplikasi membaca, mendengarkan, dan melanjutkan begitu kamu berhenti bicara."
+     "Menunjukkan kesalahanmu (Pro)",
+     "Dalam mode tanpa sentuh, aplikasi menampilkan ucapanmu, membacakan yang benar, lalu memintamu mengulanginya."
+    ],
+    [
+     "Kemajuan dan akurasi",
+     "Lihat langsung di daftar seberapa banyak tiap teks yang sudah kamu hafal dan seberapa akurat."
+    ],
+    [
+     "Cari tempat belajar",
+     "Buka perpustakaan dan kafe belajar terdekat di Google Maps, lalu simpan yang kamu suka. Aplikasi tidak meminta izin lokasi."
+    ],
+    [
+     "Pertanyaan dan fakta hari ini",
+     "Setiap hari ada pertanyaan baru sesuai minatmu. Bagikan sebagai gambar atau tambahkan ke Instagram Story-mu."
+    ],
+    [
+     "Pustaka",
+     "Puisi, cerita pendek, monolog, dan pidato terkenal domain publik. Baca, dengarkan, dan mulai menghafal dengan satu ketukan."
+    ],
+    [
+     "Timer belajar",
+     "Sesi fokus, suara latar, dan kartu hafalan."
+    ],
+    [
+     "Latihan presentasi halaman demi halaman",
+     "Tentukan waktu tiap halaman, lalu lihat total durasi dan kecepatan bicaramu. Petunjuk kata kunci membantumu menguasai alurnya, bukan membaca kata demi kata."
+    ],
+    [
+     "Latihan tanpa pegang ponsel (Pro)",
+     "Ponsel tidak perlu disentuh: aplikasi membaca, mendengarkan saat giliranmu, dan memeriksa ucapanmu."
     ],
     [
      "Naskah dari mana saja",
@@ -507,16 +539,12 @@
      "Aplikasi mengingat di mana kamu tersendat, dan kamu bisa melatih baris-baris itu saja."
     ],
     [
-     "Latihan presentasi",
-     "Pengatur waktu, target durasi, dan kecepatan bicara (kata per menit). Petunjuk kata kunci membantumu menguasai alurnya, bukan membaca kata demi kata."
-    ],
-    [
      "Naskahmu tetap milikmu",
      "Naskahmu tersimpan di ponselmu. Suaramu tidak direkam selama latihan; suara diproses di ponsel dan tidak pernah dikirim ke mana pun."
     ],
     [
-     "10 bahasa",
-     "Inggris, Turki, Jerman, Prancis, Spanyol, Portugis, Rusia, Italia, Arab, dan Indonesia."
+     "14 bahasa",
+     "Inggris, Turki, Jerman, Prancis, Spanyol, Portugis, Rusia, Italia, Arab, Indonesia, Hindi, Mandarin, Jepang, dan Korea."
     ]
    ],
    "info": [
@@ -526,11 +554,11 @@
     ],
     [
      "Platform",
-     "Android (Google Play)"
+     "{platform}"
     ],
     [
      "Harga",
-     "Gratis. Tersedia langganan Pro opsional lewat Google Play."
+     "Versi gratis menyimpan hingga 3 teks. Latihan tanpa pegang ponsel dan teks tanpa batas termasuk dalam langganan Pro, gratis untuk 3 hari pertama dan tersedia lewat {store}."
     ],
     [
      "Iklan",
@@ -546,13 +574,17 @@
     ],
     [
      "Bahasa",
-     "Inggris, Turki, Jerman, Prancis, Spanyol, Portugis, Rusia, Italia, Arab, Indonesia"
+     "Inggris, Turki, Jerman, Prancis, Spanyol, Portugis, Rusia, Italia, Arab, Indonesia, Hindi, Mandarin, Jepang, Korea"
     ]
    ],
    "faq": [
     [
      "Memorize cocok untuk apa?",
      "Dialog panggung, puisi, pentas sekolah, pidato, dan presentasi. Masing-masing punya cara latihannya sendiri: latihan dengan tokoh, menambah baris sedikit demi sedikit, penyembunyian bertahap, dan latihan presentasi dengan pengatur waktu."
+    ],
+    [
+     "Apakah Memorize gratis?",
+     "Unduhannya gratis, dan versi gratis menyimpan hingga 3 teks. Latihan tanpa pegang ponsel dan teks tanpa batas memerlukan langganan Pro, yang bisa kamu coba gratis selama 3 hari."
     ],
     [
      "Apakah suaraku direkam?",
@@ -572,9 +604,28 @@
     ],
     [
      "Apakah ada versi iOS?",
-     "Untuk saat ini belum. Aplikasi ini hanya tersedia di Android, lewat Google Play."
+     "{ios}"
     ]
-   ]
+   ],
+   "ios": {
+    "soon": "Segera hadir di iPhone",
+    "store": "Segera hadir di App Store",
+    "note": "Tersedia di Android lewat Google Play. Versi iPhone sedang disiapkan.",
+    "now": {
+     "os": "Android",
+     "store": "Google Play",
+     "platform": "Android (Google Play). Versi iPhone sedang disiapkan.",
+     "faq": "Sedang disiapkan dan akan segera hadir di App Store. Untuk saat ini, kamu bisa mengunduh aplikasinya untuk Android di Google Play."
+    },
+    "live": {
+     "os": "Android dan iPhone",
+     "store": "Google Play atau App Store",
+     "platform": "Android (Google Play), iPhone (App Store)",
+     "faq": "Ya. Untuk iPhone, kamu bisa mengunduhnya dari App Store.",
+     "status": "Di Google Play dan App Store",
+     "get": "Unduh di App Store"
+    }
+   }
   },
   "paydos": {
    "slug": "paydos",

@@ -67,7 +67,7 @@
     "Android",
     "Free",
     "Plays offline",
-    "9 languages"
+    "14 languages"
    ],
    "howTitle": "How to play",
    "how": [
@@ -158,7 +158,7 @@
     ],
     [
      "Languages",
-     "English, Turkish, Spanish, French, Portuguese, Arabic, Hindi, Bengali, Chinese"
+     "English, Turkish, German, French, Spanish, Portuguese, Russian, Italian, Arabic, Indonesian, Hindi, Chinese, Japanese, Korean"
     ]
    ],
    "faq": [
@@ -452,14 +452,14 @@
    "name": "Memorize: Lines, Speech, Poems",
    "short": "Memorize",
    "tag": "Hands-free memorization",
-   "title": "Memorize · Learn lines, poems and speeches hands-free (Android)",
+   "title": "Memorize · Learn lines, poems and speeches hands-free ({os})",
    "desc": "It reads your text to you, listens when it's your turn and prompts you when you get stuck. Learn lines, poems and presentations without touching your phone.",
    "lede": "Play lines, a poem for school, a speech or a presentation… Memorize reads your text to you, listens when it's your turn and prompts you like a stage prompter when you get stuck. Practise without touching your phone, while walking or commuting.",
    "chips": [
-    "Android",
+    "{os}",
     "No account",
     "No ads",
-    "10 languages"
+    "14 languages"
    ],
    "howTitle": "How it works",
    "how": [
@@ -473,7 +473,7 @@
     ],
     [
      "Start rehearsing",
-     "When it's your turn the app listens; say your line and it carries on when you stop."
+     "When it's your turn the app listens and checks what you say. If you get it wrong, it reads the correct line and has you say it again."
     ],
     [
      "If you get stuck",
@@ -483,12 +483,44 @@
    "alts": [
     "Rehearsal screen with lines read in turn",
     "Choosing characters and voices",
-    "Rehearsal modes"
+    "Rehearsal modes",
+    "Study timer and background sounds",
+    "Finding libraries and study cafés nearby",
+    "Question and fact of the day",
+    "Library: read, listen, memorize"
    ],
    "feats": [
     [
-     "Hands-free rehearsal",
-     "No need to touch your phone: the app reads, listens, and carries on when you stop speaking."
+     "Shows your mistakes (Pro)",
+     "In hands-free mode it shows what you said, reads the correct line and has you say it again."
+    ],
+    [
+     "Progress and accuracy",
+     "See how much of each text you know, and how accurately, right in your list."
+    ],
+    [
+     "Find a place to study",
+     "Open nearby libraries and study cafés in Google Maps and save the ones you like. The app doesn't ask for your location."
+    ],
+    [
+     "Question and fact of the day",
+     "A new question every day on what interests you. Share it as a picture or add it to your Instagram story."
+    ],
+    [
+     "Library",
+     "Public-domain poems, short stories, monologues and famous speeches. Read, listen, and start memorizing with one tap."
+    ],
+    [
+     "Study timer",
+     "Focus sessions, background sounds and flashcards."
+    ],
+    [
+     "Page-by-page presentation practice",
+     "Set a time for every page and see your total time and speaking pace. Key-word hints help you learn the flow instead of reading word by word."
+    ],
+    [
+     "Hands-free rehearsal (Pro)",
+     "No need to touch your phone: the app reads, listens when it's your turn and checks what you say."
     ],
     [
      "Text from anywhere",
@@ -507,16 +539,12 @@
      "It remembers where you stumble and lets you practise just those lines."
     ],
     [
-     "Presentation practice",
-     "Timer, target time and speaking pace (words per minute). Key-word hints help you learn the flow instead of reading word by word."
-    ],
-    [
      "Your texts stay with you",
      "Your texts stay on your phone. Your voice is not recorded during rehearsal; it is processed on the phone and never sent anywhere."
     ],
     [
-     "10 languages",
-     "English, Turkish, German, French, Spanish, Portuguese, Russian, Italian, Arabic and Indonesian."
+     "14 languages",
+     "English, Turkish, German, French, Spanish, Portuguese, Russian, Italian, Arabic, Indonesian, Hindi, Chinese, Japanese and Korean."
     ]
    ],
    "info": [
@@ -526,11 +554,11 @@
     ],
     [
      "Platform",
-     "Android (Google Play)"
+     "{platform}"
     ],
     [
      "Price",
-     "Free. An optional Pro subscription is available through Google Play."
+     "The free version keeps up to 3 texts. Hands-free rehearsal and unlimited texts come with the Pro subscription, free for the first 3 days and available through {store}."
     ],
     [
      "Ads",
@@ -546,13 +574,17 @@
     ],
     [
      "Languages",
-     "English, Turkish, German, French, Spanish, Portuguese, Russian, Italian, Arabic, Indonesian"
+     "English, Turkish, German, French, Spanish, Portuguese, Russian, Italian, Arabic, Indonesian, Hindi, Chinese, Japanese, Korean"
     ]
    ],
    "faq": [
     [
      "What is Memorize good for?",
      "Play lines, poems, school performances, speeches and presentations. Each has its own way of practising: rehearsal with characters, build-up, progressive hiding, and timed presentation practice."
+    ],
+    [
+     "Is Memorize free?",
+     "It's free to download, and the free version keeps up to 3 texts. Hands-free rehearsal and unlimited texts need the Pro subscription, which you can try free for 3 days."
     ],
     [
      "Is my voice recorded?",
@@ -572,9 +604,28 @@
     ],
     [
      "Is there an iOS version?",
-     "Not for now. The app is available on Android only, through Google Play."
+     "{ios}"
     ]
-   ]
+   ],
+   "ios": {
+    "soon": "Coming soon to iPhone",
+    "store": "Coming soon to the App Store",
+    "note": "On Android, through Google Play. The iPhone version is on its way.",
+    "now": {
+     "os": "Android",
+     "store": "Google Play",
+     "platform": "Android (Google Play). iPhone version in the works.",
+     "faq": "It's on its way and will be on the App Store soon. For now you can get the app for Android on Google Play."
+    },
+    "live": {
+     "os": "Android and iPhone",
+     "store": "Google Play or the App Store",
+     "platform": "Android (Google Play), iPhone (App Store)",
+     "faq": "Yes. You can download it for iPhone from the App Store.",
+     "status": "On Google Play and the App Store",
+     "get": "Download on the App Store"
+    }
+   }
   },
   "paydos": {
    "slug": "paydos",

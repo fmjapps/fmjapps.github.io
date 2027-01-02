@@ -67,7 +67,7 @@
     "Android",
     "Grátis",
     "Funciona offline",
-    "9 idiomas"
+    "14 idiomas"
    ],
    "howTitle": "Como jogar",
    "how": [
@@ -158,7 +158,7 @@
     ],
     [
      "Idiomas",
-     "Inglês, turco, espanhol, francês, português, árabe, hindi, bengali, chinês"
+     "Inglês, turco, alemão, francês, espanhol, português, russo, italiano, árabe, indonésio, hindi, chinês, japonês, coreano"
     ]
    ],
    "faq": [
@@ -452,14 +452,14 @@
    "name": "Memorize: Lines, Speech, Poems",
    "short": "Memorize",
    "tag": "Decore textos com as mãos livres",
-   "title": "Memorize · Decore falas, poemas e discursos com as mãos livres (Android)",
+   "title": "Memorize · Decore falas, poemas e discursos com as mãos livres ({os})",
    "desc": "Ele lê o seu texto, escuta quando chega a sua vez e sopra a fala quando você trava. Decore falas, poemas e apresentações sem tocar no celular.",
    "lede": "Falas de uma peça, um poema da escola, um discurso ou uma apresentação… O Memorize lê o seu texto para você, escuta quando chega a sua vez e sopra a fala como um ponto de teatro quando você trava. Ensaie sem tocar no celular, durante uma caminhada ou no caminho para o trabalho.",
    "chips": [
-    "Android",
+    "{os}",
     "Sem conta",
     "Sem anúncios",
-    "10 idiomas"
+    "14 idiomas"
    ],
    "howTitle": "Como funciona",
    "how": [
@@ -473,7 +473,7 @@
     ],
     [
      "Comece o ensaio",
-     "Quando chega a sua vez, o app escuta; diga a sua fala e ele continua quando você para."
+     "Quando chega a sua vez, o app escuta e confere o que você diz. Se você errar, ele lê a fala certa e pede que você repita."
     ],
     [
      "Se você travar",
@@ -483,12 +483,44 @@
    "alts": [
     "Tela de ensaio com as falas lidas uma de cada vez",
     "Escolha de personagens e vozes",
-    "Modos de ensaio"
+    "Modos de ensaio",
+    "Cronômetro de estudo e sons de fundo",
+    "Encontrar bibliotecas e cafés para estudar por perto",
+    "Pergunta e curiosidade do dia",
+    "Biblioteca: leia, ouça e decore"
    ],
    "feats": [
     [
-     "Ensaio com as mãos livres",
-     "Não precisa tocar no celular: o app lê, escuta e continua quando você para de falar."
+     "Mostra seus erros (Pro)",
+     "No modo mãos livres, ele mostra o que você disse, lê a versão certa e pede que você repita."
+    ],
+    [
+     "Progresso e precisão",
+     "Veja na lista quanto você já sabe de cada texto e com que precisão."
+    ],
+    [
+     "Encontre um lugar para estudar",
+     "Abra no Google Maps as bibliotecas e os cafés para estudar perto de você e salve os que gostar. O app não pede acesso à localização."
+    ],
+    [
+     "Pergunta e curiosidade do dia",
+     "Todo dia, uma pergunta nova sobre o que interessa a você. Compartilhe como imagem ou adicione ao seu story do Instagram."
+    ],
+    [
+     "Biblioteca",
+     "Poemas, contos, monólogos e discursos famosos em domínio público. Leia, ouça e comece a decorar com um toque."
+    ],
+    [
+     "Cronômetro de estudo",
+     "Sessões de foco, sons de fundo e flashcards."
+    ],
+    [
+     "Treino de apresentação página por página",
+     "Defina um tempo para cada página e veja o tempo total e o seu ritmo de fala. As dicas com palavras-chave ajudam você a aprender o fio da apresentação em vez de ler palavra por palavra."
+    ],
+    [
+     "Ensaio com as mãos livres (Pro)",
+     "Não precisa tocar no celular: o app lê, escuta quando é a sua vez e confere o que você diz."
     ],
     [
      "Texto de qualquer lugar",
@@ -507,16 +539,12 @@
      "Ele lembra onde você tropeça e deixa você praticar só essas falas."
     ],
     [
-     "Treino de apresentação",
-     "Cronômetro, tempo-alvo e ritmo de fala (palavras por minuto). As dicas com palavras-chave ajudam você a aprender o fio da apresentação em vez de ler palavra por palavra."
-    ],
-    [
      "Seus textos ficam com você",
      "Seus textos ficam no seu celular. Sua voz não é gravada durante o ensaio; ela é processada no próprio celular e nunca é enviada a lugar nenhum."
     ],
     [
-     "10 idiomas",
-     "Inglês, turco, alemão, francês, espanhol, português, russo, italiano, árabe e indonésio."
+     "14 idiomas",
+     "Inglês, turco, alemão, francês, espanhol, português, russo, italiano, árabe, indonésio, hindi, chinês, japonês e coreano."
     ]
    ],
    "info": [
@@ -526,11 +554,11 @@
     ],
     [
      "Plataforma",
-     "Android (Google Play)"
+     "{platform}"
     ],
     [
      "Preço",
-     "Grátis. Há uma assinatura Pro opcional, pelo Google Play."
+     "A versão gratuita guarda até 3 textos. O ensaio com as mãos livres e os textos ilimitados vêm com a assinatura Pro, grátis nos primeiros 3 dias e disponível pelo {store}."
     ],
     [
      "Anúncios",
@@ -546,13 +574,17 @@
     ],
     [
      "Idiomas",
-     "Inglês, turco, alemão, francês, espanhol, português, russo, italiano, árabe, indonésio"
+     "Inglês, turco, alemão, francês, espanhol, português, russo, italiano, árabe, indonésio, hindi, chinês, japonês, coreano"
     ]
    ],
    "faq": [
     [
      "Para que serve o Memorize?",
      "Falas de teatro, poemas, peças da escola, discursos e apresentações. Cada um tem seu jeito de praticar: ensaio com personagens, construção aos poucos, ocultação progressiva e treino de apresentação cronometrado."
+    ],
+    [
+     "O Memorize é grátis?",
+     "Baixar é grátis, e a versão gratuita guarda até 3 textos. O ensaio com as mãos livres e os textos ilimitados exigem a assinatura Pro, que você pode testar de graça por 3 dias."
     ],
     [
      "Minha voz é gravada?",
@@ -572,9 +604,28 @@
     ],
     [
      "Tem versão para iOS?",
-     "Por enquanto não. O app está disponível só para Android, pelo Google Play."
+     "{ios}"
     ]
-   ]
+   ],
+   "ios": {
+    "soon": "Em breve no iPhone",
+    "store": "Em breve na App Store",
+    "note": "No Android, pelo Google Play. A versão para iPhone está a caminho.",
+    "now": {
+     "os": "Android",
+     "store": "Google Play",
+     "platform": "Android (Google Play). Versão para iPhone em preparação.",
+     "faq": "Está em preparação e chega em breve à App Store. Por enquanto, você pode baixar o app para Android no Google Play."
+    },
+    "live": {
+     "os": "Android e iPhone",
+     "store": "Google Play ou pela App Store",
+     "platform": "Android (Google Play), iPhone (App Store)",
+     "faq": "Sim. Você pode baixar o app para iPhone na App Store.",
+     "status": "No Google Play e na App Store",
+     "get": "Baixar na App Store"
+    }
+   }
   },
   "paydos": {
    "slug": "paydos",

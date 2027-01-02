@@ -67,7 +67,7 @@
     "Android",
     "Gratuit",
     "Hors ligne",
-    "9 langues"
+    "14 langues"
    ],
    "howTitle": "Comment jouer",
    "how": [
@@ -158,7 +158,7 @@
     ],
     [
      "Langues",
-     "Anglais, turc, espagnol, français, portugais, arabe, hindi, bengali, chinois"
+     "Anglais, turc, allemand, français, espagnol, portugais, russe, italien, arabe, indonésien, hindi, chinois, japonais, coréen"
     ]
    ],
    "faq": [
@@ -452,14 +452,14 @@
    "name": "Memorize: Lines, Speech, Poems",
    "short": "Memorize",
    "tag": "Mémorisation mains libres",
-   "title": "Memorize · Apprends répliques, poèmes et discours en mains libres (Android)",
+   "title": "Memorize · Apprends répliques, poèmes et discours en mains libres ({os})",
    "desc": "L’appli te lit ton texte, t’écoute quand c’est ton tour et te souffle la suite quand tu bloques. Répliques, poèmes, présentations : sans toucher ton téléphone.",
    "lede": "Des répliques de théâtre, un poème pour l’école, un discours ou une présentation… Memorize te lit ton texte, t’écoute quand c’est ton tour et te souffle la suite, comme un souffleur de théâtre, quand tu bloques. Répète sans toucher ton téléphone, en marchant ou dans les transports.",
    "chips": [
-    "Android",
+    "{os}",
     "Sans compte",
     "Sans pub",
-    "10 langues"
+    "14 langues"
    ],
    "howTitle": "Comment ça marche",
    "how": [
@@ -473,7 +473,7 @@
     ],
     [
      "Lance la répétition",
-     "Quand c’est ton tour, l’appli écoute ; dis ta réplique et elle enchaîne dès que tu t’arrêtes."
+     "Quand c’est ton tour, l’appli écoute et vérifie ce que tu dis. En cas d’erreur, elle lit la bonne réplique et te la fait redire."
     ],
     [
      "Si tu bloques",
@@ -483,12 +483,44 @@
    "alts": [
     "Écran de répétition avec les répliques lues à tour de rôle",
     "Choix des personnages et des voix",
-    "Modes de répétition"
+    "Modes de répétition",
+    "Minuteur de révision et sons d’ambiance",
+    "Trouver des bibliothèques et des cafés où étudier",
+    "Question et info du jour",
+    "Bibliothèque : lis, écoute, apprends"
    ],
    "feats": [
     [
-     "Répétition mains libres",
-     "Pas besoin de toucher ton téléphone : l’appli lit, écoute et enchaîne dès que tu arrêtes de parler."
+     "Te montre tes erreurs (Pro)",
+     "En mode mains libres, elle affiche ce que tu as dit, lit la bonne version et te la fait redire."
+    ],
+    [
+     "Progression et précision",
+     "Vois dans ta liste ce que tu sais déjà de chaque texte et avec quelle précision."
+    ],
+    [
+     "Trouve où étudier",
+     "Ouvre dans Google Maps les bibliothèques et les cafés où étudier près de toi et garde tes préférés. L’appli ne demande pas l’accès à ta position."
+    ],
+    [
+     "Question et info du jour",
+     "Chaque jour, une nouvelle question selon tes centres d’intérêt. Partage-la en image ou ajoute-la à ta story Instagram."
+    ],
+    [
+     "Bibliothèque",
+     "Poèmes, nouvelles, tirades et discours célèbres du domaine public. Lis, écoute et commence à apprendre en un geste."
+    ],
+    [
+     "Minuteur de révision",
+     "Séances de concentration, sons d’ambiance et cartes mémoire."
+    ],
+    [
+     "Présentation répétée page par page",
+     "Donne une durée à chaque page et vois ta durée totale et ton débit de parole. Les indices par mots-clés t’aident à retenir le fil plutôt qu’à réciter mot à mot."
+    ],
+    [
+     "Répétition mains libres (Pro)",
+     "Pas besoin de toucher ton téléphone : l’appli lit, écoute quand c’est ton tour et vérifie ce que tu dis."
     ],
     [
      "Un texte venu de partout",
@@ -507,16 +539,12 @@
      "L’appli retient les endroits où tu butes et te fait travailler uniquement ces répliques."
     ],
     [
-     "Entraînement aux présentations",
-     "Chronomètre, durée visée et débit de parole (mots par minute). Les indices par mots-clés t’aident à retenir le fil plutôt qu’à réciter mot à mot."
-    ],
-    [
      "Tes textes restent chez toi",
      "Tes textes restent sur ton téléphone. Ta voix n’est pas enregistrée pendant la répétition ; elle est traitée sur le téléphone et n’est jamais envoyée nulle part."
     ],
     [
-     "10 langues",
-     "Anglais, turc, allemand, français, espagnol, portugais, russe, italien, arabe et indonésien."
+     "14 langues",
+     "Anglais, turc, allemand, français, espagnol, portugais, russe, italien, arabe, indonésien, hindi, chinois, japonais et coréen."
     ]
    ],
    "info": [
@@ -526,11 +554,11 @@
     ],
     [
      "Plateforme",
-     "Android (Google Play)"
+     "{platform}"
     ],
     [
      "Prix",
-     "Gratuit. Un abonnement Pro est proposé en option via Google Play."
+     "La version gratuite conserve jusqu’à 3 textes. La répétition mains libres et les textes illimités sont inclus dans l’abonnement Pro, gratuit les 3 premiers jours et proposé via {store}."
     ],
     [
      "Publicités",
@@ -546,13 +574,17 @@
     ],
     [
      "Langues",
-     "Anglais, turc, allemand, français, espagnol, portugais, russe, italien, arabe, indonésien"
+     "Anglais, turc, allemand, français, espagnol, portugais, russe, italien, arabe, indonésien, hindi, chinois, japonais, coréen"
     ]
    ],
    "faq": [
     [
      "À quoi sert Memorize ?",
      "Aux répliques de théâtre, aux poèmes, aux spectacles d’école, aux discours et aux présentations. À chacun sa façon de travailler : répétition avec personnages, apprentissage vers après vers, masquage progressif et entraînement chronométré aux présentations."
+    ],
+    [
+     "Memorize est-elle gratuite ?",
+     "Le téléchargement est gratuit et la version gratuite conserve jusqu’à 3 textes. La répétition mains libres et les textes illimités nécessitent l’abonnement Pro, que tu peux essayer gratuitement pendant 3 jours."
     ],
     [
      "Ma voix est-elle enregistrée ?",
@@ -572,9 +604,28 @@
     ],
     [
      "Existe-t-il une version iOS ?",
-     "Pas pour l’instant. L’appli est disponible uniquement sur Android, via Google Play."
+     "{ios}"
     ]
-   ]
+   ],
+   "ios": {
+    "soon": "Bientôt sur iPhone",
+    "store": "Bientôt sur l’App Store",
+    "note": "Sur Android, via Google Play. La version iPhone est en préparation.",
+    "now": {
+     "os": "Android",
+     "store": "Google Play",
+     "platform": "Android (Google Play). Version iPhone en préparation.",
+     "faq": "Elle est en préparation et arrivera bientôt sur l’App Store. Pour l’instant, tu peux télécharger l’appli pour Android sur Google Play."
+    },
+    "live": {
+     "os": "Android et iPhone",
+     "store": "Google Play ou l’App Store",
+     "platform": "Android (Google Play), iPhone (App Store)",
+     "faq": "Oui. Tu peux la télécharger pour iPhone sur l’App Store.",
+     "status": "Sur Google Play et l’App Store",
+     "get": "Télécharger dans l’App Store"
+    }
+   }
   },
   "paydos": {
    "slug": "paydos",

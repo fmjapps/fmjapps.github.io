@@ -67,7 +67,7 @@
     "Android",
     "Gratis",
     "Sin conexión",
-    "9 idiomas"
+    "14 idiomas"
    ],
    "howTitle": "Cómo se juega",
    "how": [
@@ -158,7 +158,7 @@
     ],
     [
      "Idiomas",
-     "Inglés, turco, español, francés, portugués, árabe, hindi, bengalí, chino"
+     "Inglés, turco, alemán, francés, español, portugués, ruso, italiano, árabe, indonesio, hindi, chino, japonés, coreano"
     ]
    ],
    "faq": [
@@ -452,14 +452,14 @@
    "name": "Memorize: Lines, Speech, Poems",
    "short": "Memorize",
    "tag": "Memoriza sin usar las manos",
-   "title": "Memorize · Aprende papeles, poemas y discursos sin usar las manos (Android)",
+   "title": "Memorize · Aprende papeles, poemas y discursos sin usar las manos ({os})",
    "desc": "Te lee tu texto, te escucha cuando llega tu turno y te apunta cuando te quedas en blanco. Aprende papeles, poemas y presentaciones sin tocar el teléfono.",
    "lede": "Un papel de teatro, un poema para el colegio, un discurso o una presentación… Memorize te lee tu texto, te escucha cuando llega tu turno y te susurra como un apuntador cuando te quedas en blanco. Ensaya sin tocar el teléfono, mientras caminas o vas en el transporte.",
    "chips": [
-    "Android",
+    "{os}",
     "Sin cuenta",
     "Sin anuncios",
-    "10 idiomas"
+    "14 idiomas"
    ],
    "howTitle": "Cómo funciona",
    "how": [
@@ -473,7 +473,7 @@
     ],
     [
      "Empieza a ensayar",
-     "Cuando llega tu turno, la app escucha; di tu réplica y, cuando te callas, sigue adelante."
+     "Cuando llega tu turno, la app escucha y comprueba lo que dices. Si te equivocas, lee la réplica correcta y te pide que la repitas."
     ],
     [
      "Si te quedas en blanco",
@@ -483,12 +483,44 @@
    "alts": [
     "Pantalla de ensayo con las réplicas leídas por turnos",
     "Elección de personajes y voces",
-    "Modos de ensayo"
+    "Modos de ensayo",
+    "Temporizador de estudio y sonidos de fondo",
+    "Buscar bibliotecas y cafés para estudiar cerca",
+    "Pregunta y dato del día",
+    "Biblioteca: lee, escucha y memoriza"
    ],
    "feats": [
     [
-     "Ensayo sin manos",
-     "No hace falta tocar el teléfono: la app lee, escucha y sigue adelante cuando dejas de hablar."
+     "Te muestra tus errores (Pro)",
+     "En el modo manos libres te muestra lo que dijiste, lee la versión correcta y te pide que la repitas."
+    ],
+    [
+     "Progreso y precisión",
+     "Ve en la lista cuánto te sabes de cada texto y con qué precisión."
+    ],
+    [
+     "Encuentra dónde estudiar",
+     "Abre en Google Maps las bibliotecas y los cafés para estudiar cercanos y guarda los que te gusten. La app no pide permiso de ubicación."
+    ],
+    [
+     "Pregunta y dato del día",
+     "Cada día, una pregunta nueva según tus intereses. Compártela como imagen o añádela a tu historia de Instagram."
+    ],
+    [
+     "Biblioteca",
+     "Poemas, cuentos cortos, monólogos y discursos famosos de dominio público. Lee, escucha y empieza a memorizar con un toque."
+    ],
+    [
+     "Temporizador de estudio",
+     "Sesiones de concentración, sonidos de fondo y tarjetas de memoria."
+    ],
+    [
+     "Ensayo de presentaciones página por página",
+     "Pon un tiempo a cada página y mira el tiempo total y tu ritmo al hablar. Las pistas con palabras clave te ayudan a aprenderte el hilo en vez de leer palabra por palabra."
+    ],
+    [
+     "Ensayo sin manos (Pro)",
+     "No hace falta tocar el teléfono: la app lee, escucha cuando es tu turno y comprueba lo que dices."
     ],
     [
      "Texto de donde sea",
@@ -507,16 +539,12 @@
      "Recuerda dónde te trabas y te deja practicar solo esas réplicas."
     ],
     [
-     "Práctica de presentaciones",
-     "Cronómetro, tiempo objetivo y ritmo al hablar (palabras por minuto). Las pistas con palabras clave te ayudan a aprenderte el hilo en vez de leer palabra por palabra."
-    ],
-    [
      "Tus textos se quedan contigo",
      "Tus textos se quedan en tu teléfono. Tu voz no se graba durante el ensayo; se procesa en el teléfono y nunca se envía a ningún sitio."
     ],
     [
-     "10 idiomas",
-     "Inglés, turco, alemán, francés, español, portugués, ruso, italiano, árabe e indonesio."
+     "14 idiomas",
+     "Inglés, turco, alemán, francés, español, portugués, ruso, italiano, árabe, indonesio, hindi, chino, japonés y coreano."
     ]
    ],
    "info": [
@@ -526,11 +554,11 @@
     ],
     [
      "Plataforma",
-     "Android (Google Play)"
+     "{platform}"
     ],
     [
      "Precio",
-     "Gratis. Hay una suscripción Pro opcional a través de Google Play."
+     "La versión gratuita guarda hasta 3 textos. El ensayo sin manos y los textos ilimitados vienen con la suscripción Pro, gratis los primeros 3 días y disponible en {store}."
     ],
     [
      "Anuncios",
@@ -546,13 +574,17 @@
     ],
     [
      "Idiomas",
-     "Inglés, turco, alemán, francés, español, portugués, ruso, italiano, árabe, indonesio"
+     "Inglés, turco, alemán, francés, español, portugués, ruso, italiano, árabe, indonesio, hindi, chino, japonés, coreano"
     ]
    ],
    "faq": [
     [
      "¿Para qué sirve Memorize?",
      "Para papeles de teatro, poemas, actuaciones del colegio, discursos y presentaciones. Cada cosa tiene su forma de practicar: ensayo con personajes, verso a verso, ocultación progresiva y práctica de presentaciones con cronómetro."
+    ],
+    [
+     "¿Memorize es gratis?",
+     "Descargarla es gratis, y la versión gratuita guarda hasta 3 textos. El ensayo sin manos y los textos ilimitados requieren la suscripción Pro, que puedes probar gratis durante 3 días."
     ],
     [
      "¿Se graba mi voz?",
@@ -572,9 +604,28 @@
     ],
     [
      "¿Hay versión para iOS?",
-     "Por ahora no. La app solo está disponible en Android, a través de Google Play."
+     "{ios}"
     ]
-   ]
+   ],
+   "ios": {
+    "soon": "Muy pronto en iPhone",
+    "store": "Muy pronto en App Store",
+    "note": "En Android, a través de Google Play. La versión para iPhone está en camino.",
+    "now": {
+     "os": "Android",
+     "store": "Google Play",
+     "platform": "Android (Google Play). Versión para iPhone en preparación.",
+     "faq": "Está en preparación y pronto llegará a App Store. Por ahora puedes descargar la app para Android en Google Play."
+    },
+    "live": {
+     "os": "Android y iPhone",
+     "store": "Google Play o App Store",
+     "platform": "Android (Google Play), iPhone (App Store)",
+     "faq": "Sí. Puedes descargarla para iPhone en App Store.",
+     "status": "En Google Play y App Store",
+     "get": "Descargar en App Store"
+    }
+   }
   },
   "paydos": {
    "slug": "paydos",
