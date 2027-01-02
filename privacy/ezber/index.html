@@ -14,14 +14,14 @@
   <div class="spectrum" aria-hidden="true"></div>
   <div class="eyebrow"><span class="dot"></span>Ezber: Replik, Sunum, Şiir · Ezber ve Prova</div>
   <h1>Gizlilik Politikası</h1>
-  <div class="updated">Son güncelleme: 31 Aralık 2026</div>
-  <p class="lede">Bu sayfa, Google Play’de “Ezber: Replik, Sunum, Şiir” adıyla yayınlanan Ezber Asistanı mobil uygulamasının (“Uygulama”) hangi bilgileri işlediğini, mikrofonu ve diğer izinleri ne için kullandığını ve bu verilerin nasıl ele alındığını açıklar. Uygulama oyun repliklerini, şiirleri, metinleri ve sunumları ezberlemene yardım eder.</p>
+  <div class="updated">Son güncelleme: 2 Ocak 2027</div>
+  <p class="lede">Bu sayfa, Google Play’de ve App Store’da “Ezber: Replik, Sunum, Şiir” adıyla yayınlanan Ezber Asistanı mobil uygulamasının (“Uygulama”) hangi bilgileri işlediğini, mikrofonu ve diğer izinleri ne için kullandığını ve bu verilerin nasıl ele alındığını açıklar. Uygulama oyun repliklerini, şiirleri, metinleri ve sunumları ezberlemene yardım eder.</p>
 
   <div class="chip-row">
     <span class="chip"><b>Hesap verisi:</b>&nbsp;toplanmaz</span>
     <span class="chip"><b>Veriler:</b>&nbsp;yalnızca cihazda</span>
     <span class="chip"><b>Reklam:</b>&nbsp;yok</span>
-    <span class="chip"><b>Abonelik:</b>&nbsp;isteğe bağlı, Google Play ile</span>
+    <span class="chip"><b>Abonelik:</b>&nbsp;isteğe bağlı, Google Play ya da App Store ile</span>
   </div>
 
   <section>
@@ -49,6 +49,12 @@
       <li><span class="perm">POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, VIBRATE</span><span>Yalnızca isteğe bağlı günlük bildirim (günün sorusu ya da çalışma hatırlatması) ve başlattığın çalışma süresinin dolduğunu haber vermek için: bildirimi göstermek ve telefon yeniden başladığında yeniden kurmak. İkisini de kullanmazsan bildirim gönderilmez.</span></li>
       <li><span class="perm">DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</span><span>Android'in bu uygulamaya özgü iç izni: Uygulamanın kendi bileşenleri arasındaki iletileri başka uygulamalara kapatır. Herhangi bir veriye erişim sağlamaz.</span></li>
     </ul>
+    <h3>iPhone izinleri</h3>
+    <ul>
+      <li><b>Mikrofon:</b> “Eller serbest”, “Üst üste ekle”, “Ezberden oku” ve “Sesle kaydet” için. Ses iPhone'unda işlenir, hiçbir yere gönderilmez.</li>
+      <li><b>Kamera ve fotoğraflar:</b> Yalnızca bir sayfayı yazıya çevirmek istediğinde. Fotoğraf iPhone'unda okunur, gönderilmez ve Uygulama tarafından saklanmaz.</li>
+      <li><b>Bildirimler:</b> Yalnızca açtığın günlük hatırlatma ve başlattığın çalışma süresi için.</li>
+    </ul>
   </section>
 
   <section>
@@ -57,6 +63,7 @@
     <ul>
       <li><b>Google ML Kit (metin tanıma)</b> — fotoğraftan metin içe aktarırken. Fotoğraf <b>telefonda</b> işlenir; gönderilmez ve Uygulama tarafından saklanmaz. ML Kit, hizmetin çalışması ve performansı için Google'a anonim teşhis verisi gönderebilir: cihaz modeli ve işletim sistemi sürümü, uygulama sürümü, kuruluma özgü ve seni tanımlamaya yönelik olmayan bir tanımlayıcı, performans ölçümleri ve hata kodları. Ayrıntılar: <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">ML Kit veri açıklaması</a></li>
       <li><b>Google Play Faturalandırma</b> — yalnızca isteğe bağlı Pro aboneliği için. Ödeme ve ödeme bilgilerin tamamen Google Play tarafından işlenir; Uygulama kart veya hesap bilgini görmez. Uygulama Google Play'den yalnızca aboneliğin etkin olup olmadığını öğrenir ve bu bilgiyi telefonda saklar; bize ait bir sunucuya göndermez. Aboneliği Google Play > Abonelikler bölümünden yönetebilir ve iptal edebilirsin.</li>
+      <li><b>App Store</b> — iPhone'da isteğe bağlı Pro aboneliği için. Ödeme tamamen Apple tarafından işlenir; Uygulama kart veya hesap bilgini görmez, yalnızca aboneliğin etkin olup olmadığını öğrenir ve bunu telefonda saklar. Aboneliği iPhone'da Ayarlar > adın > Abonelikler bölümünden yönetebilir ve iptal edebilirsin. Apple'ın gizlilik politikası: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
       <li><b>Cihazının metin okuma motoru</b> — replikleri seslendirmek için; Uygulama yalnızca cihazda yüklü sesleri kullanır.</li>
       <li><b>Konuşma tanıma modeli (Whisper, açık kaynak)</b> — “Ezberden oku” modunda ve gerektiğinde “Eller serbest” ile “Üst üste ekle” modlarında, söylediğini metinle karşılaştırmak için. Model, ilk gerektiğinde senin onayınla Hugging Face'ten (huggingface.co) bir kez indirilir; indirme sırasında Hugging Face yalnızca olağan bağlantı bilgilerini (IP adresi gibi) görür, ses veya metin gönderilmez. Tanıma tamamen telefonda yapılır; ses kaydedilmez.</li>
       <li><b>Cihazının üzerindeki ses tanıma</b> — “Eller serbest” ve “Üst üste ekle” modlarında, yalnızca cihaz üzerinde.</li>
@@ -94,8 +101,8 @@
   <div class="lang-divider">English version below</div>
 
   <h1 lang="en">Privacy Policy</h1>
-  <div class="updated" lang="en">Last updated: December 31, 2026</div>
-  <p class="lede" lang="en">This page explains what information the Memorize Assistant mobile app, published on Google Play as “Memorize: Lines, Speech, Poems” (the “App”), processes, what it uses the microphone and other permissions for, and how that data is handled. The App helps you memorize play lines, poems, texts and presentations.</p>
+  <div class="updated" lang="en">Last updated: January 2, 2027</div>
+  <p class="lede" lang="en">This page explains what information the Memorize Assistant mobile app, published on Google Play and the App Store as “Memorize: Lines, Speech, Poems” (the “App”), processes, what it uses the microphone and other permissions for, and how that data is handled. The App helps you memorize play lines, poems, texts and presentations.</p>
 
   <section lang="en">
     <h2><span class="num">01</span>What we collect</h2>
@@ -122,6 +129,12 @@
       <li><span class="perm">POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, VIBRATE</span><span>Only for the optional daily notification (question of the day or practice reminder) and to tell you when a study session you started is over: to show the notification and to set it again after the phone restarts. If you use neither, no notifications are sent.</span></li>
       <li><span class="perm">DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</span><span>An internal Android permission specific to this app that keeps messages between the App's own components closed to other apps. It gives access to no data.</span></li>
     </ul>
+    <h3>iPhone permissions</h3>
+    <ul>
+      <li><b>Microphone:</b> for “Hands-free”, “Build up”, “Recite from memory” and “Record voices”. Audio is processed on your iPhone and is not sent anywhere.</li>
+      <li><b>Camera and photos:</b> only when you choose to turn a page into text. The photo is read on your iPhone; it is not sent and is not stored by the App.</li>
+      <li><b>Notifications:</b> only for the daily reminder you turn on and the study session you start.</li>
+    </ul>
   </section>
 
   <section lang="en">
@@ -130,6 +143,7 @@
     <ul>
       <li><b>Google ML Kit (text recognition)</b> — when you import text from a photo. The photo is processed <b>on the phone</b>; it is not sent and is not stored by the App. ML Kit may send Google anonymous diagnostic data to operate and monitor the service: device model and OS version, app version, a per-installation identifier not intended to identify you, performance metrics and error codes. Details: <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">ML Kit data disclosure</a></li>
       <li><b>Google Play Billing</b> — only for the optional Pro subscription. Payment and your payment details are handled entirely by Google Play; the App never sees your card or account details. The App only learns from Google Play whether your subscription is active and keeps that on the phone; it is not sent to any server of ours. You can manage or cancel the subscription in Google Play > Subscriptions.</li>
+      <li><b>App Store</b> — for the optional Pro subscription on iPhone. Payment is handled entirely by Apple; the App never sees your card or account details, only learns whether your subscription is active and keeps that on the phone. You can manage or cancel it in iPhone Settings > your name > Subscriptions. Apple's privacy policy: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
       <li><b>Speech recognition model (Whisper, open source)</b> — in “Recite from memory” mode and, when needed, in “Hands-free” and “Build up” modes, to compare what you say with the text. When it is first needed, the model is downloaded once from Hugging Face (huggingface.co) with your approval; during the download Hugging Face only sees ordinary connection details (such as your IP address), and no audio or text is sent. Recognition runs entirely on the phone; audio is not recorded.</li>
       <li><b>Your device's text-to-speech engine</b> — to read lines aloud; the App uses only voices installed on the device.</li>
       <li><b>Your device's on-device speech recognition</b> — in “Hands-free” and “Build up” modes, and only on the device.</li>

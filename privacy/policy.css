@@ -94,7 +94,7 @@ footer{
 
 @media (max-width:520px){
   .perms li{grid-template-columns:1fr;gap:6px;}
-  .perm{justify-self:start;}
+  .perm{justify-self:start;white-space:normal;overflow-wrap:anywhere;}
 }
 @media (max-width:480px){
   body{padding-block:40px 64px;}
